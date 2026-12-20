@@ -2,7 +2,7 @@
 
 **Author:** David S. Edgeley (Independent Researcher, ORCID: [`0009-0005-9120-0802`](https://orcid.org/0009-0005-9120-0802))  
 **Version:** `1.0.0` (2026-12-20)  
-**Zenodo DOI:** `[TBD — updated after Zenodo release]`  
+**Zenodo DOI:** [10.5281/zenodo.25462626](https://doi.org/10.5281/zenodo.25462626)<br>
 **License:** Dual license — MIT License for original source code; CC-BY-4.0 for manuscript text, documentation, and verification logs (see [`LICENSE`](LICENSE)).
 
 ---
