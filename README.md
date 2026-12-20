@@ -1,6 +1,7 @@
 # Minimum Facets of Homogeneous Monostable Polyhedra ($F_{\min} = 14$, Weak-Contact Convention)
 
-**Author:** David S. Edgeley (Independent Researcher, ORCID: [`0009-0005-9120-0802`](https://orcid.org/0009-0005-9120-0802))  
+**Author:** David S. Edgeley, Independent Researcher<br>
+[ORCID](https://orcid.org/0009-0005-9120-0802) · [Google Scholar](https://scholar.google.com/citations?user=j99-vIsAAAAJ&hl=en) · [GitHub](https://github.com/drdedge)<br>
 **Version:** `1.0.0` (2026-12-20)  
 **Zenodo DOI:** [10.5281/zenodo.25462626](https://doi.org/10.5281/zenodo.25462626)<br>
 **License:** Dual license — MIT License for original source code; CC-BY-4.0 for manuscript text, documentation, and verification logs (see [`LICENSE`](LICENSE)).
