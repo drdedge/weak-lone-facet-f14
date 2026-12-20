@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "research/monostable-9-through-13/f11-discovery/focus/union.py", line 255, in <module>
+    main(*sys.argv[1:4])
+    ~~~~^^^^^^^^^^^^^^^^
+TypeError: main() missing 3 required positional arguments: 'probes', 'frontier', and 'geometry'

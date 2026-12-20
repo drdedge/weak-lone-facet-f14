@@ -1,0 +1,8 @@
+E1 exact: C3(-1) = 1/8, C4(-1) = 1/4, C5(-1) = (11+5 sqrt5)/64 < 1733/5000; 1/8, 1/4 < 1/3: PASS
+E2 exact: q.p - |q|^2 = |p|^2/4 - |q - p/2|^2 on 2000 rational pairs: PASS
+E3 random weak chains (3000, seed 5): least margin 0.00014019, violations 0
+E3 equality family (300 planar equal-turn chains, all comparisons tight): |margin| <= 4.59e-41
+E4 C_m: derivative = product formula and C_m'' <= 0 at 600 random points: mismatches 0
+E4 tangent G_j(X) <= A + D X with A >= 0 (600 tangent points x 5): violations 0
+rc=PASS
+rc=0

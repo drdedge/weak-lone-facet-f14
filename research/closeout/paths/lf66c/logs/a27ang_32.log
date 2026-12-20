@@ -1,0 +1,4 @@
+  progress nodes 2000 stack 7 7 s
+  progress nodes 4000 stack 7 12 s
+case 32 Z 3 N 30 main PASS nodes 6341 leaves {'volume': 2198, 'plane_A': 580, 'plane_B': 393} sum 3171 min plane gap 0.0014888138348396751 time 17.6
+rc=0

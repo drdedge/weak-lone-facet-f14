@@ -1,0 +1,3 @@
+{"case":"z41low_L3_S2","ok":true,"nodes":73393,"leaves":36697,"infeas":6014,"sec_leaves":29377,"vol_leaves":1306,"tree_id":true,"min_margin":58438836,"detail":"L3xS2 vol=true shards=32 threads=4","sec":9.058}
+{"case":"z41low_L3_S3","ok":true,"nodes":138409,"leaves":69205,"infeas":13437,"sec_leaves":54413,"vol_leaves":1355,"tree_id":true,"min_margin":59882109,"detail":"L3xS3 vol=true shards=32 threads=4","sec":28.609}
+exit_code=0 wall_s=38

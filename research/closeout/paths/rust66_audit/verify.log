@@ -1,0 +1,30 @@
+[PASS] u256_edge_cases
+[PASS] sin_cos_deg18_taylor
+[PASS] c3_tangent_and_azarc
+[PASS] step1_tiling_and_lb
+[PASS] decision6_and_bug_witnesses
+[PASS] u256_edge_cases
+[CTL-PASS] negative control 'bad_taylor' rejected as expected: sin bracket failed at 2341959767163
+[PASS] u256_edge_cases
+[PASS] sin_cos_deg18_taylor
+[CTL-PASS] negative control 'flip_c3' rejected as expected: chi dispatch unsound: chi_hi=-1099511627776, rhs=-2154145229929/2154145229928 < exact=-1
+[PASS] u256_edge_cases
+[PASS] sin_cos_deg18_taylor
+[PASS] c3_tangent_and_azarc
+[CTL-PASS] negative control 'broken_tiling' rejected as expected: Domain gap at [1200,1400] x [100,1000]
+[PASS] u256_edge_cases
+[PASS] sin_cos_deg18_taylor
+[PASS] c3_tangent_and_azarc
+[PASS] step1_tiling_and_lb
+[CTL-PASS] negative control 'relaxed_ratio' rejected as expected: Decision 6 violation: exact tie N_lo == M_hi was accepted!
+[PASS] u256_edge_cases
+[PASS] sin_cos_deg18_taylor
+[PASS] c3_tangent_and_azarc
+[PASS] step1_tiling_and_lb
+[CTL-PASS] negative control 'rot_missing_td' rejected as expected: BUG CONFIRMED (deps.rs:302): buggy t_den_lo=19791209299968 is 100x larger than exact 4947802324992/25, making big_m 100x too small!
+[PASS] u256_edge_cases
+[PASS] sin_cos_deg18_taylor
+[PASS] c3_tangent_and_azarc
+[PASS] step1_tiling_and_lb
+[CTL-PASS] negative control 'qhi_muld' rejected as expected: BUG CONFIRMED (s66u/main.rs:195): muld(5/4, hp_hi)=2518595457530477447304533 < ceil(5/4*hp_hi)=2518595457530477447304534
+ALL AUDIT CHECKS PASSED (0.171s)

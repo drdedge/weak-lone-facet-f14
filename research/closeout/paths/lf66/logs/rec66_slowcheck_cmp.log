@@ -1,0 +1,6 @@
+slow==fast 145 100 1000 True
+slow==fast 145 100 1018 True
+slow==fast 145 100 1255 True
+slow==fast 230 100 1000 True
+slow==fast 230 100 1018 True
+slow==fast 230 100 1255 True

@@ -1,0 +1,207 @@
+% 01-introduction.tex
+
+\section{Introduction, Normalization, and Scope}\label{sec:intro}
+
+\subsection{Statement and normalization}\label{subsec:statement}
+
+In 1966 Conway and Guy asked for the minimum number of facets $\Fmin$ of a
+homogeneous convex polyhedron $K \subset \R^3$ with a unique stable facet
+\cite{conwayguy1966}. Throughout this manuscript, $K \subset \R^3$ denotes a
+compact convex polytope with nonempty interior and uniform mass density, and
+each maximal $2$-dimensional face is counted once. Let $g \in \R^3$ denote the
+volume centroid of $K$; translating $K \mapsto K - g$ places the centroid at
+the origin $0 \in \operatorname{int}(K)$.
+
+\begin{definition}[Weak-contact stability convention]\label{def:weak-stability}
+Write $F$ for the number of facets. Let $D$ be a facet of $K$ lying in supporting plane $H_D$ with outward unit
+normal $n_D$. The \emph{foot} of $g$ on $H_D$ is the orthogonal projection
+$\operatorname{proj}_{H_D}(g)$. Facet $D$ is \emph{stable} if and only if
+$\operatorname{proj}_{H_D}(g)$ lies in the \emph{relative interior} of $D$.
+Boundary contact ($\operatorname{proj}_{H_D}(g) \in \partial_{H_D}D$) therefore
+counts as \emph{unstable}. We call $K$ \emph{monostable} if $K$ has exactly
+one stable facet.
+\end{definition}
+
+In polar coordinates centered at $g = 0$, represent $K$ irredundantly as
+\[
+  K = \{ x \in \R^3 : q_i \cdot x \le 1 \text{ for } i = 0, \dots, F-1 \},
+\]
+where $q_i = n_i / h_i$ ($h_i > 0$) is the polar vector of facet $i$. The
+centroid foot on plane $i$ is $q_i / \norm{q_i}^2$. Facet $j$ \emph{blocks}
+facet $i$ weakly whenever
+\begin{equation}\label{eq:weak-blocker}
+  \norm{q_i}^2 \le q_i \cdot q_j \qquad (j \ne i).
+\end{equation}
+Under Definition~\ref{def:weak-stability}, facet $0$ is stable if and only if
+$q_0 \cdot q_j < \norm{q_0}^2$ for all $j \ne 0$, whereas every other facet
+$i \ne 0$ is unstable if and only if it admits at least one weak blocker
+$p(i) \ne i$ satisfying~\eqref{eq:weak-blocker} (equivalently, \emph{links}
+satisfy $q_i \cdot q_{p(i)} / \norm{q_i}^2 \ge 1$) \claimref{G1}.
+
+To guard against subtle strict-vs-weak sign errors, every verifier used on the
+critical path was audited across $261$ decision sites ($140$ \texttt{SAFE-WEAK},
+$78$ \texttt{SAFE-STRICT}, $39$ \texttt{N/A}, $4$ unused \texttt{HAZARD}, $0$
+\texttt{UNCLEAR}) \claimref{G2} and cross-checked on $35$ exact rational bodies
+across $F = 4 \dots 14$ (including $8$ exact boundary-tie controls, on $4$ of
+which the strict criterion $z > 0$ fails) \claimref{G3}.
+
+\begin{theorem}[Main Theorem]\label{thm:main-status}
+Under Definition~\ref{def:weak-stability}:
+\begin{enumerate}[label=(\alph*)]
+  \item \emph{Unconditional upper bound \claimref{UB}:} There exists an explicit
+  rational $14$-facet monostable polytope \claimref{U1}, kernel-checked in
+  Lean~4 \claimref{U2} and discharged onto concrete bounded $3$-polytopes in
+  \texttt{LeanGeom} \claimref{U3}, so $\Fmin \le 14$.
+  \item \emph{Closed $F \le 12$ lower bound \claimref{L12a}--\claimref{L12e}:}
+  No monostable polytope has $F \le 12$ facets, so $\Fmin \ge 13$. The analytic
+  derivations supplement Paper~A \cite{paperA2026} \claimref{L12b}
+  (with the \S3.4 $5+6$ walk and \S\S5--6 loop specifications established modulo reader
+  correspondence), and the factor-$8$ central-section bound invokes Ball's
+  log-concave section theorem \cite{ball1988} \claimref{L12c}.
+  \item \emph{Computationally closed $F = 13$ exclusion \claimref{N13}, \claimref{T0}:}
+  Of the $12{,}486$ rooted $13$-node weak-blocker trees, $12{,}483$ are
+  excluded under weak comparisons \claimref{C8}, and all three live arms
+  (\texttt{T7719}, \texttt{T7509}, \texttt{T7077}) are closed with zero
+  remaining computational \texttt{A}-rows (\locator{sec}{lower}: \texttt{S48k},
+  \texttt{S57k}, \texttt{S66u}, \texttt{S66p2}, \texttt{S66p}, \texttt{S66m2}),
+  with dual independent \texttt{6+6} \texttt{c27up} closeouts
+  (\texttt{shared\_terminal\_axial} zero-seam-gap \texttt{corners.py}/\texttt{shear.rs},
+  and \texttt{rust66\_s66p\_tail} mixed exact Rust proof: $8{,}179$ direct
+  \texttt{cov4b}/\texttt{tri2} covers plus $13$ standalone \texttt{tail13.rs}
+  sheared-section exclusions, Section~\ref{subsec:c27up-mixed}).
+  Analytic scope caveats are recorded explicitly: \locator{lf}{thm61} applies
+  on finite partitions \claimref{J6}, \locator{wt}{lemA} relies on a read-only
+  kernel trace without executing third-party code \claimref{J11}, \claimref{J17},
+  and inside Lean~4 the bridges \texttt{hLow}, \texttt{hCEN}, \texttt{hTreeCensus} and \texttt{hNT}/\texttt{hBodyNT} \claimref{X3} and
+  the $F \ne 13$ exclusion \claimref{X4} remain explicit hypotheses rather than
+  kernel-checked theorems.
+\end{enumerate}
+Hence $\Fmin = 14$ is established across the complete primary proof route
+(analytic proofs plus audited exact integer search, with Lean~4 certifying the
+concrete $14$-facet upper bound and top-level logical reduction), while
+formalizing $F \ne 13$ inside Lean~4 lies outside the current formalization
+scope.
+\end{theorem}
+
+\subsection{Previous work and exact scope}\label{subsec:previous-work}
+
+Early work established $d$-dimensional monostatic simplices
+\cite{dawson1985monostatic,dawson1998monostatic2,dawson2001monostatic3} and
+monostable constructions with $14$ faces by Reshetov \cite{reshetov2014}.
+Throughout this package, Reshetov's $2014$ construction is cited solely as
+prior literature \claimref{U4}; none of its coordinate data is bundled here,
+and our upper bound rests exclusively on the independent $14$-facet rational
+witness of Paper~A \cite{paperA2026}. On the geometric-inequality side, the
+central-section factor-$8$ comparison relies on log-concave section theory
+\cite{ball1988,borell1975,brascamplieb1976,schneider}, and general equilibrium
+taxonomy for polyhedra is treated in \cite{domokos2020}.
+
+Two prior artifacts must be separated sharply by convention and scope:
+\begin{itemize}
+  \item \emph{Paper~A ($13 \le \Fmin \le 14$) \cite{paperA2026}:} establishes
+  $\Fmin \ge 13$ under Definition~\ref{def:weak-stability} via three centred
+  convex-body inequalities \locator{pa}{contract}, \locator{pa}{slots},
+  \locator{pa}{section} and two independent exact-integer exclusions of all
+  $4{,}766$ unlabelled rooted trees on $12$ vertices \claimref{L12a}, together with the
+  explicit $14$-facet witness \locator{pa}{witness}. The supplement supplies analytic arguments and rational checks \claimref{L12b}.
+  \item \emph{Jiang's \emph{Lone Facet Theorem} preprint \cite{jiang2026lonefacet}:}
+  proves \claimref{J1} that no \emph{strictly} monostable $13$-facet convex
+  polyhedron exists (counting boundary contact as stable). In our
+  weak-contact convention, strict stability gives only $\Fmin \le 14$
+  \claimref{G4}. Moreover, Jiang's \locator{lf}{lem21} (general-position
+  perturbation for marginal feet) and \locator{lf}{lem102} (truncation of
+  $F < 12$) fail or are strict-only at ties \claimref{J8}, \claimref{L12d}; an
+  external Reshetov-derived control (not distributed) with $m_7 = 0$ exhibits $103$ bistable
+  perturbations out of $200$ \claimref{J8}. We therefore never run Jiang's
+  executable code \claimref{J17} and never bundle archive files; instead, we
+  re-prove the valid core analytically, read archive tables strictly as data,
+  and re-verify or rebuild the arm covers in audited exact arithmetic.
+\end{itemize}
+
+Table~\ref{tab:jiang-comparison} summarizes the precise relationship between
+this preprint and Jiang~\cite{jiang2026lonefacet} (DOI
+\texttt{10.5281/zenodo.25196536}).
+
+\begin{table}[htbp]
+\centering
+\caption{Methodological and verification comparison against Jiang (2026)
+(\texttt{10.5281/zenodo.25196536}).}
+\label{tab:jiang-comparison}
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{5.5cm}>{\raggedright\arraybackslash}p{6.2cm}@{}}
+\toprule
+Dimension & Jiang (2026) \cite{jiang2026lonefacet} & This preprint \\
+\midrule
+Stability convention &
+  Strict monostability (boundary contact counts as \emph{stable}) \claimref{J1};
+  implies only $\Fmin \le 14$ under weak contact \claimref{G4}. &
+  Weak-contact stability (Definition~\ref{def:weak-stability}: boundary contact
+  counts as \emph{unstable}); links $\ge 1$, audited across $261$ decision sites
+  and $35$ exact bodies \claimref{G1}--\claimref{G3}. \\
+\midrule
+Zero rows \& ties &
+  General-position perturbation (\locator{lf}{lem21}) and $F < 12$ truncation
+  (\locator{lf}{lem102}); $103/200$ bistable perturbations at $m_7 = 0$
+  \claimref{J8}. &
+  No body perturbation: frame-only closed limit \locator{wt}{lemZ} and
+  \locator{wt}{thm61p}, exact \locator{wt}{lemW} wall times, read-only
+  \locator{wt}{lemA} check; padding avoids \locator{lf}{lem102}
+  \claimref{J9}--\claimref{J12}, \claimref{L12d}. \\
+\midrule
+\S6 coupling \& quadrature &
+  Prose cites multivariate convexity of products of nonnegative decreasing
+  convex functions for \locator{lf}{lem64}; \S6.3 quadrature assumes positive
+  node weights. &
+  Exact rational SOS proof of \locator{lf}{lem64} (formalized in Lean~4);
+  sharpness check $\Phi = 8.64 \times 10^{-4}$ for \locator{lf}{thm61} (finite
+  partitions); vertex-nodal quadrature rule \claimref{J6}, \claimref{J7}. \\
+\midrule
+Census \& two-arm trees &
+  Text-level exclusions of $F \le 12$ (\locator{lf}{lem102}), \texttt{T5888}
+  ($2+10$), and \texttt{T6597} ($3+9$) include strict-only steps and body shear. &
+  Own exact $F \le 12$ closure ($4{,}766$ trees, \claimref{L12a}--\claimref{L12e});
+  census tie audit ($12{,}483/12{,}486$, \claimref{C1}--\claimref{C8}); own closed
+  exact readers for \texttt{T5888} and \texttt{T6597} \claimref{T1}--\claimref{T8}. \\
+\midrule
+3-tree verification &
+  Archive programs and logs for \texttt{4+8}, \texttt{5+7}, and \texttt{6+6}
+  (not executed here \claimref{J17}). &
+  Archive read strictly as data; independent Python rebuilds plus audited
+  \texttt{i128}/\texttt{U256} Rust verifiers (\texttt{S48k}, \texttt{S57k},
+  \texttt{S66u}, \texttt{S66p2}, and \texttt{S66p} mixed exact Rust proof:
+  $8{,}179$ direct + $13$ \texttt{tail13.rs} shear exclusions). \\
+\midrule
+Upper bound / Lean~4 &
+  No Lean~4 formalization; cites published $14$-facet construction. &
+  Independent rational $14$-facet witness \claimref{U1} kernel-checked in
+  Lean~4 \claimref{U2} and discharged onto concrete Bochner-integral
+  $3$-polytopes in \texttt{LeanGeom} \claimref{U3}, \claimref{X5} (standard
+  axioms only; \texttt{X3}/\texttt{X4} remain outside Lean~4). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Reusable parts of this argument}\label{subsec:reusable}
+
+Beyond the $13$-facet problem, four components of this verification architecture
+are designed for reuse across polyhedral equilibrium problems:
+\begin{enumerate}[label=(\arabic*)]
+  \item \emph{Frame-only closed-limit handling of parallel facets
+  (\locator{wt}{lemZ}, \locator{wt}{thm61p}):} eliminates generic body
+  perturbation whenever trial domains satisfy finite wall-time cone guards
+  (\locator{wt}{lemW}) and the unused activity bonus is dropped
+  (\locator{wt}{lemA}).
+  \item \emph{Corrected \S6 coupling and quadrature theory:} elementary
+  sum-of-squares convexity certificates for \locator{lf}{lem64}, sharpness
+  analysis of \locator{lf}{thm61}, and vertex-nodal conditions for
+  \locator{wt}{prop53}.
+  \item \emph{Exact \texttt{i128}/\texttt{U256} outward-rounded branch-and-bound
+  with a $4$-class anti-bug taxonomy:} deterministic cross-OS verification
+  under \texttt{-C overflow-checks=yes} accompanied by explicit bug witnesses
+  caught during line-by-line auditing.
+  \item \emph{Concrete $3$-polytope Lean~4 formalization (\texttt{LeanGeom}):}
+  radial-gauge and Bochner-integral polytope bridges (\texttt{Polytope},
+  \texttt{SimplexIntegral}, \texttt{FanPartition}, \texttt{BRBridge}) that
+  transfer directly to dual mono-unstable vertex-equilibrium problems
+  (\texttt{MonoUnstableTransfer}).
+\end{enumerate}

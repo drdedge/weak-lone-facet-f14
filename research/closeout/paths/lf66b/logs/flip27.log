@@ -1,0 +1,4 @@
+(a) q1, q2 cells: 132; (b) envelope cells 2641 failed so far 0
+(c) cells 264 min N-8M (pivot-3 part) -14.574616580061253 at b3 = 0.29 p3 = 1.4483828825697742 ; + 21.784210 (pivot-2 j=3 part, flip26) = 7.209593419938748
+FAILS 0 []
+PASS

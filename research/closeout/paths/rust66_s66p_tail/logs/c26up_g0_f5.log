@@ -1,0 +1,9 @@
+rust66_s66p_tail cmd=c26up_g0_f5 threads=24
+  [c26up_g0_f5] started 241 shards on 24 threads (max_nodes=80000000)
+  [c26up_g0_f5] 5.0s | nodes 167152 | leaves 83483 | q~86 | 33271 n/s
+  [c26up_g0_f5] 10.0s | nodes 335856 | leaves 167839 | q~78 | 33495 n/s
+  [c26up_g0_f5] 15.0s | nodes 489456 | leaves 244629 | q~111 | 32567 n/s
+  [c26up_g0_f5] 20.0s | nodes 629744 | leaves 314796 | q~89 | 31410 n/s
+  [c26up_g0_f5] 25.1s | nodes 784624 | leaves 392238 | q~60 | 31311 n/s
+  [c26up_g0_f5] 30.1s | nodes 965872 | leaves 482868 | q~58 | 32128 n/s
+c26up_g0_f5 | PASS | shards 241 | nodes 1013401 | leaves 506701 {prefix_A: 124, radius_A: 34198, prefix_B: 22, radius_B: 67677, axial: 562, volume: 33301, inclined: 347731, plane_A: 7375, plane_B: 15711} | corr (own:7090141 oth:4015936 iA:0 iB:0 f5:191960 t2:0) | min_gap 1.142863e-6 | csum 20f395fcb3fdd4f1 | 31.196s

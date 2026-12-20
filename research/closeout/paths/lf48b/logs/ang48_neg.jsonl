@@ -1,0 +1,4 @@
+{"neg": "term x1.03", "key": [800, 850, 0, 40, 1], "result": "FAIL AssertionError"}
+{"neg": "one term x1.03", "key": [800, 850, 0, 40, 1], "result": "FAIL AssertionError"}
+{"neg": "gap +1e6", "key": [800, 850, 0, 40, 1], "result": "FAIL AssertionError"}
+{"neg": "plan x +0.02", "key": [800, 850, 0, 40, 1], "result": "FAIL AssertionError"}

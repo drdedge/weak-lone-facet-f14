@@ -1,0 +1,10 @@
+L2 a40t: tables 58, margin tests 492336, least margin (13, (('a40t', '980_1080_0_40_0.json', 'X'), 7, 0, 3)); i=14 capped tests 6912, least (18252397, ('a40t', '750_800_40_80_1.json', 'cap14', 27, 0, 3))
+L3 h40m: tables 46, margin tests 646644, least margin (214, ('h40m_380_410_0_40_1.json', 'g', 5, 3, 4, 3)); i=14 capped tests 13248, least (18498942, ('h40m_230_260_40_80_1.json', 'cap14', 27, 0, 1))
+  h41control rule: k * least >= 4000 for all k (least 214)
+L3 h40high: tables 20, margin tests 8420, least margin (3925, ('h40high_1300_0.json', 'L7', 3))
+PASS v10
+
+real	0m4.449s
+user	0m4.360s
+sys	0m0.015s
+rc=0

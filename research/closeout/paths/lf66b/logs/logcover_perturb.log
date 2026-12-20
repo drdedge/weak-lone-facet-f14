@@ -1,0 +1,10 @@
+l23split.log         bands  14 rows   234 min row ratio 1000000004 (scale 1000000000) | moment boxes 947764 infeasible 15720 least floor(1e9 N/M) 1000000004 | FAIL [('R-chain', (None, (240, 245), (1500, 1780)))]
+l23wide.log          bands  14 rows   260 min row ratio 1024000054 (scale 1024000000) | moment boxes 991838 empty boxes 30856 least floor(1024000000 N/M) 1024000054 | FAIL [('R-chain', (None, (240, 244), (1500, 1760)))]
+l26primary.log       bands  24 rows   327 min row ratio 1000000025 (scale 1000000000) | bands 24 moment boxes 5753519 infeasible 15576 least floor(1e9 N/M) 1000000025 | FAIL [('R-chain', (None, (242, 246), (1500, 1810)))]
+l24allsec.log        bands  22 rows   346 min row ratio 1024000002 (scale 1024000000) | moment boxes 3786908 infeasible 12270 least floor(1024000000 N/M) 1024000002 | FAIL [('R-chain', (None, (240, 243), (1500, 1810)))]
+l26pivot_main.log    bands  72 rows  2160 min row ratio 1000000101 (scale 1000000000) | summary 32 1029749 25246 1000000102 | FAIL [('R-chain', (23, (240, 245), (1370, 1850)))]
+l26second_main.log   bands  63 rows  1377 min row ratio 1024000007 (scale 1024000000) | summary 33 83853 7732 1024002649 | FAIL [('R-chain', (32, (240, 246), (1370, 1830)))]
+l26region.log        bands   7 rows   146 min row ratio 1000000016 (scale 1000000000) | terminal boxes 2130066 least floor(1e9 N/M) 1000000016 | FAIL [((0, 240, 249), 'gap')]
+l26mixed.log         bands   7 rows   924 min row ratio 1000000011 (scale 1000000000) | terminal boxes 4569341 least floor(1e9 N/M) 1000000011 | FAIL [((0, 240, 249), 'gap')]
+l26checked.log       bands  14 rows  1070 min row ratio 1024000003 (scale 1024000000) | category 0 leaves 3000861 least floor(1024000000 N/M) 1024000044 ; category 1 leaves 5920550 least floor(1024000000 N/M) 1024000003 | FAIL [((0, 240, 248), 'gap')]
+FAIL

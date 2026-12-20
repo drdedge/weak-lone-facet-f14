@@ -1,0 +1,4 @@
+(a) q1, q2 cells: 132; (b) envelope cells 2641 failed so far 1
+(c) cells 264 min N-8M (pivot-3 part) -12.204146180061253 at b3 = 0.29 p3 = 1.4483828825697742 ; + 21.784210 (pivot-2 j=3 part, flip26) = 9.580063819938747
+FAILS 9793 [('end', 0.0, 2.2, 1.3), ('perturbed', -0.02, 18), ('perturbed', -0.02, 19), ('perturbed', -0.02, 20), ('perturbed', -0.02, 21), ('perturbed', -0.02, 22)]
+FAIL

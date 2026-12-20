@@ -1,0 +1,17 @@
+{"case":"h42chord_M_b0_S","ok":true,"nodes":3451,"leaves":1726,"min_margin":41011889897693}
+{"case":"h42chord_M_b0_L","ok":true,"nodes":12699,"leaves":6350,"min_margin":-41011734906860}
+{"case":"h42chord_M_b1_S","ok":true,"nodes":3463,"leaves":1732,"min_margin":41946419946472}
+{"case":"h42chord_M_b1_L","ok":true,"nodes":9987,"leaves":4994,"min_margin":-41945944001655}
+{"case":"h42chord_M_b2_S","ok":true,"nodes":3381,"leaves":1691,"min_margin":42881046419252}
+{"case":"h42chord_M_b2_L","ok":true,"nodes":7739,"leaves":3870,"min_margin":-42880879098767}
+{"case":"h42chord_M_b3_S","ok":true,"nodes":3219,"leaves":1610,"min_margin":43815956382949}
+{"case":"h42chord_M_b3_L","ok":true,"nodes":6501,"leaves":3251,"min_margin":-43814665247208}
+{"case":"h42chord_N_b0_S","ok":true,"nodes":2061,"leaves":1031,"min_margin":41012435549845}
+{"case":"h42chord_N_b0_L","ok":true,"nodes":10643,"leaves":5322,"min_margin":-41011515650530}
+{"case":"h42chord_N_b1_S","ok":true,"nodes":2097,"leaves":1049,"min_margin":41947035044827}
+{"case":"h42chord_N_b1_L","ok":true,"nodes":8351,"leaves":4176,"min_margin":-41945837250058}
+{"case":"h42chord_N_b2_S","ok":true,"nodes":2027,"leaves":1014,"min_margin":42881191625441}
+{"case":"h42chord_N_b2_L","ok":true,"nodes":6555,"leaves":3278,"min_margin":-42880707371688}
+{"case":"h42chord_N_b3_S","ok":true,"nodes":1935,"leaves":968,"min_margin":43815596902847}
+{"case":"h42chord_N_b3_L","ok":true,"nodes":5659,"leaves":2830,"min_margin":-43815225036824}
+exit_code=0 wall_s=39

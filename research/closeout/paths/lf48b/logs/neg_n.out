@@ -1,0 +1,2 @@
+{"file": "h44vertical_0.json", "stage": 0, "z": 0, "l": 0, "r": 8, "i": -4, "j": -4, "weight": [-4, 4, 13], "levels": [[36, 1, 4], [6, 1, 2], [2, 1, 2]], "before": 210, "n": 210, "stops": 495299, "best": [-76], "equal": false, "corners": 1680, "exact_max": -8913669, "exact_max_float": -8.106934728857595e-06, "nonneg": 0, "tests": 1680, "sec": 7.1}
+{"summary": "h44vertical_0.json", "partial": true, "stages": 1, "stage_diffs": 1, "neg": {"n": 1, "m": null, "em": null}, "tests": 1680, "sec": 7.1}

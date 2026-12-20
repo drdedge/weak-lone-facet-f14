@@ -1,0 +1,41 @@
+A44 {"records": 119, "cells": 5863, "groups": 77521289, "max": -97, "arms": [77521289, -97], "equal": true}
+A46 {"records": 44, "cells": 4458, "groups": 11495075, "max": -73, "arms": [11495075, -73], "equal": true}
+A47 {"records": 130, "cells": 4636, "groups": 20681506, "max": -59, "arms": [20681506, -59], "equal": true}
+A48 {"records": 26, "cells": 2610, "groups": 12072172, "max": -88, "arms": [12072172, -88], "equal": true}
+A49.2 {"records": 78, "cells": 6030, "groups": 24606020, "max": -31, "arms": [24606020, -31], "equal": true}
+A49.3 {"records": 79, "cells": 15120, "groups": 38249980, "max": -1369, "arms": [38249980, -1369], "equal": true}
+A51.2 {"records": 148, "cells": 21593, "groups": 49936113, "max": -2007, "arms": [49936113, -2007], "equal": true}
+A51.3 {"records": 60, "cells": 9900, "groups": 22888800, "max": -2379441, "arms": [22888800, -2379441], "equal": true}
+H23 {"records": 90, "cells": 11700, "groups": 27200968, "max": -75, "arms": [27200968, -75], "equal": true}
+H32.head {"records": 21, "cells": 2520, "groups": 7659858, "max": -1, "arms": [7659858, -1], "equal": true}
+H32.high {"records": 15, "cells": 3150, "groups": 7744452, "max": -9, "arms": [7744452, -9], "equal": true}
+H32.mid {"records": 22, "cells": 3780, "groups": 11229996, "max": -1, "arms": [11229996, -1], "equal": true}
+H32.rev {"records": 33, "cells": 6930, "groups": 16270120, "max": -5, "arms": [16270120, -5], "equal": true}
+H33 {"records": 78, "cells": 12870, "groups": 29755440, "max": -814693, "arms": [29755440, -814693], "equal": true}
+grid (3,2) {"long": [-51, 1101], "short": [0, 1334], "cells": 210, "ok": true}
+grid (2,3) {"long": [100, 895], "short": [-76, 1334], "cells": 150, "ok": true}
+grid (3,3) {"long": [0, 900], "short": [-76, 1334], "cells": 165, "ok": true}
+grid (2,2) {"long": [100, 895], "cells": 150, "ok": true, "note": "short grid of (2,2) not re-typed here (lf48)"}
+{"assembly": "a52audit.audit + tilings", "raw_records": 235, "meridian_supplements": 7, "meridian_holes": 22, "a51_slots": 97, "tilings": 63, "r22_gap_cells": 30, "result": "PASS"}
+meridian {"src": "a51_2_40", "K": [1165, 1285], "bL": [100, 200], "short_lo": 300, "zone": -5, "v": [0, 19], "slots": 19}
+meridian {"src": "h44duet_40_2.json", "K": [1165, 1285], "bL": [100, 200], "zone": -2, "short_cell": 2, "slots": 1}
+meridian {"src": "h44duet_40_2.json", "K": [1165, 1285], "bL": [100, 200], "zone": -2, "short_cell": 3, "slots": 1}
+meridian {"src": "h44duet_40_2.json", "K": [1165, 1285], "bL": [100, 200], "zone": -2, "short_cell": 4, "slots": 1}
+meridian {"src": "h44duet_40_2.json", "K": [1165, 1285], "bL": [100, 200], "zone": -2, "short_cell": 5, "slots": 1}
+meridian {"src": "a51_2_80", "K": [1165, 1285], "bL": [100, 200], "short_lo": 100, "zone": -5, "v": [0, 19], "slots": 19}
+meridian {"src": "a51_2_80", "K": [1165, 1285], "bL": [100, 200], "short_lo": 200, "zone": -5, "v": [0, 19], "slots": 19}
+meridian {"src": "a51_2_80", "K": [1165, 1285], "bL": [100, 200], "short_lo": 300, "zone": -5, "v": [0, 19], "slots": 19}
+meridian {"src": "a51_2_80", "K": [1165, 1285], "bL": [100, 200], "short_lo": 100, "zone": -5, "v": [19, 26], "slots": 7}
+meridian {"src": "a51_2_80", "K": [1165, 1285], "bL": [100, 200], "short_lo": 200, "zone": -5, "v": [19, 26], "slots": 7}
+meridian {"src": "a51_2_80", "K": [1165, 1285], "bL": [100, 200], "short_lo": 300, "zone": -5, "v": [19, 26], "slots": 7}
+meridian {"src": "h44duet_80_2.json", "K": [1165, 1285], "bL": [100, 200], "zone": -2, "short_cell": 1, "slots": 1}
+meridian {"src": "h44duet_80_2.json", "K": [1165, 1285], "bL": [100, 200], "zone": -2, "short_cell": 2, "slots": 1}
+meridian {"src": "h44duet_80_2.json", "K": [1165, 1285], "bL": [100, 200], "zone": -2, "short_cell": 3, "slots": 1}
+meridian {"src": "h44duet_80_2.json", "K": [1165, 1285], "bL": [100, 200], "zone": -2, "short_cell": 4, "slots": 1}
+meridian {"src": "h44duet_80_2.json", "K": [1165, 1285], "bL": [100, 200], "zone": -2, "short_cell": 5, "slots": 1}
+meridian {"src": "h44duet_80_2.json", "K": [1165, 1285], "bL": [100, 200], "zone": -2, "short_cell": 6, "slots": 1}
+meridian {"src": "h44duet_80_3.json", "K": [1165, 1285], "bL": [100, 200], "zone": -3, "short_cell": 2, "slots": 1}
+meridian {"src": "h44duet_80_3.json", "K": [1165, 1285], "bL": [100, 200], "zone": -3, "short_cell": 3, "slots": 1}
+meridian {"src": "h44duet_80_3.json", "K": [1165, 1285], "bL": [100, 200], "zone": -3, "short_cell": 4, "slots": 1}
+meridian {"src": "h44duet_80_5.json", "K": [1165, 1285], "bL": [100, 200], "zone": -5, "short_cell": 3, "slots": 1}
+meridian {"src": "h44duet_80_5.json", "K": [1165, 1285], "bL": [100, 200], "zone": -5, "short_cell": 4, "slots": 1}

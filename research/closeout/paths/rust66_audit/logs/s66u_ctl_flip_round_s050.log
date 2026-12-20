@@ -1,0 +1,4 @@
+rust66_s66u (ArmTree pairing) | mode=ctl_flip_round_s050 | threads=4 | S=2^40
+ctl_flip_round_s050 | FAIL | cells 4/8 | nodes 11 | moment 0 | infeas 0 | min_ratio -1 | csum 4d25767f9dce13f5 | 397.992s
+  unresolved: s=[0.05000,0.05039] Bp=[1.20000,1.20078] Bm=[1.20000,1.20078] Q=[1.50000,1.95800] R=[1.00000,1.55000]
+OVERALL: PASS

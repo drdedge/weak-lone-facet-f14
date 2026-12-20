@@ -1,0 +1,212 @@
+% 04-lower-bound-13.tex
+
+\section{Structured Exclusion up to Thirteen Facets}\label{sec:lower}
+
+\subsection{Twelve facets and below (\texorpdfstring{$F \le 12$}{F <= 12})}\label{subsec:f-le-12}
+
+A bounded three-dimensional polytope needs at least four facets, since
+at most three outward normals cannot positively span $\R^3$. For
+$4\le F<12$, normalise the root row $e$ to unit length and append
+$12-F$ distinct rows $te$, $0<t<1$, as leaves at the root
+\cite{paperA2026} \claimref{L12d}. Each has zero weight and preserves the
+body and centroid since $(te)\cdot x\le t<1$ on $K$. The weak blocker
+inequality holds since $(te)\cdot e=t\ge t^2$. These auxiliary rows add
+no facets. For $F=12$ use the original tree.
+
+The contraction, fibre-integral, slot and factor-$8$ section inequalities
+\claimref{L12c} apply to both cases. Two integer-arithmetic readers exclude
+all $4{,}766$ unlabelled rooted tree shapes on $12$ vertices
+(\texttt{export/papers/thirteen-faces/run.py {-}{-}full})
+\claimref{L12a}, passing all $16$ weak-tie controls \claimref{L12e}.
+The first $4{,}763$ exclusions suffice for every $F<12$, since none of the
+three terminal shapes (\texttt{T2551}, \texttt{T2743}, \texttt{T2923})
+has a leaf adjacent to the root. The analytic arguments and rational
+checks are in \texttt{research/closeout/paths/l12\_proofs/}
+\claimref{L12b}. The $5+6$ walk in \S3.4 and loop specifications in \S\S5--6 assume correspondence
+with the readers.
+
+\subsection{Thirteen-node census and tie audit (\texorpdfstring{$12{,}483 / 12{,}486$}{12,483 / 12,486})}\label{subsec:census-13}
+
+Two independent enumerations confirm $12{,}486$ unlabelled rooted tree shapes on $13$ vertices
+(OEIS A000081) and agree on all ACE indices \claimref{C1}. An exact-integer
+chain-cap test ($c_1, c_2, c_3 = 0, 1/8, 1/4 < 1/3$) excludes $1{,}001$ trees of
+height $\le 3$ \claimref{C2}. Stage readers exclude $12{,}481$ trees across
+five stages (\#164: $12{,}367$; \#171: $47$; \#177: $29$; \#185: $18$;
+\#192: $20$ whole trees, with the two arm cases treated separately below) \claimref{C3}, with all $67$ \texttt{YES-A} certificates (\#177, \#185,
+\#192) replayed byte-identically \claimref{C6}. Of $4{,}090$ previously unreproduced
+exclusions, $3{,}955$ were independently re-derived combinatorially.
+The remaining $135$ use the original \texttt{axis13} predicate ($19$)
+or set arithmetic ($116$) \claimref{C7}.
+
+The four analytic census internals (\texttt{stem10}, \texttt{deep13}, \texttt{axis13}, \texttt{span13})
+were audited line by line and checked in exact \texttt{int}/\texttt{Fraction} arithmetic with
+$28$ negative controls (\texttt{research/closeout/paths/census\_audit/}, commit
+\texttt{e3e635cd}) \claimref{C4}, confirming weak-comparison soundness (\texttt{WEAK-OK},
+tightest \texttt{axis13} $0.746$ enclosure slack $4.44 \times 10^{-5}$, \texttt{deep13}
+triangle ratio $1.0000041$) \claimref{C5}. Adding to these $12{,}481$ exclusions the two-arm trees \texttt{T5888} and \texttt{T6597} yields the
+verified partition \claimref{C8}:
+\[
+  12{,}486\text{ rooted trees} \;=\;
+  12{,}483\;\texttt{YES}\text{ (weak-tie safe)}
+  \;+\; 3\;\texttt{LIVE}\text{ (\texttt{T7719}, \texttt{T7509}, \texttt{T7077})}
+  \;+\; 0\;\texttt{NO}.
+\]
+
+\subsection{Two-arm closures \texttt{T5888} (\texorpdfstring{$2+10$}{2+10}) and \texttt{T6597} (\texorpdfstring{$3+9$}{3+9})}\label{subsec:t5888-t6597}
+
+Jiang's text-level exclusions of $2+10$ and $3+9$ use strict-only steps
+(notably a body shear in \texttt{arms.tex:3155-3166}) and are replaced completely by
+our own exact closures \claimref{T1}--\claimref{T8}. All six band menus are
+closed unions across $38{,}237$ shared junctions \claimref{T1}, scalar lemmas
+and the left-tail saving identity hold \claimref{T2}, internal pricing lemmas
+are re-derived and verified (\texttt{pricing1}--\texttt{pricing3}) \claimref{T4}--\claimref{T6},
+and the Rust/Python readers (\texttt{menu39}: $111{,}185$ boxes, $123{,}790{,}201$
+nodes, minimum integer surplus $4$; \texttt{construct/two}: margin $21{,}695{,}299$;
+\texttt{multi39} and \texttt{audit39}) reproduce all committed transcripts on closed
+outward-rounded boxes with zero general-position assumptions \claimref{T3},
+\claimref{T7}, \claimref{T8}.
+
+\subsection{The three live arms and Lean~4 formalization scope}\label{subsec:live-arms}
+
+The remaining three trees are addressed via the restated two-sided section
+test (\locator{lf}{thm61}, \locator{wt}{lemZ}, \locator{wt}{thm61p},
+\locator{wt}{lemW}, \locator{wt}{lemA}; \claimref{J6}--\claimref{J16}),
+reading archive tables strictly as data without running third-party code
+\claimref{J17}. Table~\ref{tab:arms-status} summarizes the closed primary-route
+status across all three live arms.
+
+\begin{table}[htbp]
+\centering
+\caption{Status of the three live $13$-facet arms (\texttt{6+6}, \texttt{5+7}, \texttt{4+8}) against
+the claims ledger. Zero computational \texttt{A}-rows remain.}
+\label{tab:arms-status}
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}p{9.2cm}>{\raggedright\arraybackslash}p{3.8cm}@{}}
+\toprule
+Arm (Tree) & Closed (\texttt{E} / \texttt{P} / \texttt{P+E}) & Remaining compute \texttt{A}-rows \\
+\midrule
+\textbf{6+6} (\texttt{T7719}) &
+  $1{,}174$ terminal records regenerated bit-for-bit and re-scored
+  ($741$ \texttt{a24}, $351$ \texttt{a26}, $82$ \texttt{a27}, worst $\Phi_{\mathrm{hi}} = -2.5728 \times 10^{-4}$)
+  \claimref{S66a}--\claimref{S66d}; \texttt{DOM66} cover \claimref{S66e};
+  $m \ge M$ (\texttt{R9}), \texttt{R1}--\texttt{R8}, \texttt{R11}, \texttt{R12}, $H^*$, \texttt{a27angle}
+  \claimref{S66f}--\claimref{S66o}, \claimref{S66q}--\claimref{S66t},
+  \claimref{S66v}, \claimref{S66w};
+  \textbf{S66u} ($11/11$ bands, $1{,}005{,}802{,}733$ nodes, \texttt{mulu} fix,
+  cross-OS match \texttt{6cc59568}/\texttt{7e3157789}, zero caveats) \claimref{S66u};
+  \textbf{S66p2} (all $7$ R10 deps fixed and closed in \texttt{rust66\_r10deps\_fix},
+  commit \texttt{9bb1e09a}, $9/9$ controls caught) \claimref{S66p2};
+  \texttt{cov4b} math (\texttt{cov4b\_review}), \texttt{l22\_32}, \texttt{c26up\_g0\_f5}
+  ($1{,}013{,}401$ nodes), \texttt{cov23\_cross}, and all \texttt{lf66d} replays
+  (\texttt{rust66\_tail\_audit}, \texttt{2c885805e} \texttt{SOUND});
+  \textbf{S66p} via dual independent exact \texttt{c27up} proofs:
+  \emph{(A)} \texttt{shared\_terminal\_axial} (zero seam gap, \texttt{corners.py} +
+  \texttt{\#[forbid(unsafe\_code)]} Rust \texttt{shear.rs} \texttt{6bdfc265b523ebd8},
+  $9/9$ Rust + $6/6$ Python controls \texttt{rc=1}, $28/28$ SHA-256 OK), and
+  \emph{(B)} \texttt{rust66\_s66p\_tail} (\texttt{ec4c6f577}) mixed exact Rust proof
+  ($8{,}179$ direct \texttt{cov4b}/\texttt{tri2} + $13$ standalone \texttt{tail13.rs}
+  sheared-section exclusions---not direct \texttt{cov4b} passes; audited
+  \texttt{SOUND} in \texttt{rust66\_mixed\_audit}, see Table~\ref{tab:c27up-mixed})
+  \claimref{S66p}; \textbf{S66m2} (radius theorems + translations via \texttt{S66p},
+  \texttt{S66p2}; counted as \texttt{P}) \claimref{S66m2}.
+  &
+  \emph{None} (arm $6+6$ computationally closed; dual independent exact proofs). \\
+\midrule
+\textbf{5+7} (\texttt{T7509}) &
+  $235{,}696$ terminal records regenerated bit-for-bit (worst margin
+  $-3.133 \times 10^{-6}$ in \texttt{core}) \claimref{S57a}; outer/inner coverage
+  \claimref{S57b}; \texttt{V1}--\texttt{V11} (\texttt{cert57}, \texttt{lf57v}), Receipt~147 ($1{,}676$
+  boxes), \locator{wt}{lemZ} items, and analytic inputs (\texttt{lf57a})
+  \claimref{S57c}--\claimref{S57h}, \claimref{S57j};
+  \textbf{S57k} ($9/9$ groups closed, zero caveats: \texttt{c28extra} bit-for-bit
+  \texttt{7b73f0943}/\texttt{8c2bf4779}, \texttt{c28-ctl} \texttt{rc=0} both OSes, $53/53$ SHA-256 OK,
+  $100\%$ of \texttt{acos\_enc} sites \texttt{e28angle} $6/6$ + \texttt{e28high-short} $4/4$ closed
+  in \texttt{rust57\_s57k\_linux}) \claimref{S57k}. (\texttt{S57i} unused.)
+  &
+  \emph{None} (arm $5+7$ fully closed). \\
+\midrule
+\textbf{4+8} (\texttt{T7077}) &
+  $561{,}680$ first-calc records + $14{,}927$ Z boxes regenerated bit-for-bit
+  \claimref{S48a}; \texttt{V}-analogues \claimref{S48b}; coverage \& orbits
+  \claimref{S48c}--\claimref{S48e}; \locator{wt}{lemZ} \& cutoffs
+  \claimref{S48f}, \claimref{S48g}; $327{,}600$ \texttt{H32}/\texttt{H23}/\texttt{H33} corners
+  \claimref{S48h}; meridian kernels \texttt{z43radius}/\texttt{a51radius} \& guards
+  \claimref{S48i}; global assembly \claimref{S48j}; meridian semantics \&
+  quadrature lower bounds (\texttt{lf48s}, \texttt{lf48s\_verify}, \texttt{analytic\_proofs})
+  \claimref{S48l};
+  \textbf{S48k} (\texttt{b12fce56} $100/100$ + \texttt{adbf0608} $120/120$ dual-mesh,
+  $6{,}377{,}426$ nodes, $6/6$ modules \texttt{SOUND} in \texttt{rust48\_s48k\_linux},
+  zero caveats) \claimref{S48k}.
+  &
+  \emph{None} (arm $4+8$ fully closed). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Mixed exact Rust closure of \texttt{6+6} \texttt{c27up}}\label{subsec:c27up-mixed}
+
+The final $6+6$ cover \texttt{c27up} admits two independent exact closures:
+Closeout~A (\texttt{shared\_terminal\_axial}: \texttt{corners.py} plus
+\texttt{\#[forbid(unsafe\_code)]} Rust \texttt{shear.rs}, zero seam gap,
+$9/9$ Rust and $6/6$ Python negative controls rejected with code~$1$) and
+Closeout~B (the mixed exact Rust proof detailed below and in
+Table~\ref{tab:c27up-mixed}). Specifically, Closeout~B partitions each of the
+two $\gamma$-slabs
+($\texttt{g0a}$: $\gamma \in [-1, -49/50]$; $\texttt{g0b}$: $\gamma \in [-49/50, -4/5]$)
+at scale $\BSCALE = 2^{48}$ into $4{,}096 = 2^{12}$ closed depth-$12$ parent boxes,
+conserving exact $5$-dimensional integer volume with zero gap across the shared
+cut face $\gamma = -49/50$. Under our mixed exact Rust proof (\texttt{rust66\_s66p\_tail},
+commit \texttt{ec4c6f577}, audited \texttt{SOUND} in \texttt{rust66\_mixed\_audit}),
+$8{,}179$ parents are excluded by direct exact \texttt{cov4b}/\texttt{tri2} Rust
+covers, and the complementary $13$ parents ($4$ in \texttt{g0a}:
+\texttt{3528, 3530, 3534, 3535}; $9$ in \texttt{g0b}:
+\texttt{3419, 3528, 3530, 3532, 3534, 3535, 3560, 3564, 3565}) are excluded by
+the standalone exact Rust sheared-section verifier \texttt{src/tail13.rs}
+(SHA-256 prefix \texttt{a1ec1f110bcf4776}, compiled with
+\texttt{-O -C overflow-checks=yes -D warnings}, zero floats). These $13$
+replacements are standalone sheared-section exclusions, \emph{not} direct
+\texttt{cov4b} passes; physical clipping to $\gamma \in [-1, -4/5]$
+($t = (1+\gamma)/2 \in [0, 0.10]$) removes only $< 2^{-48}$ dyadic outward-rounding
+padding above $-4/5$, losing zero physical points.
+
+Table~\ref{tab:c27up-mixed} records the exact reconciled tree counts. Per slab,
+$4{,}095$ internal join nodes assemble the $4{,}096$ parents, and the full binary
+tree identity $\text{nodes} + 1 = 2 \cdot \text{leaves}$ holds identically.
+Explicitly excluded from these totals are the enclosing union proof
+($13{,}113$ nodes), the Node/JS replay, refined child duplicate logs,
+unfinished searches, and overlapping local racers. Both Linux and cloud
+x86\_64 replays match bit-for-bit; the mutation control
+\texttt{tail13 {-}{-}control} exits with code~$1$ (\texttt{UNRESOLVED no\_A\_cut}),
+and \texttt{reconcile\_mixed.py} catches $6/6$ negative controls.
+
+\begin{table}[htbp]
+\centering
+\caption{Exact mixed Rust reconciliation of \texttt{6+6} \texttt{c27up}
+($8{,}179$ direct \texttt{cov4b}/\texttt{tri2} covers plus $13$ standalone
+\texttt{tail13.rs} sheared-section exclusions; enclosing union of $13{,}113$
+nodes, JS replay, refined duplicates, and local racers excluded).}
+\label{tab:c27up-mixed}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Slab & Direct & Shear & Join & Total parents & Total nodes / leaves & Min shear gap \\
+\midrule
+\texttt{g0a} & $4{,}092$ & $4$ & $4{,}095$ & $4{,}096$ & $16{,}338{,}499$ / $8{,}169{,}250$ & $699 \times 10^{-6}$ \\
+\texttt{g0b} & $4{,}087$ & $9$ & $4{,}095$ & $4{,}096$ & $24{,}855{,}649$ / $12{,}427{,}825$ & $11 \times 10^{-6}$ \\
+\midrule
+\textbf{Sum} & $8{,}179$ & $13$ & $8{,}190$ & $8{,}192$ & $41{,}194{,}148$ / $20{,}597{,}075$ & $11 \times 10^{-6}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\medskip
+\noindent\closeoutpending{X3, X4}{%
+Zero computational \texttt{A}-rows remain across all three live arms
+(\texttt{S66p}, \texttt{S66m2}, \texttt{S66p2}, \texttt{S66u}, \texttt{S57k},
+and \texttt{S48k} are all closed with zero caveats; 100 atomic claims:
+\texttt{E}~42, \texttt{P}~50, \texttt{A}~8). Only formalization of
+$F \ne 13$ inside Lean~4 \claimref{X4} and the remaining informal Lean~4
+hypotheses \texttt{hLow}, \texttt{hCEN}, \texttt{hTreeCensus} and \texttt{hNT}/\texttt{hBodyNT} \claimref{X3} (plus the optional alternative
+\texttt{RES} route \claimref{R1}, not required by the primary route) remain outside
+the current Lean~4 formalization scope.}

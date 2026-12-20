@@ -1,0 +1,13 @@
+a24 sign 1 level 4 delta 0 leaves 1 PASS
+a24 sign 1 level 4 delta 2 leaves 1 PASS
+a24 sign 1 level 5 delta 0 leaves 1 PASS
+a24 sign 1 level 5 delta 2 leaves 1 PASS
+a24 sign -1 level 4 delta 0 leaves 1 PASS
+a24 sign -1 level 4 delta 2 leaves 1 PASS
+a26 sign 1 level 4 delta 0 leaves 1 PASS
+a26 sign 1 level 4 delta 2 leaves 1 PASS
+a26 sign 1 level 5 delta 0 leaves 1 PASS
+a26 sign 1 level 5 delta 2 leaves 1 PASS
+a26 sign -1 level 4 delta 0 leaves 1 PASS
+a26 sign -1 level 4 delta 2 leaves 1 PASS
+PASS

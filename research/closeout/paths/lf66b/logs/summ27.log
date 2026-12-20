@@ -1,0 +1,7 @@
+records 82 distinct keys 82
+stored == ours: {'n': 82, 'count': 82, 'g': 82, 'sc': 82, 'worst': 82}
+exact Phi_hi < 0: 82 / 82 ; maximising entry = archive worst entry: 82
+largest Phi_hi -0.48386376265085806 at {'s': None, 't': None, 'b': 1300, 'k': 1255} stored g+sc -4838635
+Phi_hi - (g+sc)/1e7 in [-5.737e-07, -1.158e-07]
+entries in the Pareto fronts 3718
+ALL REPRODUCED AND NEGATIVE

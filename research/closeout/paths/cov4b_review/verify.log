@@ -1,0 +1,22 @@
+[1/5] Checking outward-rounding primitives, cheb, G_k, and Fifth tables...
+  [1/5] PASS
+[2/5] Checking fifth-direction inequality on exact rational weak-blocker chains...
+  [2/5] PASS (1280 exact rational chain-ray-interval evaluations, 0 floats)
+[3/5] Checking incl_test5 linearization, ray-owner ties, integer edge proof, --tri2, and cov4 parity...
+  [3/5] PASS (18 incl_test5 direct checks, 210 exact --tri2 boundary checks)
+[4/5] Running mandatory negative / mutation controls (all must be caught)...
+  [4/5] PASS (all 6 negative controls caught: a0=15, noG=76, A_RANGE_miss=True, flip=1, lin_x3=1, tie_drop=322894270105950>99560289697604)
+[5/5] Replaying lf66d fifthcheck.py and fifthgain.py from /tmp/cov4b_src and matching logs...
+  matched ctl_fifthcheck_k1.log: fifthcheck k 1 m 12 bad None N 4000 seed 1 tests 16000 violations 0 max(actual - bound) -4.1322500976548326e-13
+  matched ctl_fifthcheck_k1_bad_a0.log: fifthcheck k 1 m 12 bad a0 N 4000 seed 1 tests 16000 violations 41 max(actual - bound) 0.07748599383240556
+  matched ctl_fifthcheck_k1_bad_noG.log: fifthcheck k 1 m 12 bad noG N 4000 seed 1 tests 16000 violations 3177 max(actual - bound) 1.4239025207819063
+  matched ctl_fifthcheck_k1_m4.log: fifthcheck k 1 m 4 bad None N 4000 seed 3 tests 16000 violations 0 max(actual - bound) -3.624808786462097e-13
+  matched ctl_fifthcheck_k2.log: fifthcheck k 2 m 12 bad None N 4000 seed 1 tests 16000 violations 0 max(actual - bound) -0.00014677651956468418
+  matched ctl_fifthcheck_k3.log: fifthcheck k 3 m 12 bad None N 4000 seed 1 tests 16000 violations 0 max(actual - bound) -0.000309825511187696
+  matched ctl_fifthcheck_k3_bad_noG.log: fifthcheck k 3 m 12 bad noG N 4000 seed 1 tests 16000 violations 1885 max(actual - bound) 1.077632472202122
+  matched ctl_fifthcheck_k3_m96.log: fifthcheck k 3 m 96 bad None N 4000 seed 3 tests 16000 violations 0 max(actual - bound) -0.00036222027327319217
+  matched ctl_fifthgain.log: fifthgain N 300 seed 2 fifth 4 12 bad None checked 224 violations 0 max gain/(direct - base) 0.9999
+  matched ctl_fifthgain_bad_x3.log: fifthgain N 300 seed 2 fifth 4 12 bad x3 checked 224 violations 104 max gain/(direct - base) 0.9999
+  matched ctl_fifthgain_m4_96.log: fifthgain N 60 seed 3 fifth 4 96 bad None checked 45 violations 0 max gain/(direct - base) 0.964
+  [5/5] PASS (11/11 lf66d ctl_fifth* logs matched identically)
+ALL CHECKS PASS in 112.13s

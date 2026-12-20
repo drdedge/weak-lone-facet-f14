@@ -1,0 +1,5 @@
+# replay: cd /tmp && python3 -IB $D/cov4b.py c27up --set 4 -49/50 -4/5 --fifth 4 96 --alphas 0,5,10,15,20,28,35,42,55   (D=research/closeout/paths/lf66d)
+cov4b c27up fifth 4 96 corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '3963/5000'), ('4/5', '1'), ('-49/50', '-4/5')] max 20000000
+  progress 100000 9 2821 s
+rc=143
+rc=STOPPED: moved to local18 (owner's 18-core run), 20 Dec

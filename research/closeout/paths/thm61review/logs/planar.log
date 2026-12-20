@@ -1,0 +1,13 @@
+cmd: research/closeout/paths/thm61review/rv_planar.py 7 3000 1500
+random polygons: 3000, A range [0.5007, 1.9802]
+triangle with vertex (-2,0): A = 2, l63 = 0, G = 0
+search rel : min 2.161544e-02 at A = 1.999683 (S+ = 0.00071, S- = -0.00071)
+search vcL : min 0.000000e+00 at A = 0.907652 (S+ = -4.37966, S- = 4.37966)
+search vcU : min 0.000000e+00 at A = 1.017441 (S+ = -3.93053, S- = 3.93053)
+--- smallest exact margins (value, A, where)
+l63  0.000000000e+00  A=2.000000  triangle A=2
+rel  2.161543794e-02  A=1.999683  search-rel
+vcL  0.000000000e+00  A=0.709367  rand0
+vcU  0.000000000e+00  A=0.709367  rand0
+violations: 0
+rc=0

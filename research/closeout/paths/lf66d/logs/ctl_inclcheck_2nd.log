@@ -1,0 +1,3 @@
+# replay: cd /tmp && python3 -IB $D/inclcheck.py 4000 3 --B 1 --A 1/2   (D=research/closeout/paths/lf66d)
+inclcheck N 4000 seed 3 B 1 A 1/2 bad None with triangle 833 violations 0
+rc=0

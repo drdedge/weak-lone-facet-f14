@@ -1,0 +1,4 @@
+rust66_s66p_tail cmd=ctl-fail-exit threads=24
+ctl_fail_exit_c26up_W0.75 | FAIL | shards 1/1 | nodes 50001 | leaves 24991 {prefix_A: 107, radius_A: 2173, prefix_B: 26, radius_B: 2572, axial: 302, volume: 411, inclined: 4755, plane_A: 6790, plane_B: 7855} | corr (own:408229 oth:205626 iA:50201 iB:67653 f5:0 t2:0) | min_gap 1.848916e-5 | csum de45c3de001a285b | 5.530s
+  unresolved box: [(0.09375, 0.109375), (0.640625, 0.6484375), (0.125, 0.140625), (0.6640625, 0.671875), (-0.96875, -0.9375)]
+exit_code=1

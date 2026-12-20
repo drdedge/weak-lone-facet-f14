@@ -1,0 +1,7 @@
+rust66_r10deps_fix | mode=c18proof_m11 | threads=4 | S=2^40 | BSCALE=2^48
+  [c18proof_m11_23] progress 128/512 shards (0.5s)
+  [c18proof_m11_23] progress 256/512 shards (0.6s)
+  [c18proof_m11_23] progress 384/512 shards (5.7s)
+  [c18proof_m11_23] progress 512/512 shards (24.7s)
+c18proof_m11_23[0..512] | PASS | nodes 243406 | leaves 121959 ([19328, 1991, 83927, 16713, 0, 0]) | min_gap 5.714635e-5 | csum 08d50947b3ee91b2 | 24.724s
+OVERALL: PASS

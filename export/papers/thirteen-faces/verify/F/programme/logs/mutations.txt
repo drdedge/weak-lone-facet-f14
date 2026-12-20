@@ -1,0 +1,41 @@
+twelve-cleanroom/test_mutations.py
+Both readers rejected the superseded parent-radius probe.
+Both readers rejected dropped leaves, extra data, wrong signs, false discards and a shrunken exterior bound.
+programme/smallnorm/mutations.py
+primary rejected 7 damaged records
+independent rejected 7 damaged records
+programme/audit38/mutations.py
+accepted main
+rejected main missing subtree
+rejected main trailing split
+rejected main Boolean
+rejected main float
+rejected main bad code
+rejected main false algebraic root
+rejected main oversize probe
+rejected main missing probe field
+rejected main invalid sharing
+accepted T6596
+rejected T6596 missing subtree
+rejected T6596 trailing split
+rejected T6596 Boolean
+rejected T6596 float
+rejected T6596 bad code
+rejected T6596 false algebraic root
+rejected T6596 oversize probe
+rejected T6596 missing probe field
+rejected T6596 invalid sharing
+rejected invalid multi-angle range
+rejected unsplittable angular bin
+rejected T6596 unproved box
+programme/split38/test_mutations.py
+14 malformed streams rejected, unsplittable and angle guards and attachment guard passed
+closed integer split retained
+conditional cap needed at crossing three sample
+impossible short target rejected
+programme/audit38/check56.py
+retained, upper subset, impossible, delegated probes [2865, 229, 70, 16643]
+paired budgets 76 reversed fans 20
+last inclination tangent 2585/3637
+synthetic rays with exact angle and length checks 7084
+5+6 plus free depth two [(12, 2923), (13, 2923), (13, 7481), (13, 7653)]

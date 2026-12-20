@@ -1,0 +1,31 @@
+# replay: cd /tmp && python3 -IB $D/cov2.py c22m0   (D=research/closeout/paths/lf66d)
+cov2 c22m0 corr True absw True fan 89 tilts [(18, 100), (24, 100), (12, 100), (32, 100), (7, 100), (42, 100), (55, 100)] box [('0', '1/10'), ('350877/500000', '1'), ('1/10', '93/100'), ('350877/500000', '1'), ('-1', '7/10')] max 8000000
+  progress 100000 11 140 s
+  progress 200000 9 314 s
+  progress 400000 11 617 s
+  progress 500000 7 740 s
+  progress 600000 15 869 s
+  progress 800000 15 1123 s
+  progress 900000 13 1251 s
+  progress 1100000 19 1484 s
+  progress 1500000 13 1973 s
+  progress 1700000 17 2233 s
+  progress 2200000 13 2903 s
+  progress 2300000 13 3035 s
+  progress 2500000 15 3300 s
+  progress 2600000 19 3431 s
+  progress 3000000 21 3945 s
+  progress 3100000 19 4076 s
+  progress 3300000 21 4324 s
+  progress 3500000 19 4558 s
+  progress 4200000 17 5335 s
+  progress 4500000 17 5693 s
+  progress 4600000 19 5808 s
+  progress 4700000 19 5927 s
+  progress 4800000 11 6052 s
+  progress 4900000 15 6171 s
+  progress 5000000 17 6284 s
+  progress 5200000 13 6511 s
+  progress 5400000 11 6752 s
+cov2 c22m0 corr True PASS nodes 5597845 leaves {'plane_marked': 987559, 'plane_other': 1811364} sum 2798923 corr-uses {'own': 34113288, 'oth': 12804762} min gap 5.729816621169448e-10 time 6992.5
+rc=0

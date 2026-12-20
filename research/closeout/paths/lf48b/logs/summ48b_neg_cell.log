@@ -1,0 +1,18 @@
+{"files": 67, "replayed": 67, "missing": [], "not_equal": [], "stages": 270, "corners": 327600, "exact_nonneg": 0, "worst_exact": -591485, "worst_exact_float": -5.379524736781605e-07, "worst_at": ["h44outside_40_3.json", 0, {"exact": -591485, "exact_float": -5.379524736781605e-07, "at": [-1, 7, 9, 1], "loc": [2357, 10, 37, 6, 3, 4]}]}
+Traceback (most recent call last):
+  File "research/closeout/paths/lf48b/summ48b.py", line 167, in <module>
+    main()
+    ~~~~^^
+  File "research/closeout/paths/lf48b/summ48b.py", line 153, in main
+    hside(z, arm)
+    ~~~~~^^^^^^^^
+  File "research/closeout/paths/lf48b/summ48b.py", line 108, in hside
+    hrow(z, 'H' + str(arm) + '3', [(f'{stem}_{z}_{j}.json', False)],
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         {(l, r, x, y) for l, r in pairwise(ls) for x, y in seq}, 150 if arm == 2 else 165)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "research/closeout/paths/lf48b/summ48b.py", line 90, in hrow
+    assert set(pending) == expected and not any(pending.values()), (z, lab, expected - set(pending))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (40, 'H33', set())
+rc=1

@@ -1,0 +1,3 @@
+rust66_s66u_fix (ArmTree pairing) | mode=tiling | threads=4 | S=2^40
+DOMAIN TILING CHECK: PASS (9 grid cells in [.1,1.4]^2 covered; Step 1 s=[.24,.708], Step 3 s=[.24,.50])
+OVERALL: PASS

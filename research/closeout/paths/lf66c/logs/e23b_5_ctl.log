@@ -1,0 +1,15 @@
+  progress 50000 11 46 s
+  progress 100000 13 89 s
+  progress 150000 7 147 s
+  progress 200000 7 188 s
+  progress 250000 9 244 s
+  progress 300000 15 302 s
+  progress 350000 13 371 s
+  progress 400000 19 445 s
+  progress 450000 17 518 s
+  progress 500000 17 597 s
+  progress 700000 17 908 s
+  progress 750000 19 986 s
+e23b mode 5 rho_hi 21/25 control FAIL nodes 800001 leaves {'plane_marked': 82992, 'turn': 68772, 'prefix': 2086, 'plane_other': 222714, 'axial': 23432} sum 399996 min gap 3.5792145354207605e-06 time 1051.5
+unresolved box [(0.310703125, 0.32475), (0.8097586875, 0.81191878125), (0.9375, 1.0), (0.96875, 0.984375), (-0.625, -0.5)]
+rc=0

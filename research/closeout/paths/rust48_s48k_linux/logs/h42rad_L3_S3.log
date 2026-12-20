@@ -1,0 +1,2 @@
+{"case":"h42rad_L3_S3","ok":true,"nodes":145551,"leaves":72776,"infeas":6285,"sec_leaves":61438,"vol_leaves":5053,"tree_id":true,"min_margin":54728182,"detail":"L3xS3 vol=true","sec":38.063}
+exit_code=0 wall_s=39

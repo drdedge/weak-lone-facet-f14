@@ -1,0 +1,4 @@
+{"neg": "mid +3%", "key": [800, 850, 0, 40, 1], "result": "FAIL AssertionError"}
+{"neg": "top +3%", "key": [800, 850, 0, 40, 1], "result": "FAIL AssertionError"}
+{"neg": "slope +3%", "key": [800, 850, 0, 40, 1], "result": "FAIL AssertionError"}
+{"neg": "low +3%", "key": [800, 850, 0, 40, 1], "result": "FAIL AssertionError"}

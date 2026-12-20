@@ -1,0 +1,14 @@
+.lake/
+target/
+__pycache__/
+*.pyc
+*.pyo
+*.aux
+*.log.tmp
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+research/closeout/paths/pub_package/build/*.pdf
+research/closeout/paths/pub_package/build/*.log

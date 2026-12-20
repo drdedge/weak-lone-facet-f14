@@ -1,0 +1,24 @@
+cmd: python3 -IB rv_algebra.py
+PASS  (6.3)  3s^4-4s^3+1 = (s-1)^2 (3s^2+2s+1)
+PASS  (6.3)  3s^2+2s+1 has no real root (disc<0)
+PASS  (6.3)  identity at 2000 rational points
+PASS  Lemma 1.2(c)  C = T D for continuous selections with zero terminal width (300 cases)
+PASS  AM-GM  s^3-3s+2 = (s-1)^2 (s+2)
+PASS  (6.8a) 3 int y^2 (g - y g') = 12 int y^2 g for g(1)=0 (200 polynomials)
+PASS  Jensen target: int_0^R D(sqrt(p/R)) dp = R C/3 (polynomial h, 200 cases)
+PASS  (6.13) affine equality 12 int_0^1 (1+ct)^2 = (3+2c)^2+3
+PASS  (6.13) 12 int f^2 >= d^2+3 on 4000 random concave PL f (sign-unrestricted); min gap 0.000e+00
+PASS  A^2(B0-C0) = (3A+2)^2 - A^6 = (2-A)(A+1)^2(A^3+3A+2)
+PASS  3 C0 - (A+1)^4 = 2 (A-2)^2 (A+1)^2
+PASS  Lemma 6.3: (B0-C0)^2/(16 A^2 C0) <= G(A) for A<=2, B0<C0 for A>2, chain identities (3000 rational points)
+PASS  q^2/T^3+3T >= 4 sqrt(q): quartic 3s^4-4s^3+1 has exactly the double root s=1 on (0,inf)
+PASS  G' : a N' - 6 N = (2-a) Q1, Q1 < 0 on (0,2]
+PASS  G'': a^2 N'' - 12 a N' + 42 N > 0 on (0,2]
+PASS  (G o cbrt)'': a^2 N'' - 14 a N' + 54 N > 0 on (0,2]
+PASS  G is C^1 at a = 2: N(2) = N'(2) = 0
+      Q1(0)=-48  P2(0)=672  P3(0)=864  (signs as a -> 0+)
+PASS  score: convexity in the five ratios, 200000 random chords (float); min gap 4.60e-06
+PASS  counterexample (two variables): (1-x)_+(1-y)_+ violates midpoint convexity
+PASS  Lemma 6.4: combined ratio = sum omega_k (a_k/m_k), omega_k = alpha_k m_k / sum (500 cases)
+ALL PASS
+rc=0

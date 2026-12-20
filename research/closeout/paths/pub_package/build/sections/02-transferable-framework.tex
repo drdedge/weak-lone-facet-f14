@@ -1,0 +1,181 @@
+% 02-transferable-framework.tex
+
+\section{Transferable Mathematical and Algorithmic Framework}\label{sec:framework}
+
+\subsection{Weak-blocker trees and acyclicity}\label{subsec:weak-blocker-trees}
+
+For any centred monostable polytope $K$ with stable root facet $0$, every
+unstable facet $i \ne 0$ admits a weak blocker $p(i) \ne i$ satisfying
+$\norm{q_i}^2 \le q_i \cdot q_{p(i)}$. By Cauchy--Schwarz, whenever
+$q_{p(i)} \ne q_i$ (guaranteed since distinct facets have distinct polar
+vectors $q_j$),
+\[
+  \norm{q_i}^2 \le q_i \cdot q_{p(i)} < \norm{q_i}\norm{q_{p(i)}}
+  \implies \norm{q_i} < \norm{q_{p(i)}}.
+\]
+Strict increase of Euclidean norm along $i \mapsto p(i)$ prevents cycles and
+forces every path to terminate at the unique unblocked root $0$ \claimref{J13}.
+This argument requires zero general-position assumptions and is formalized in
+Lean~4 for arbitrary facet count $n + 1$ as \texttt{LeanGeom.parent\_acyclic}
+and \texttt{LeanGeom.br\_of\_mono} \claimref{X5}. Consequently, the entire
+tree reduction and weak-comparison census survive intact under boundary ties.
+
+\subsection{Frame-only closed limits: \locator{wt}{lemZ} and \texorpdfstring{\locator{wt}{thm61p}}{Theorem 6.1'}}\label{subsec:lemma-z}
+
+In \locator{lf}{sec6} of \cite{jiang2026lonefacet}, the two-sided section test
+\locator{lf}{thm61} initially assumes every facet pole $q_j$ has nonzero
+component $b_j = q_j \cdot K \ne 0$ along the unit chord direction $K$
+(temporarily adopting the notation of \cite{jiang2026lonefacet} for this
+direction), so that the chord length $W(x,z)$ vanishes on the projection
+boundary $\partial D$. Rows with $b_j = 0$ (facets parallel to $K$, notably
+the root facet $\tau = 0$ in the $6+6$ arm) cut the $(x,z)$-plane along
+$u_j x + c_j z \le 1$, where the chord need not vanish. Perturbing the polytope
+$P$ to remove zero rows is unsound at boundary ties.
+
+Instead, we hold $P$ fixed and perturb only the frame direction
+$K_\varepsilon = K + \varepsilon E$ ($\varepsilon \to 0^+$) with $q_j \cdot E \ne 0$
+for all $j \in Z_0 = \{j : b_j = 0\}$ \claimref{J9}, \claimref{J12}. Each zero
+row acquires effective height $H_j^\varepsilon = (\varepsilon |q_j \cdot E|)^{-1} \to \infty$
+and wall time $t_j = -1/u_j$ if $u_j < 0$ (else $t_j = \infty$). Under the
+three closed-limit conditions:
+\begin{enumerate}[label=(Z\arabic*)]
+  \item axis cutoffs satisfy $T_b \le t_j$ and $T_{\varsigma(j)} \le t_j$
+  for every side map $\varsigma : Z_0 \to \{+,-\}$;
+  \item assigned trial domains $\Omega_{\varsigma(j)}$ lie in
+  $\{t \le T_\Omega(1 - \ell)\}$ for some \emph{finite} $T_\Omega \le t_j$
+  (even when $t_j = \infty$, e.g.\ $T_\Omega = 2.32$ for the $6+6$ root row);
+  \item unassigned domains $\Omega_{-\varsigma(j)}$ lie in $\{t \le t_j\}$;
+\end{enumerate}
+contracting trials $(t,\ell) \mapsto (\rho t, \ell)$ ($\rho \uparrow 1$) keeps
+every zero row strictly inactive in the limit without perturbing $P$.
+The wall-time condition \locator{wt}{lemW} is certified across all $25$
+intervals ($23$ classes) by three independent exact verifiers, with thinnest
+positive margin $+0.00122$ on $4+8$ $L_8$, $b \in [0.30, 0.40]$ ($6+6$:
+$2.35741 > 2.32$; $5+7$: $2.14729 > 2.14\lambda$) \claimref{J10}. Because the
+activity bonus of \locator{lf}{lem62} does not pass to the frame limit, we
+verified by read-only kernel audit (\locator{wt}{lemA}) that every live kernel
+evaluates $h w_0 + d w_1 / 2 - c w_3$ with constant $c$ per row and never
+invokes the activity bonus \claimref{J11}. Both \locator{wt}{lemZ} and the
+parallel-row extension \locator{wt}{thm61p} hold with no body perturbation
+\claimref{J9}, \claimref{J12}.
+
+\subsection{Corrected \locator{lf}{sec6} coupling and quadrature theory}\label{subsec:sec6-theory}
+
+Our independent re-derivation and review of \locator{lf}{sec6} \claimref{J6},
+\claimref{J7} (\texttt{research/closeout/paths/thm61/} and \texttt{thm61review/}) established
+full validity on finite partitions while isolating three critical refinements:
+
+\begin{enumerate}
+  \item \emph{Elementary SOS proof of \locator{lf}{lem64} (interpolation convexity):}
+  The score
+  \[
+    \Phi(m, n_+, l_+, n_-, l_-, b)
+    = \sum_{\sigma \in \{+,-\}} \left(3 + 2\left(\frac{n_\sigma}{m}\right)^{-1/3}
+      - \left(\frac{l_\sigma}{m}\right)^{2/3}\right)
+      + G\!\left(\left(\frac{b}{m}\right)^{1/3}\right)
+  \]
+  uses the height-mismatch penalty
+  $G(a) = \frac{3}{16} \pos{2 - a}^2 (1 + 3/a^2 + 2/a^3)^2$.
+  The preprint's prose invokes ``products of nonnegative decreasing convex
+  functions are convex,'' which is false in several variables (e.g.\
+  $\pos{1-x}\pos{1-y}$ is not convex). In fact, $G$ and $\beta \mapsto G(\beta^{1/3})$
+  are single-variable functions: writing $G(a) = \frac{3}{16}\max(0, H(a))^2$
+  with $H(a) = (2 - a)(1 + 3/a^2 + 2/a^3)$, we obtain exact rational
+  sum-of-squares (SOS) certificates:
+  \begin{align*}
+    H'(a) &= -\frac{(a^2 - 3/2)^2 + 8a + 39/4}{a^4} < 0 && (a > 0),\\
+    H''(a) &= \frac{6(8 + 4a - a^2)}{a^5} > 0 && (a \in (0, 2]),\\
+    \frac{d^2}{d\beta^2} H(\beta^{1/3}) &= \frac{2(a^2 - 3)^2 + 40a + 54}{9 a^9} > 0
+      && (\beta = a^3 > 0).
+  \end{align*}
+  Together with elementary clamping across $a = 2$, these identities prove
+  convexity of $\beta \mapsto G(\beta^{1/3})$ and joint convexity of $\Phi$
+  in Lean~4 (\texttt{LeanGeom/Sec6Algebra.lean}, theorems \texttt{secG\_convexOn},
+  \texttt{secG3\_convexOn}, \texttt{score5\_r11\_jensen}) without Sturm
+  sequences.
+
+  \item \emph{Zero-slack sharpness of \locator{lf}{thm61}:} Contrary to an
+  early heuristic remark suggesting $\Phi \ge 0.06$, optimization over
+  centred tetrahedra achieves $\Phi = 8.642797 \times 10^{-4}$ with exact
+  $M, N, N_\sigma$ and optimized trials, approaching $0$ as $A \to 2$
+  \claimref{J6}. Consequently, every record exclusion rests solely on strict
+  negative score $\Phi < 0$ over closed boxes, never on an unproved gap in
+  \locator{lf}{thm61}.
+
+  \item \emph{Vertex-nodal discipline in \locator{wt}{prop53} (midpoint counterexample):}
+  In the trial inequality \claimref{J7}, a quadrature rule with positive
+  weights is a sound lower bound for a concave integrand $f$ only when applied
+  to the \emph{vertex nodal values} of the piecewise affine interpolant.
+  Evaluating a positive Simpson/midpoint rule directly at edge midpoints
+  can overestimate a concave function: an explicit counterexample
+  (\texttt{rv\_trial.py} T5) yields $-8 > -17/2$ against the true integral. Both
+  our $6+6$ (\texttt{R12}) \claimref{S66t} and $5+7$ (\texttt{V5}) \claimref{S57d}
+  quadrature rebuilds, as well as the $4+8$ transport quadrature audit
+  (\texttt{lf48s}) \claimref{S48l}, verify positive jump weights and strictly
+  vertex-nodal evaluation.
+\end{enumerate}
+
+\subsection{Exact \texttt{i128}/\texttt{U256} outward rounding and the 4-class anti-bug taxonomy}\label{subsec:antibug-taxonomy}
+
+All numerical arm-cover exclusions in our verification stack use exact integer
+fixed-point arithmetic ($S = 2^{40}$, $\BSCALE = 2^{48}$) with strict outward
+rounding (\texttt{muld}/\texttt{divd} flooring toward $-\infty$ for lower bounds,
+\texttt{mulu}/\texttt{divu} ceiling toward $+\infty$ for upper bounds, exact integer square
+roots \texttt{sqd}/\texttt{squ}), zero floating-point decisions, closed box splitting
+$(l,m)$ and $(m,h)$, and strict acceptance inequality (Decision~6: positive
+integer gap or $\lfloor 10^9 N_{\mathrm{lo}} / M_{\mathrm{hi}} \rfloor > 10^9$).
+
+Independent line-by-line auditing of initial Rust solver ports in
+\texttt{research/\allowbreak closeout/\allowbreak paths/\allowbreak rust66\_audit/} (commit \texttt{c8640ec8}) exposed four
+distinct bug classes, each now guarded by mandatory exact rational negative
+controls in \texttt{check\_audit.py} and \texttt{check\_tail\_audit.py}:
+\begin{enumerate}[label=\textbf{Class~\arabic*:},leftmargin=*]
+  \item \emph{Missing denominator scaling factor.} In \texttt{rust66\_r10deps/\allowbreak src/\allowbreak deps.rs:302}
+  (\texttt{plane\_\allowbreak test\_\allowbreak rotated}, mode \texttt{l22quarter}), omitting one factor of
+  \texttt{td} ($= 100$) in \texttt{td * m\_lo} instead of \texttt{td * td * m\_lo} made \texttt{big\_m}
+  $100\times$ too small, falsely closing $3{,}849 / 19{,}036$ leaves ($783/1024$
+  in \texttt{22}, $379/1024$ in \texttt{32}, $2{,}687/16{,}988$ in \texttt{33}). The control missed
+  it because \texttt{l22quarter\_ctl} bypassed \texttt{plane\_\allowbreak test\_\allowbreak rotated}. Held from credit
+  \claimref{S66p2}; resolved structurally in \texttt{rust66\_\allowbreak s66p\_\allowbreak tail} (\texttt{068f174b})
+  and \texttt{rust66\_\allowbreak r10deps\_\allowbreak fix} via unified \texttt{plane\_\allowbreak test(..., rot)}.
+  \item \emph{Signed outward-rounding direction inversion.} In \texttt{deps.rs:737}
+  (\texttt{e17prefix}), \texttt{divu(\allowbreak c\_max,\allowbreak s\_min)} when $c_{\max} < 0$ divides a negative
+  numerator by the \emph{smaller} sine, producing a more negative cotangent
+  bound ($\sim 1\%$ underestimation of \texttt{big\_m}); similarly \texttt{deps.rs:776--777}
+  selects \texttt{st0} instead of \texttt{st1} when $\sin(t_j) < 0$, and \texttt{deps.rs:284, 294}
+  miss sign dispatches. Every signed \texttt{muld}, \texttt{mulu},
+  \texttt{divd}, and \texttt{divu} call site must explicitly dispatch on operand sign.
+  \item \emph{Truncating integer division \texttt{/ 2}.} In \texttt{deps.rs:453, 472-473}
+  (\texttt{c18proof}), \texttt{(S + a1) / 2} and \texttt{(S +- hh) / 2} truncate toward zero rather
+  than using \texttt{div\_ceil\_i128}, introducing a $0.5$-ulp error (swamped there by
+  $\text{min\_gap} \ge 1.39 \times 10^{-7} \approx 150{,}000$~ulps, but unsafe
+  on intervals spanning zero).
+  \item \emph{Inward rounding (\texttt{muld}) on an upper bound.} In
+  \texttt{rust66\_s66u/src/main.rs:195-196} (\texttt{check\_feasible}), \texttt{q\_hi} used
+  \texttt{muld(spec.cap\_ratio, hp.1)} instead of \texttt{mulu} ($< 1$~ulp,
+  $\sim 9 \times 10^{-13}$). Though swamped by $+10^{-4}$ slack in \texttt{l23split}
+  and $\ge 1{,}100$~ulps margin elsewhere, strict soundness requires \texttt{mulu} on
+  every upper bound \claimref{S66u}.
+\end{enumerate}
+
+The subsequent audit \texttt{rust66\_tail\_audit/} (commit \texttt{068f174b}) verified that all
+five modules of \texttt{rust66\_s66p\_tail} (\texttt{6b7d2509}, unchanged in \texttt{2c885805e} and
+extended solely by standalone \texttt{src/tail13.rs} at \texttt{ec4c6f577}) are free of all
+four bug classes, with Linux x86\_64 (\texttt{-C overflow-checks=yes}) reproducing
+every GCP node count, leaf breakdown, and \texttt{min\_gap} bit-for-bit across $14$
+targets and $8$ negative controls.
+
+\subsection{\texttt{H6} weak-tie transfer to mono-unstable polyhedra}\label{subsec:h6-transfer}
+
+The weak-tie discipline and concrete polytope definitions transfer directly to
+the dual mono-unstable vertex problem (\texttt{LeanGeom/\allowbreak MonoUnstableTransfer.lean},
+commit \texttt{362448b0}). On the exact same \texttt{LeanGeom.Polytope} type, we define
+\texttt{UnstableVertex K v} and \texttt{MonoUnstable K} ($\exists! v,\, \mathrm{UnstableVertex}\ K\ v$),
+prove the finite vertex-certificate equivalence \texttt{unstableVertex\_\allowbreak iff\_\allowbreak finset},
+and formalize the rational boundary-tie witness
+\texttt{h6\_weak\_tie\_hazard} with $(a, b) = ((1,0,0), (1,1,0))$ showing that a
+\texttt{ratio <= 1} pruner falsely rejects a valid weak blocker ($\norm{a}^2 \le a \cdot b$)
+whereas strict \texttt{ratio < 1} (\texttt{blocker\_\allowbreak strict\_\allowbreak lt\_\allowbreak one\_\allowbreak iff}) is sound. As a
+multi-equilibrium sanity check, \texttt{regTet\_\allowbreak all\_\allowbreak facets\_\allowbreak stable\_\allowbreak and\_\allowbreak all\_\allowbreak vertices\_\allowbreak unstable}
+proves that the centred regular tetrahedron has $4$ stable facets, $4$ unstable
+vertices, and satisfies neither \texttt{Polytope.Mono} nor \texttt{MonoUnstable}.

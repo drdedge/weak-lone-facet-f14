@@ -1,0 +1,18 @@
+rust66_s66p_tail cmd=fifth_controls threads=4
+fifthcheck k 1 m 12 bad None N 4000 seed 1 tests 16000 violations 0 max(actual - bound) -5.029588e-13
+fifthcheck k 1 m 4 bad None N 4000 seed 3 tests 16000 violations 0 max(actual - bound) -4.601319e-13
+fifthcheck k 2 m 12 bad None N 4000 seed 1 tests 16000 violations 0 max(actual - bound) -2.023082e-4
+fifthcheck k 3 m 12 bad None N 4000 seed 1 tests 16000 violations 0 max(actual - bound) -2.039346e-4
+fifthcheck k 3 m 96 bad None N 4000 seed 3 tests 16000 violations 0 max(actual - bound) -1.233610e-4
+fifthcheck k 1 m 12 bad a0 N 4000 seed 1 tests 16000 violations 52 max(actual - bound) 7.456404e-2
+  control k=1 bad=a0: expected violations>0, got 52 -> CAUGHT
+fifthcheck k 1 m 12 bad noG N 4000 seed 1 tests 16000 violations 3064 max(actual - bound) 1.516015e0
+  control k=1 bad=noG: expected violations>0, got 3064 -> CAUGHT
+fifthcheck k 3 m 12 bad noG N 4000 seed 1 tests 16000 violations 1964 max(actual - bound) 1.135493e0
+  control k=3 bad=noG: expected violations>0, got 1964 -> CAUGHT
+fifthgain N 300 seed 2 fifth 4 12 bad None checked 251 violations 0 max gain/(direct - base) 0.9995
+fifthgain N 60 seed 3 fifth 4 96 bad None checked 49 violations 0 max gain/(direct - base) 0.9702
+fifthgain N 300 seed 2 fifth 4 12 bad x3 checked 251 violations 119 max gain/(direct - base) 0.9995
+  control fifthgain bad=x3: expected violations>0, got 119 (checked 251) -> CAUGHT
+fifth_controls overall: PASS
+exit_code=0

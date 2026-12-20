@@ -1,0 +1,59 @@
+{
+  "spec_version": 1,
+  "project": "LeanGeom",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "auto_implicit": false,
+  "spec_module": "LeanGeom.Spec",
+  "bridge_module": "LeanGeom.SpecBridge",
+  "interval_module": "LeanGeom.IntervalCert",
+  "root_module": "LeanGeom",
+  "spec_allowed_import_prefixes": [
+    "Mathlib"
+  ],
+  "spec_targets": [
+    "LeanGeom.Spec.SpecExistsMono14",
+    "LeanGeom.Spec.SpecFMin14OfNo13",
+    "LeanGeom.Spec.SpecFMin"
+  ],
+  "theorem_names": [
+    "LeanGeom.exists_monostable_14_frozen",
+    "LeanGeom.fmin_eq_14_of_no13_frozen",
+    "LeanGeom.fmin_eq_14_of_x13_frozen",
+    "LeanGeom.fmin_eq_14_body_frozen",
+    "LeanGeom.br_of_mono_frozen",
+    "LeanGeom.nonthin_of_body_nonthin_frozen",
+    "LeanGeom.secG_convexOn_frozen",
+    "LeanGeom.lemma_W_wall_bound_frozen",
+    "LeanGeom.h6_weak_tie_hazard_frozen",
+    "LeanGeom.regTet_all_facets_stable_and_all_vertices_unstable_frozen",
+    "LeanGeom.nonthin_sq_eq",
+    "LeanGeom.wall_cutoff_lt_235741",
+    "LeanGeom.secG_3_2_enclosure",
+    "LeanGeom.secG_interval_3_2_to_7_4",
+    "LeanGeom.secG3_interval_27_8_to_343_64",
+    "LeanGeom.lemma_W_wall_iv_bound",
+    "LeanGeom.lemma_W_concrete_bound_sample"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "forbidden_constructs": [
+    "sorry",
+    "admit",
+    "native_decide",
+    "axiom",
+    "unsafe",
+    "implemented_by",
+    "extern",
+    "set_option",
+    "macro",
+    "macro_rules",
+    "syntax",
+    "elab",
+    "elab_rules"
+  ],
+  "enable_nanoda": false,
+  "nanoda_note": "nanoda is not installed in this VM; Lean 4.36.0 kernel verification, #print axioms checks, Spec.lean import-purity enforcement, and verify.py --tamper enforce the trust boundary."
+}

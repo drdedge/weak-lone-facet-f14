@@ -1,0 +1,7 @@
+a 0 caught nonpositive jump
+a 1 caught nonpositive jump
+a 2 caught nonpositive jump
+b plan 1 with pair 2 h + .02: packed rows differ True caught (record-level effect: rec66 --perturb-plan)
+c0 f=l identity true weights True
+c caught by edge assertion ('edge', (Fraction(52259537, 26202753), 
+CONTROLS ALL CAUGHT

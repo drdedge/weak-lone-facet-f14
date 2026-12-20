@@ -1,0 +1,18 @@
+# VENV_PYTHON -BEs -I envelope.py 1 3000
+A: k=3 N_k = ['0', '-6'] expected ['0', '-6']: OK
+A: k=4 N_k = ['0', '0', '0', '-32'] expected ['0', '0', '0', '-32']: OK
+A: k=5 N_k = ['0', '0', '0', '20', '0', '-120'] expected ['0', '0', '0', '20', '0', '-120']: OK
+A: 6 cos(pi/5)^2 = 3.92705098312 > 1
+A: largest second difference of C_5 on the grid (must be < 0): -3.22396e-8
+B: random chains 3000: violations 0, largest (lhs - rhs)/(|v||q0|) = -0.00085538272
+B: extremal chains: ratio lhs/rhs in [1.0, 1.0] (1 = attained)
+B: control C_d instead of C_(d+1): violated in 55 of 55 extremal chains (must be > 0)
+C: random weak chains used 2766: violations pole 4: 0, pole 5: 0; least relative slack 0.00329879 (pole 4), 0.0156477 (pole 5)
+C: tightness (planar equal turns, delta = 0): L4/H4 - 1 = 2.67276e-51
+C: control (1 + 2 delta/A): fails in 87 chains (must be > 0)
+PASS
+
+real	0m7.779s
+user	0m6.236s
+sys	0m0.031s
+rc=0

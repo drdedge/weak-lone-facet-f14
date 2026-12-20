@@ -1,0 +1,3 @@
+# replay: cd /tmp && python3 -IB $D/fifthcheck.py 4000 1 --k 3 --bad noG   (D=research/closeout/paths/lf66d)
+fifthcheck k 3 m 12 bad noG N 4000 seed 1 tests 16000 violations 1885 max(actual - bound) 1.077632472202122
+rc=0

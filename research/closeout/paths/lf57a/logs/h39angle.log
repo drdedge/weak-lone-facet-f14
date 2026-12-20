@@ -1,0 +1,10 @@
+tmp/h39angle.txt sha256 fe1dbaaf2d7224d6  rows 182  beta 3/5  times 14
+prefix: first-pole support <= 0.775000 < 1, second-pole support <= 0.983572 < 1
+h40lower floor at b=-.14: k_L >= 1.06978138 > 1.0694
+suffix 5: 21 boxes, disjoint interiors, volume sum == domain volume: True; least N-8M (ours) = 5.53341471
+suffix 4: 118 boxes, disjoint interiors, volume sum == domain volume: True; least N-8M (ours) = -4.37013236
+suffix 3: 43 boxes, disjoint interiors, volume sum == domain volume: True; least N-8M (ours) = 2.10315630
+least negative-side slack over all 23296 row tests: 4.344e-07
+combined gap N-8M >= 1.16328236 (> 0: True)
+rc=PASS
+rc=0

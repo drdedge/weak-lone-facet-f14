@@ -1,0 +1,6 @@
+class	proves	tie_status	tie_text_ours	tie_text_pre	reproduced_indep	n
+arm-closed	both	UNKNOWN	YES	NO	NO	2
+census-excluded	both	UNKNOWN	YES	YES	NO	133
+census-excluded	both	UNKNOWN	YES	YES	YES	11347
+census-excluded	both	YES	YES	YES	YES	1001
+live-arm	preprint	UNKNOWN	NO	YES	NO	3

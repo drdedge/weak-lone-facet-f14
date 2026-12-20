@@ -1,0 +1,43 @@
+# replay: cd /tmp && python3 -IB $D/cov4.py c26up --set 4 -1 -3/4   (D=research/closeout/paths/lf66d)
+cov4 c26up corr True absw True box [('-1', '1'), ('0', '1'), ('-1', '1'), ('0', '1'), ('-1', '-3/4')] max 20000000
+  progress 300000 23 746 s
+  progress 400000 15 1045 s
+  progress 700000 23 1884 s
+  progress 800000 23 2166 s
+  progress 900000 19 2426 s
+  progress 1000000 17 2707 s
+  progress 1100000 19 3011 s
+  progress 1400000 23 3944 s
+  progress 1500000 23 4262 s
+  progress 1600000 25 4595 s
+  progress 1700000 23 4923 s
+  progress 1800000 25 5259 s
+  progress 2000000 25 6042 s
+  progress 2100000 25 6377 s
+  progress 2200000 25 6725 s
+  progress 2300000 27 7117 s
+  progress 2500000 27 7855 s
+  progress 2700000 29 8530 s
+  progress 2800000 27 8848 s
+  progress 2900000 27 9176 s
+  progress 3000000 25 9552 s
+  progress 3100000 27 9886 s
+  progress 3300000 25 10530 s
+  progress 3400000 27 10871 s
+  progress 3500000 29 11209 s
+  progress 3600000 27 11607 s
+  progress 3800000 29 12296 s
+  progress 3900000 27 12615 s
+  progress 4000000 31 12945 s
+  progress 4100000 31 13315 s
+  progress 4300000 29 13984 s
+  progress 5000000 27 16386 s
+  progress 5200000 29 17217 s
+  progress 5500000 27 18485 s
+  progress 5800000 33 19751 s
+  progress 6100000 33 20904 s
+  progress 6200000 35 21231 s
+  progress 6400000 35 21868 s
+  progress 6600000 29 22593 s
+rc=143
+rc=STOPPED: moved to local18 (owner's 18-core run), 20 Dec

@@ -1,0 +1,5 @@
+Part A exact (Q(rho)): leading minors 7318, stationarity 7318, E(X) identities 4232, slope-formula constant sets 34: ALL PASS
+Part B random weak chains (3000, seed 11, ties ~45 %): least margins (4.18) 1.0846e-5, (4.19) 0.005035, (4.20) 0.0085355; violations 0
+equality family (300 bent equal-turn chains): |margin| <= 1.47e-39 (equality), least |W_1| = 0.0058 (> 0: the quadratic term is active and sharp)
+rc=PASS
+rc=0

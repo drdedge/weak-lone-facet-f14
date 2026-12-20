@@ -1,0 +1,11 @@
+z=0.86: dH/db - cos4phi/cos^4phi = 9.61e-36;  relative error of H'' vs 4/(3g^3z^5) = -1.63e-23
+z=0.9: dH/db - cos4phi/cos^4phi = 3.34e-35;  relative error of H'' vs 4/(3g^3z^5) = -3.66e-23
+z=0.95: dH/db - cos4phi/cos^4phi = 1.00e-34;  relative error of H'' vs 4/(3g^3z^5) = -1.92e-22
+z=0.99: dH/db - cos4phi/cos^4phi = 5.84e-34;  relative error of H'' vs 4/(3g^3z^5) = -5.95e-21
+cap form: finite difference minus 2(1+L^2)/(1+Lb)^3 at b=.3: 2.01e-12
+b* = 0.745200114362548; junction derivative difference 7.00e-60; value difference 0.00e+00
+knots + chords + b*: PASS min slack Htrue - .001 - P = 1.275933360819223e-09 at 740 max chord error 0.0008851379776303766
+knot fail 300 -0.0004995798348363337
+control P : FAILS as required
+control capfar: cap form requested at b = .78 > b*: rejected (validity test)
+control capfar : FAILS as required

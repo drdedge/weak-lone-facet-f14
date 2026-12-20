@@ -1,0 +1,8 @@
+rule	ours	repo	both	only_ours	only_repo
+walk13	2112	2112	2112	0	0
+walk8x	580	580	580	0	0
+switch7/count	1019	1019	1019	0	0
+switch7/siblings	1488	1488	1488	0	0
+stem9x/late	195	195	195	0	0
+deep13/advance	166	166	166	0	0
+deep13/general	134	134	134	0	0

@@ -1,0 +1,8 @@
+{"files": 67, "replayed": 67, "missing": [], "not_equal": [], "stages": 270, "corners": 327600, "exact_nonneg": 0, "worst_exact": -591485, "worst_exact_float": -5.379524736781605e-07, "worst_at": ["h44outside_40_3.json", 0, {"exact": -591485, "exact_float": -5.379524736781605e-07, "at": [-1, 7, 9, 1], "loc": [2357, 10, 37, 6, 3, 4]}]}
+H32.head {"records": 21, "cells": 2520, "stops": 7659858, "max": -1, "arms_stops": 7659858, "arms_max": -1, "equal": true}
+H32.mid {"records": 22, "cells": 3780, "stops": 11229996, "max": -1, "arms_stops": 11229996, "arms_max": -1, "equal": true}
+H32.high {"records": 15, "cells": 3150, "stops": 7744452, "max": -9, "arms_stops": 7744452, "arms_max": -9, "equal": true}
+H32.rev {"records": 33, "cells": 6930, "stops": 16270120, "max": -5, "arms_stops": 16270120, "arms_max": -5, "equal": true}
+H23 {"records": 90, "cells": 11700, "stops": 27200968, "max": -75, "arms_stops": 27200968, "arms_max": -75, "equal": true}
+H33 {"records": 78, "cells": 12870, "stops": 29755440, "max": -814693, "arms_stops": 29755440, "arms_max": -814693, "equal": true}
+{"coverage": "a52audit.hrow", "files": 67, "stops_total": 99860834, "meridian_left": {"cells": 15, "groups": [[40, -2, [[0, 2], [0, 3], [0, 4], [0, 5]]], [80, -2, [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6]]], [80, -3, [[0, 2], [0, 3], [0, 4]]], [80, -5, [[0, 3], [0, 4]]]]}, "result": "PASS"}

@@ -1,0 +1,280 @@
+{"fam": "a49", "arm": 3, "z": 0, "l": 0, "r": 12, "zone": -2, "step": 0, "spec": [3, 0, 12, -2, 7, 4, 2, 900, 4, 13], "res": [177, -2007, 604932], "exact_max": -221285538, "exact_max_float": -0.00020125802438997198, "nrec": 1416, "hows": {"bfs": 1416}, "sec": 16.9}
+{"fam": "a49", "arm": 3, "z": 0, "l": 0, "r": 12, "zone": -2, "step": 1, "spec": [3, 0, 12, -2, 4, 1, 2, 900, 5, 25], "res": [31, -2002, 425207], "exact_max": -220915202, "exact_max_float": -0.0002009212057600962, "nrec": 248, "hows": {"bfs": 248}, "sec": 6.4}
+{"fam": "a49", "arm": 3, "z": 0, "l": 0, "r": 12, "zone": -2, "step": 2, "spec": [3, 0, 12, -2, 3, 1, 1, 900, 6, 13, 785], "res": [0, null, 0], "exact_max": null, "exact_max_float": null, "nrec": 0, "hows": {}, "sec": 2.8}
+{"fam": "a49", "arm": 3, "z": 0, "l": 0, "r": 12, "zone": -2, "step": 3, "spec": [3, 0, 12, -2, 2, 1, 1, 900, 7, 25, 680], "res": [2, -2020, 31695], "exact_max": -223027255, "exact_max_float": -0.00020284210677345982, "nrec": 16, "hows": {"bfs": 16}, "sec": 5.0}
+{"summary": "a49_3_0_0_12_-2.json", "steps": 4, "left": 0, "equal": true, "sec": 31.2}
+{"fam": "a49", "arm": 3, "z": 0, "l": 12, "r": 16, "zone": -2, "step": 0, "spec": [3, 12, 16, -2, 7, 4, 2, 900, 4, 13], "res": [210, -1656461, 485520], "exact_max": -182130768638, "exact_max_float": -0.165646969106092, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.5}
+{"summary": "a49_3_0_12_16_-2.json", "steps": 1, "left": 0, "equal": true, "sec": 5.5}
+{"fam": "a49", "arm": 3, "z": 0, "l": 0, "r": 12, "zone": -3, "step": 0, "spec": [3, 0, 12, -3, 7, 4, 2, 1740, 4, 13], "res": [182, -2001, 917320], "exact_max": -220823789, "exact_max_float": -0.00020083806612092303, "nrec": 1456, "hows": {"bfs": 1456}, "sec": 25.8}
+{"fam": "a49", "arm": 3, "z": 0, "l": 0, "r": 12, "zone": -3, "step": 1, "spec": [3, 0, 12, -3, 4, 1, 2, 1740, 5, 25], "res": [28, -1369, 250039], "exact_max": -151248944, "exact_max_float": -0.00013756011321675032, "nrec": 224, "hows": {"bfs": 223, "dfs": 1}, "sec": 25.4}
+{"summary": "a49_3_0_0_12_-3.json", "steps": 2, "left": 0, "equal": true, "sec": 51.2}
+{"fam": "a49", "arm": 3, "z": 0, "l": 12, "r": 16, "zone": -3, "step": 0, "spec": [3, 12, 16, -3, 7, 4, 2, 1740, 4, 13], "res": [210, -1244504, 485520], "exact_max": -136835628175, "exact_max_float": -0.12445127883893292, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 8.1}
+{"summary": "a49_3_0_12_16_-3.json", "steps": 1, "left": 0, "equal": true, "sec": 8.1}
+{"fam": "a49", "arm": 3, "z": 0, "l": 0, "r": 6, "zone": -4, "step": 0, "spec": [3, 0, 6, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -2111, 501143], "exact_max": -232888253, "exact_max_float": -0.00021181063220865326, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.8}
+{"summary": "a49_3_0_0_6_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 6.8}
+{"fam": "a49", "arm": 3, "z": 0, "l": 6, "r": 9, "zone": -4, "step": 0, "spec": [3, 6, 9, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -2185, 509220], "exact_max": -241268006, "exact_max_float": -0.00021943197316431906, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.7}
+{"summary": "a49_3_0_6_9_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 6.7}
+{"fam": "a49", "arm": 3, "z": 0, "l": 9, "r": 11, "zone": -4, "step": 0, "spec": [3, 9, 11, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -751504, 485520], "exact_max": -82629389529, "exact_max_float": -0.07515099198735697, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.3}
+{"summary": "a49_3_0_9_11_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 5.3}
+{"fam": "a49", "arm": 3, "z": 0, "l": 11, "r": 12, "zone": -4, "step": 0, "spec": [3, 11, 12, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -3693905, 485520], "exact_max": -406149942029, "exact_max_float": -0.36939122040075745, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.0}
+{"summary": "a49_3_0_11_12_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 5.0}
+{"fam": "a49", "arm": 3, "z": 0, "l": 12, "r": 14, "zone": -4, "step": 0, "spec": [3, 12, 14, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -5247791, 485520], "exact_max": -577001832095, "exact_max_float": -0.5247801092036752, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.1}
+{"summary": "a49_3_0_12_14_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 5.1}
+{"fam": "a49", "arm": 3, "z": 0, "l": 14, "r": 16, "zone": -4, "step": 0, "spec": [3, 14, 16, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -7657095, 485520], "exact_max": -841907050208, "exact_max_float": -0.7657100015494507, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 4.7}
+{"summary": "a49_3_0_14_16_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 4.7}
+{"fam": "a49", "arm": 3, "z": 0, "l": 0, "r": 9, "zone": 0, "step": 0, "spec": [3, 0, 9, 0, 7, 4, 2, 0, 4, 13], "res": [210, -2501085, 485520], "exact_max": -274997796204, "exact_max_float": -0.2501090386467695, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.3}
+{"summary": "a49_3_0_0_9_0.json", "steps": 1, "left": 0, "equal": true, "sec": 7.3}
+{"fam": "a49", "arm": 3, "z": 0, "l": 9, "r": 12, "zone": 0, "step": 0, "spec": [3, 9, 12, 0, 7, 4, 2, 0, 4, 13], "res": [210, -4740425, 485520], "exact_max": -521215723897, "exact_max_float": -0.4740429393650629, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.6}
+{"summary": "a49_3_0_9_12_0.json", "steps": 1, "left": 0, "equal": true, "sec": 6.6}
+{"fam": "a49", "arm": 3, "z": 0, "l": 12, "r": 14, "zone": 0, "step": 0, "spec": [3, 12, 14, 0, 7, 4, 2, 0, 4, 13], "res": [210, -8705417, 485520], "exact_max": -957171446082, "exact_max_float": -0.870542358899911, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.3}
+{"summary": "a49_3_0_12_14_0.json", "steps": 1, "left": 0, "equal": true, "sec": 6.3}
+{"fam": "a49", "arm": 3, "z": 0, "l": 14, "r": 16, "zone": 0, "step": 0, "spec": [3, 14, 16, 0, 7, 4, 2, 0, 4, 13], "res": [210, -7649922, 485520], "exact_max": -841118464444, "exact_max_float": -0.7649927869751991, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.9}
+{"summary": "a49_3_0_14_16_0.json", "steps": 1, "left": 0, "equal": true, "sec": 5.9}
+{"fam": "a49", "arm": 3, "z": 0, "l": 0, "r": 9, "zone": 1, "step": 0, "spec": [3, 0, 9, 1, 7, 4, 2, 0, 4, 13], "res": [210, -2012, 504429], "exact_max": -222084200, "exact_max_float": -0.00020198440324747935, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.2}
+{"summary": "a49_3_0_0_9_1.json", "steps": 1, "left": 0, "equal": true, "sec": 7.2}
+{"fam": "a49", "arm": 3, "z": 0, "l": 9, "r": 12, "zone": 1, "step": 0, "spec": [3, 9, 12, 1, 7, 4, 2, 0, 4, 13], "res": [210, -1155509, 485520], "exact_max": -127050053418, "exact_max_float": -0.11555135044363851, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.2}
+{"summary": "a49_3_0_9_12_1.json", "steps": 1, "left": 0, "equal": true, "sec": 5.2}
+{"fam": "a49", "arm": 3, "z": 0, "l": 12, "r": 14, "zone": 1, "step": 0, "spec": [3, 12, 14, 1, 7, 4, 2, 0, 4, 13], "res": [210, -8690918, 485520], "exact_max": -955577573191, "exact_max_float": -0.869092739950247, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 4.8}
+{"summary": "a49_3_0_12_14_1.json", "steps": 1, "left": 0, "equal": true, "sec": 4.8}
+{"fam": "a49", "arm": 3, "z": 0, "l": 14, "r": 16, "zone": 1, "step": 0, "spec": [3, 14, 16, 1, 7, 4, 2, 0, 4, 13], "res": [210, -7649922, 485520], "exact_max": -841118464444, "exact_max_float": -0.7649927869751991, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 4.8}
+{"summary": "a49_3_0_14_16_1.json", "steps": 1, "left": 0, "equal": true, "sec": 4.8}
+{"fam": "a49", "arm": 3, "z": 0, "l": 0, "r": 6, "zone": 2, "step": 0, "spec": [3, 0, 6, 2, 7, 4, 2, 0, 4, 13], "res": [210, -2001, 514496], "exact_max": -221336995, "exact_max_float": -0.0002013048242588411, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.5}
+{"summary": "a49_3_0_0_6_2.json", "steps": 1, "left": 0, "equal": true, "sec": 6.5}
+{"fam": "a49", "arm": 3, "z": 0, "l": 6, "r": 9, "zone": 2, "step": 0, "spec": [3, 6, 9, 2, 7, 4, 2, 0, 4, 13], "res": [210, -2564, 496160], "exact_max": -282689001, "exact_max_float": -0.000257104148658982, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.8}
+{"summary": "a49_3_0_6_9_2.json", "steps": 1, "left": 0, "equal": true, "sec": 5.8}
+{"fam": "a49", "arm": 3, "z": 0, "l": 9, "r": 11, "zone": 2, "step": 0, "spec": [3, 9, 11, 2, 7, 4, 2, 0, 4, 13], "res": [210, -1983398, 485520], "exact_max": -218077684703, "exact_max_float": -0.19834049881228566, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.5}
+{"summary": "a49_3_0_9_11_2.json", "steps": 1, "left": 0, "equal": true, "sec": 5.5}
+{"fam": "a49", "arm": 3, "z": 0, "l": 11, "r": 12, "zone": 2, "step": 0, "spec": [3, 11, 12, 2, 7, 4, 2, 0, 4, 13], "res": [210, -5185629, 485520], "exact_max": -570166396084, "exact_max_float": -0.5185633163673629, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.3}
+{"summary": "a49_3_0_11_12_2.json", "steps": 1, "left": 0, "equal": true, "sec": 5.3}
+{"fam": "a49", "arm": 3, "z": 0, "l": 12, "r": 14, "zone": 2, "step": 0, "spec": [3, 12, 14, 2, 7, 4, 2, 0, 4, 13], "res": [210, -6239219, 485520], "exact_max": -686009873821, "exact_max_float": -0.6239223456041145, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 4.9}
+{"summary": "a49_3_0_12_14_2.json", "steps": 1, "left": 0, "equal": true, "sec": 4.9}
+{"fam": "a49", "arm": 3, "z": 0, "l": 14, "r": 16, "zone": 2, "step": 0, "spec": [3, 14, 16, 2, 7, 4, 2, 0, 4, 13], "res": [210, -7649922, 485520], "exact_max": -841118464444, "exact_max_float": -0.7649927869751991, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 4.7}
+{"summary": "a49_3_0_14_16_2.json", "steps": 1, "left": 0, "equal": true, "sec": 4.7}
+{"fam": "a49", "arm": 3, "z": 40, "l": 0, "r": 12, "zone": -2, "step": 0, "spec": [3, 0, 12, -2, 7, 4, 2, 900, 4, 13], "res": [176, -2006, 571167], "exact_max": -221386831, "exact_max_float": -0.00020135014983679866, "nrec": 1408, "hows": {"bfs": 1408}, "sec": 13.8}
+{"fam": "a49", "arm": 3, "z": 40, "l": 0, "r": 12, "zone": -2, "step": 1, "spec": [3, 0, 12, -2, 4, 1, 2, 900, 5, 25], "res": [34, -2003, 273485], "exact_max": -221007637, "exact_max_float": -0.00020100527490285458, "nrec": 272, "hows": {"bfs": 272}, "sec": 6.3}
+{"summary": "a49_3_40_0_12_-2.json", "steps": 2, "left": 0, "equal": true, "sec": 20.1}
+{"fam": "a49", "arm": 3, "z": 40, "l": 12, "r": 16, "zone": -2, "step": 0, "spec": [3, 12, 16, -2, 7, 4, 2, 900, 4, 13], "res": [210, -1524678, 485520], "exact_max": -167640969850, "exact_max_float": -0.1524685738786502, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 4.7}
+{"summary": "a49_3_40_12_16_-2.json", "steps": 1, "left": 0, "equal": true, "sec": 4.7}
+{"fam": "a49", "arm": 3, "z": 40, "l": 0, "r": 12, "zone": -3, "step": 0, "spec": [3, 0, 12, -3, 7, 4, 2, 1740, 4, 13], "res": [193, -1856, 846090], "exact_max": -204795785, "exact_max_float": -0.00018626068140292773, "nrec": 1544, "hows": {"bfs": 1543, "dfs": 1}, "sec": 18.0}
+{"fam": "a49", "arm": 3, "z": 40, "l": 0, "r": 12, "zone": -3, "step": 1, "spec": [3, 0, 12, -3, 4, 1, 2, 1740, 5, 25], "res": [17, -2020, 68115], "exact_max": -222906160, "exact_max_float": -0.00020273197151254863, "nrec": 136, "hows": {"bfs": 136}, "sec": 18.2}
+{"summary": "a49_3_40_0_12_-3.json", "steps": 2, "left": 0, "equal": true, "sec": 36.1}
+{"fam": "a49", "arm": 3, "z": 40, "l": 12, "r": 16, "zone": -3, "step": 0, "spec": [3, 12, 16, -3, 7, 4, 2, 1740, 4, 13], "res": [210, -1294612, 485520], "exact_max": -142344993923, "exact_max_float": -0.12946201779686817, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.2}
+{"summary": "a49_3_40_12_16_-3.json", "steps": 1, "left": 0, "equal": true, "sec": 7.2}
+{"fam": "a49", "arm": 3, "z": 40, "l": 0, "r": 6, "zone": -4, "step": 0, "spec": [3, 0, 6, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -2826, 490936], "exact_max": -311614730, "exact_max_float": -0.00028341194592940155, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.0}
+{"summary": "a49_3_40_0_6_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 6.0}
+{"fam": "a49", "arm": 3, "z": 40, "l": 6, "r": 9, "zone": -4, "step": 0, "spec": [3, 6, 9, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -2012, 496975], "exact_max": -222430383, "exact_max_float": -0.0002022992548518232, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.4}
+{"summary": "a49_3_40_6_9_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 5.4}
+{"fam": "a49", "arm": 3, "z": 40, "l": 9, "r": 11, "zone": -4, "step": 0, "spec": [3, 9, 11, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -374776, 485520], "exact_max": -41208243970, "exact_max_float": -0.03747867956008122, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.3}
+{"summary": "a49_3_40_9_11_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 5.3}
+{"fam": "a49", "arm": 3, "z": 40, "l": 11, "r": 12, "zone": -4, "step": 0, "spec": [3, 11, 12, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -2982124, 485520], "exact_max": -327888919149, "exact_max_float": -0.29821323473606753, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.2}
+{"summary": "a49_3_40_11_12_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 5.2}
+{"fam": "a49", "arm": 3, "z": 40, "l": 12, "r": 14, "zone": -4, "step": 0, "spec": [3, 12, 14, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -4531713, 485520], "exact_max": -498267949911, "exact_max_float": -0.4531720605073133, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.1}
+{"summary": "a49_3_40_12_14_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 5.1}
+{"fam": "a49", "arm": 3, "z": 40, "l": 14, "r": 16, "zone": -4, "step": 0, "spec": [3, 14, 16, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -6371018, 485520], "exact_max": -700501781584, "exact_max_float": -0.637102658933145, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 4.9}
+{"summary": "a49_3_40_14_16_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 4.9}
+{"fam": "a49", "arm": 3, "z": 40, "l": 0, "r": 9, "zone": 0, "step": 0, "spec": [3, 0, 9, 0, 7, 4, 2, 0, 4, 13], "res": [210, -3064182, 485520], "exact_max": -336911458698, "exact_max_float": -0.30641918665241974, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.7}
+{"summary": "a49_3_40_0_9_0.json", "steps": 1, "left": 0, "equal": true, "sec": 7.7}
+{"fam": "a49", "arm": 3, "z": 40, "l": 9, "r": 12, "zone": 0, "step": 0, "spec": [3, 9, 12, 0, 7, 4, 2, 0, 4, 13], "res": [210, -4385432, 485520], "exact_max": -482184275733, "exact_max_float": -0.43854404405738023, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.4}
+{"summary": "a49_3_40_9_12_0.json", "steps": 1, "left": 0, "equal": true, "sec": 6.4}
+{"fam": "a49", "arm": 3, "z": 40, "l": 12, "r": 14, "zone": 0, "step": 0, "spec": [3, 12, 14, 0, 7, 4, 2, 0, 4, 13], "res": [210, -8302179, 485520], "exact_max": -912835071624, "exact_max_float": -0.8302186612345395, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.7}
+{"summary": "a49_3_40_12_14_0.json", "steps": 1, "left": 0, "equal": true, "sec": 6.7}
+{"fam": "a49", "arm": 3, "z": 40, "l": 14, "r": 16, "zone": 0, "step": 0, "spec": [3, 14, 16, 0, 7, 4, 2, 0, 4, 13], "res": [210, -6359686, 485520], "exact_max": -699255745456, "exact_max_float": -0.6359693956765113, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.3}
+{"summary": "a49_3_40_14_16_0.json", "steps": 1, "left": 0, "equal": true, "sec": 7.3}
+{"fam": "a49", "arm": 3, "z": 40, "l": 0, "r": 9, "zone": 1, "step": 0, "spec": [3, 0, 9, 1, 7, 4, 2, 0, 4, 13], "res": [210, -2057, 489767], "exact_max": -226801440, "exact_max_float": -0.00020627470803447068, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 8.5}
+{"summary": "a49_3_40_0_9_1.json", "steps": 1, "left": 0, "equal": true, "sec": 8.5}
+{"fam": "a49", "arm": 3, "z": 40, "l": 9, "r": 12, "zone": 1, "step": 0, "spec": [3, 9, 12, 1, 7, 4, 2, 0, 4, 13], "res": [210, -785810, 485520], "exact_max": -86401777911, "exact_max_float": -0.07858195923381572, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.9}
+{"summary": "a49_3_40_9_12_1.json", "steps": 1, "left": 0, "equal": true, "sec": 5.9}
+{"fam": "a49", "arm": 3, "z": 40, "l": 12, "r": 14, "zone": 1, "step": 0, "spec": [3, 12, 14, 1, 7, 4, 2, 0, 4, 13], "res": [210, -8208764, 485520], "exact_max": -902564209140, "exact_max_float": -0.8208773662227031, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.3}
+{"summary": "a49_3_40_12_14_1.json", "steps": 1, "left": 0, "equal": true, "sec": 5.3}
+{"fam": "a49", "arm": 3, "z": 40, "l": 14, "r": 16, "zone": 1, "step": 0, "spec": [3, 14, 16, 1, 7, 4, 2, 0, 4, 13], "res": [210, -6359686, 485520], "exact_max": -699255745456, "exact_max_float": -0.6359693956765113, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.3}
+{"summary": "a49_3_40_14_16_1.json", "steps": 1, "left": 0, "equal": true, "sec": 5.3}
+{"fam": "a49", "arm": 3, "z": 40, "l": 0, "r": 6, "zone": 2, "step": 0, "spec": [3, 0, 6, 2, 7, 4, 2, 0, 4, 13], "res": [210, -2015, 497195], "exact_max": -222358509, "exact_max_float": -0.00020223388582962798, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.1}
+{"summary": "a49_3_40_0_6_2.json", "steps": 1, "left": 0, "equal": true, "sec": 7.1}
+{"fam": "a49", "arm": 3, "z": 40, "l": 6, "r": 9, "zone": 2, "step": 0, "spec": [3, 6, 9, 2, 7, 4, 2, 0, 4, 13], "res": [210, -2215, 487820], "exact_max": -244110109, "exact_max_float": -0.000222016850784712, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.4}
+{"summary": "a49_3_40_6_9_2.json", "steps": 1, "left": 0, "equal": true, "sec": 6.4}
+{"fam": "a49", "arm": 3, "z": 40, "l": 9, "r": 11, "zone": 2, "step": 0, "spec": [3, 9, 11, 2, 7, 4, 2, 0, 4, 13], "res": [210, -1798762, 485520], "exact_max": -197776693090, "exact_max_float": -0.1798768544995255, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.7}
+{"summary": "a49_3_40_9_11_2.json", "steps": 1, "left": 0, "equal": true, "sec": 5.7}
+{"fam": "a49", "arm": 3, "z": 40, "l": 11, "r": 12, "zone": 2, "step": 0, "spec": [3, 11, 12, 2, 7, 4, 2, 0, 4, 13], "res": [210, -4997317, 485520], "exact_max": -549462076658, "exact_max_float": -0.49973284754560154, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.7}
+{"summary": "a49_3_40_11_12_2.json", "steps": 1, "left": 0, "equal": true, "sec": 5.7}
+{"fam": "a49", "arm": 3, "z": 40, "l": 12, "r": 14, "zone": 2, "step": 0, "spec": [3, 12, 14, 2, 7, 4, 2, 0, 4, 13], "res": [210, -5861851, 485520], "exact_max": -644518295430, "exact_max_float": -0.5861859748893039, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.2}
+{"summary": "a49_3_40_12_14_2.json", "steps": 1, "left": 0, "equal": true, "sec": 6.2}
+{"fam": "a49", "arm": 3, "z": 40, "l": 14, "r": 16, "zone": 2, "step": 0, "spec": [3, 14, 16, 2, 7, 4, 2, 0, 4, 13], "res": [210, -6359686, 485520], "exact_max": -699255745456, "exact_max_float": -0.6359693956765113, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.3}
+{"summary": "a49_3_40_14_16_2.json", "steps": 1, "left": 0, "equal": true, "sec": 6.3}
+{"fam": "a49", "arm": 3, "z": 80, "l": 0, "r": 12, "zone": -2, "step": 0, "spec": [3, 0, 12, -2, 7, 4, 2, 900, 4, 13], "res": [182, -2003, 863835], "exact_max": -221088438, "exact_max_float": -0.00020107876298425253, "nrec": 1456, "hows": {"bfs": 1456}, "sec": 18.8}
+{"fam": "a49", "arm": 3, "z": 80, "l": 0, "r": 12, "zone": -2, "step": 1, "spec": [3, 0, 12, -2, 4, 1, 2, 900, 5, 25], "res": [28, -2001, 203891], "exact_max": -221029473, "exact_max_float": -0.0002010251346291625, "nrec": 224, "hows": {"bfs": 224}, "sec": 6.0}
+{"summary": "a49_3_80_0_12_-2.json", "steps": 2, "left": 0, "equal": true, "sec": 24.8}
+{"fam": "a49", "arm": 3, "z": 80, "l": 12, "r": 16, "zone": -2, "step": 0, "spec": [3, 12, 16, -2, 7, 4, 2, 900, 4, 13], "res": [210, -980522, 485520], "exact_max": -107810550088, "exact_max_float": -0.0980531241002609, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.8}
+{"summary": "a49_3_80_12_16_-2.json", "steps": 1, "left": 0, "equal": true, "sec": 6.8}
+{"fam": "a49", "arm": 3, "z": 80, "l": 0, "r": 12, "zone": -3, "step": 0, "spec": [3, 0, 12, -3, 7, 4, 2, 1740, 4, 13], "res": [208, -1487, 997165], "exact_max": -163857477, "exact_max_float": -0.00014902750717737945, "nrec": 1664, "hows": {"bfs": 1663, "dfs": 1}, "sec": 18.2}
+{"fam": "a49", "arm": 3, "z": 80, "l": 0, "r": 12, "zone": -3, "step": 1, "spec": [3, 0, 12, -3, 4, 1, 2, 1740, 5, 25], "res": [2, -2532, 4756], "exact_max": -278953516, "exact_max_float": -0.00025370674484292977, "nrec": 16, "hows": {"bfs": 16}, "sec": 4.3}
+{"summary": "a49_3_80_0_12_-3.json", "steps": 2, "left": 0, "equal": true, "sec": 22.5}
+{"fam": "a49", "arm": 3, "z": 80, "l": 12, "r": 16, "zone": -3, "step": 0, "spec": [3, 12, 16, -3, 7, 4, 2, 1740, 4, 13], "res": [210, -1295977, 485520], "exact_max": -142495367399, "exact_max_float": -0.12959878167657735, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.3}
+{"summary": "a49_3_80_12_16_-3.json", "steps": 1, "left": 0, "equal": true, "sec": 7.3}
+{"fam": "a49", "arm": 3, "z": 80, "l": 0, "r": 6, "zone": -4, "step": 0, "spec": [3, 0, 6, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -3187, 487669], "exact_max": -351035534, "exact_max_float": -0.0003192649583070306, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.9}
+{"summary": "a49_3_80_0_6_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 6.9}
+{"fam": "a49", "arm": 3, "z": 80, "l": 6, "r": 9, "zone": -4, "step": 0, "spec": [3, 6, 9, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -2003, 493592], "exact_max": -220897465, "exact_max_float": -0.00020090507405257085, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.6}
+{"summary": "a49_3_80_6_9_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 7.6}
+{"fam": "a49", "arm": 3, "z": 80, "l": 9, "r": 11, "zone": -4, "step": 0, "spec": [3, 9, 11, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -87187, 485520], "exact_max": -9587242277, "exact_max_float": -0.008719546055544924, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.8}
+{"summary": "a49_3_80_9_11_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 6.8}
+{"fam": "a49", "arm": 3, "z": 80, "l": 11, "r": 12, "zone": -4, "step": 0, "spec": [3, 11, 12, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -2427582, 485520], "exact_max": -266916405429, "exact_max_float": -0.24275905655395036, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.6}
+{"summary": "a49_3_80_11_12_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 6.6}
+{"fam": "a49", "arm": 3, "z": 80, "l": 12, "r": 14, "zone": -4, "step": 0, "spec": [3, 12, 14, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -3940094, 485520], "exact_max": -433218470615, "exact_max_float": -0.3940099037345135, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.0}
+{"summary": "a49_3_80_12_14_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 6.0}
+{"fam": "a49", "arm": 3, "z": 80, "l": 14, "r": 16, "zone": -4, "step": 0, "spec": [3, 14, 16, -4, 7, 4, 2, 14000, 4, 13], "res": [210, -6048767, 485520], "exact_max": -665069322906, "exact_max_float": -0.6048770254947158, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.3}
+{"summary": "a49_3_80_14_16_-4.json", "steps": 1, "left": 0, "equal": true, "sec": 7.3}
+{"fam": "a49", "arm": 3, "z": 80, "l": 0, "r": 9, "zone": 0, "step": 0, "spec": [3, 0, 9, 0, 7, 4, 2, 0, 4, 13], "res": [210, -2791122, 485520], "exact_max": -306887823940, "exact_max_float": -0.2791128499120532, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 8.7}
+{"summary": "a49_3_80_0_9_0.json", "steps": 1, "left": 0, "equal": true, "sec": 8.7}
+{"fam": "a49", "arm": 3, "z": 80, "l": 9, "r": 12, "zone": 0, "step": 0, "spec": [3, 9, 12, 0, 7, 4, 2, 0, 4, 13], "res": [210, -4253047, 485520], "exact_max": -467628254977, "exact_max_float": -0.42530542030090146, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.6}
+{"summary": "a49_3_80_9_12_0.json", "steps": 1, "left": 0, "equal": true, "sec": 6.6}
+{"fam": "a49", "arm": 3, "z": 80, "l": 12, "r": 14, "zone": 0, "step": 0, "spec": [3, 12, 14, 0, 7, 4, 2, 0, 4, 13], "res": [210, -8250467, 485520], "exact_max": -907149284332, "exact_max_float": -0.8250474678170576, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.3}
+{"summary": "a49_3_80_12_14_0.json", "steps": 1, "left": 0, "equal": true, "sec": 6.3}
+{"fam": "a49", "arm": 3, "z": 80, "l": 14, "r": 16, "zone": 0, "step": 0, "spec": [3, 14, 16, 0, 7, 4, 2, 0, 4, 13], "res": [210, -6037712, 485520], "exact_max": -663854079068, "exact_max_float": -0.6037717676626926, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.2}
+{"summary": "a49_3_80_14_16_0.json", "steps": 1, "left": 0, "equal": true, "sec": 7.2}
+{"fam": "a49", "arm": 3, "z": 80, "l": 0, "r": 9, "zone": 1, "step": 0, "spec": [3, 0, 9, 1, 7, 4, 2, 0, 4, 13], "res": [210, -2101, 486743], "exact_max": -231537832, "exact_max_float": -0.00021058243146399036, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 9.8}
+{"summary": "a49_3_80_0_9_1.json", "steps": 1, "left": 0, "equal": true, "sec": 9.8}
+{"fam": "a49", "arm": 3, "z": 80, "l": 9, "r": 12, "zone": 1, "step": 0, "spec": [3, 9, 12, 1, 7, 4, 2, 0, 4, 13], "res": [210, -532397, 485520], "exact_max": -58538421826, "exact_max_float": -0.05324038450089574, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.7}
+{"summary": "a49_3_80_9_12_1.json", "steps": 1, "left": 0, "equal": true, "sec": 5.7}
+{"fam": "a49", "arm": 3, "z": 80, "l": 12, "r": 14, "zone": 1, "step": 0, "spec": [3, 12, 14, 1, 7, 4, 2, 0, 4, 13], "res": [210, -8110688, 485520], "exact_max": -891780814278, "exact_max_float": -0.8110699257285887, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.1}
+{"summary": "a49_3_80_12_14_1.json", "steps": 1, "left": 0, "equal": true, "sec": 6.1}
+{"fam": "a49", "arm": 3, "z": 80, "l": 14, "r": 16, "zone": 1, "step": 0, "spec": [3, 14, 16, 1, 7, 4, 2, 0, 4, 13], "res": [210, -6037712, 485520], "exact_max": -663854079068, "exact_max_float": -0.6037717676626926, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.0}
+{"summary": "a49_3_80_14_16_1.json", "steps": 1, "left": 0, "equal": true, "sec": 5.0}
+{"fam": "a49", "arm": 3, "z": 80, "l": 0, "r": 6, "zone": 2, "step": 0, "spec": [3, 0, 6, 2, 7, 4, 2, 0, 4, 13], "res": [210, -2548, 488705], "exact_max": -281004477, "exact_max_float": -0.00025557208300597267, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 7.6}
+{"summary": "a49_3_80_0_6_2.json", "steps": 1, "left": 0, "equal": true, "sec": 7.6}
+{"fam": "a49", "arm": 3, "z": 80, "l": 6, "r": 9, "zone": 2, "step": 0, "spec": [3, 6, 9, 2, 7, 4, 2, 0, 4, 13], "res": [210, -3619, 485913], "exact_max": -398897085, "exact_max_float": -0.0003627947853601654, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.1}
+{"summary": "a49_3_80_6_9_2.json", "steps": 1, "left": 0, "equal": true, "sec": 6.1}
+{"fam": "a49", "arm": 3, "z": 80, "l": 9, "r": 11, "zone": 2, "step": 0, "spec": [3, 9, 11, 2, 7, 4, 2, 0, 4, 13], "res": [210, -1653212, 485520], "exact_max": -181773342153, "exact_max_float": -0.16532189161171118, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.3}
+{"summary": "a49_3_80_9_11_2.json", "steps": 1, "left": 0, "equal": true, "sec": 6.3}
+{"fam": "a49", "arm": 3, "z": 80, "l": 11, "r": 12, "zone": 2, "step": 0, "spec": [3, 11, 12, 2, 7, 4, 2, 0, 4, 13], "res": [210, -5058587, 485520], "exact_max": -556198158692, "exact_max_float": -0.5058592784662324, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 6.0}
+{"summary": "a49_3_80_11_12_2.json", "steps": 1, "left": 0, "equal": true, "sec": 6.0}
+{"fam": "a49", "arm": 3, "z": 80, "l": 12, "r": 14, "zone": 2, "step": 0, "spec": [3, 12, 14, 2, 7, 4, 2, 0, 4, 13], "res": [210, -5773987, 485520], "exact_max": -634857435849, "exact_max_float": -0.5773994742858122, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 5.1}
+{"summary": "a49_3_80_12_14_2.json", "steps": 1, "left": 0, "equal": true, "sec": 5.1}
+{"fam": "a49", "arm": 3, "z": 80, "l": 14, "r": 16, "zone": 2, "step": 0, "spec": [3, 14, 16, 2, 7, 4, 2, 0, 4, 13], "res": [210, -6037712, 485520], "exact_max": -663854079068, "exact_max_float": -0.6037717676626926, "nrec": 1680, "hows": {"bfs": 1680}, "sec": 4.7}
+{"summary": "a49_3_80_14_16_2.json", "steps": 1, "left": 0, "equal": true, "sec": 4.7}
+{"fam": "a49", "arm": 2, "z": 0, "l": 0, "r": 9, "zone": 0, "step": 0, "spec": [2, 0, 9, 0, 7, 4, 2, 0, 4, 13], "res": [150, -1689371, 346800], "exact_max": -185749422906, "exact_max_float": -0.168938115990386, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 7.0}
+{"summary": "a49u_2_0_0_9_0.json", "steps": 1, "left": 0, "equal": true, "sec": 7.0}
+{"fam": "a49", "arm": 2, "z": 0, "l": 9, "r": 12, "zone": 0, "step": 0, "spec": [2, 9, 12, 0, 7, 4, 2, 0, 4, 13], "res": [150, -2975059, 346800], "exact_max": -327111899415, "exact_max_float": -0.2975065394048215, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 5.9}
+{"summary": "a49u_2_0_9_12_0.json", "steps": 1, "left": 0, "equal": true, "sec": 5.9}
+{"fam": "a49", "arm": 2, "z": 0, "l": 12, "r": 14, "zone": 0, "step": 0, "spec": [2, 12, 14, 0, 7, 4, 2, 0, 4, 13], "res": [150, -2576579, 346800], "exact_max": -283298583627, "exact_max_float": -0.25765856082853134, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 6.3}
+{"summary": "a49u_2_0_12_14_0.json", "steps": 1, "left": 0, "equal": true, "sec": 6.3}
+{"fam": "a49", "arm": 2, "z": 0, "l": 14, "r": 16, "zone": 0, "step": 0, "spec": [2, 14, 16, 0, 7, 4, 2, 0, 4, 13], "res": [120, -1945943, 277440], "exact_max": -213959729443, "exact_max_float": -0.1945952403211777, "nrec": 960, "hows": {"bfs": 960}, "sec": 6.4}
+{"summary": "a49u_2_0_14_16_0.json", "steps": 1, "left": 0, "equal": true, "sec": 6.4}
+{"fam": "a49", "arm": 2, "z": 0, "l": 0, "r": 9, "zone": 1, "step": 0, "spec": [2, 0, 9, 1, 7, 4, 2, 0, 4, 13], "res": [150, -2003, 749182], "exact_max": -221131851, "exact_max_float": -0.0002011182468777406, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 13.2}
+{"summary": "a49u_2_0_0_9_1.json", "steps": 1, "left": 0, "equal": true, "sec": 13.2}
+{"fam": "a49", "arm": 2, "z": 0, "l": 9, "r": 12, "zone": 1, "step": 0, "spec": [2, 9, 12, 1, 7, 4, 2, 0, 4, 13], "res": [150, -2453, 349190], "exact_max": -270581681, "exact_max_float": -0.0002460926052663126, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 4.7}
+{"summary": "a49u_2_0_9_12_1.json", "steps": 1, "left": 0, "equal": true, "sec": 4.7}
+{"fam": "a49", "arm": 2, "z": 0, "l": 12, "r": 14, "zone": 1, "step": 0, "spec": [2, 12, 14, 1, 7, 4, 2, 0, 4, 13], "res": [150, -2574107, 346800], "exact_max": -283026759146, "exact_max_float": -0.25741133790324966, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 4.7}
+{"summary": "a49u_2_0_12_14_1.json", "steps": 1, "left": 0, "equal": true, "sec": 4.7}
+{"fam": "a49", "arm": 2, "z": 0, "l": 14, "r": 16, "zone": 1, "step": 0, "spec": [2, 14, 16, 1, 7, 4, 2, 0, 4, 13], "res": [120, -1945943, 277440], "exact_max": -213959729443, "exact_max_float": -0.1945952403211777, "nrec": 960, "hows": {"bfs": 960}, "sec": 3.9}
+{"summary": "a49u_2_0_14_16_1.json", "steps": 1, "left": 0, "equal": true, "sec": 3.9}
+{"fam": "a49", "arm": 2, "z": 0, "l": 0, "r": 6, "zone": 2, "step": 0, "spec": [2, 0, 6, 2, 7, 4, 2, 0, 4, 13], "res": [119, -2002, 884628], "exact_max": -220710074, "exact_max_float": -0.00020073464293091092, "nrec": 952, "hows": {"bfs": 952}, "sec": 13.9}
+{"fam": "a49", "arm": 2, "z": 0, "l": 0, "r": 6, "zone": 2, "step": 1, "spec": [2, 0, 6, 2, 4, 1, 2, 0, 5, 25], "res": [7, -2010, 112395], "exact_max": -221992932, "exact_max_float": -0.00020190139548503794, "nrec": 56, "hows": {"bfs": 56}, "sec": 8.0}
+{"fam": "a49", "arm": 2, "z": 0, "l": 0, "r": 6, "zone": 2, "step": 2, "spec": [2, 0, 6, 2, 3, 1, 1, 0, 6, 13, 785], "res": [3, -2006, 233040], "exact_max": -221876354, "exact_max_float": -0.00020179536841169465, "nrec": 24, "hows": {"bfs": 24}, "sec": 11.7}
+{"fam": "a49", "arm": 2, "z": 0, "l": 0, "r": 6, "zone": 2, "step": 3, "spec": [2, 0, 6, 2, 2, 1, 1, 0, 7, 25, 680], "res": [6, -2009, 325189], "exact_max": -221517576, "exact_max_float": -0.00020146906172158197, "nrec": 48, "hows": {"bfs": 48}, "sec": 21.0}
+{"fam": "a49", "arm": 2, "z": 0, "l": 0, "r": 6, "zone": 2, "step": 4, "spec": [2, 0, 6, 2060, 4, 1, 2, 0, 5, 13, 675], "res": [15, -4075, 35329], "exact_max": -449113930, "exact_max_float": -0.00040846673982741777, "nrec": 120, "hows": {"bfs": 120}, "sec": 2.9}
+{"summary": "a49u_2_0_0_6_2.json", "steps": 5, "left": 0, "equal": true, "sec": 57.6}
+{"fam": "a49", "arm": 2, "z": 0, "l": 6, "r": 9, "zone": 2, "step": 0, "spec": [2, 6, 9, 2, 7, 4, 2, 0, 4, 13], "res": [117, -2008, 588904], "exact_max": -221296239, "exact_max_float": -0.00020126775689277565, "nrec": 936, "hows": {"bfs": 936}, "sec": 10.5}
+{"fam": "a49", "arm": 2, "z": 0, "l": 6, "r": 9, "zone": 2, "step": 1, "spec": [2, 6, 9, 2, 4, 1, 2, 0, 5, 25], "res": [9, -2023, 144062], "exact_max": -223336418, "exact_max_float": -0.00020312328888394404, "nrec": 72, "hows": {"bfs": 72}, "sec": 8.4}
+{"fam": "a49", "arm": 2, "z": 0, "l": 6, "r": 9, "zone": 2, "step": 2, "spec": [2, 6, 9, 2, 3, 1, 1, 0, 6, 13, 785], "res": [2, -2059, 103746], "exact_max": -227180835, "exact_max_float": -0.00020661976577684982, "nrec": 16, "hows": {"bfs": 16}, "sec": 12.6}
+{"fam": "a49", "arm": 2, "z": 0, "l": 6, "r": 9, "zone": 2, "step": 3, "spec": [2, 6, 9, 2, 2, 1, 1, 0, 7, 25, 680], "res": [2, -2004, 102816], "exact_max": -221137271, "exact_max_float": -0.0002011231763390242, "nrec": 16, "hows": {"bfs": 16}, "sec": 16.0}
+{"fam": "a49", "arm": 2, "z": 0, "l": 6, "r": 9, "zone": 2, "step": 4, "spec": [2, 6, 9, 2060, 4, 1, 2, 0, 5, 13, 675], "res": [20, -858, 47368], "exact_max": -95096465, "exact_max_float": -8.648973107483471e-05, "nrec": 160, "hows": {"bfs": 159, "dfs": 1}, "sec": 2.9}
+{"summary": "a49u_2_0_6_9_2.json", "steps": 5, "left": 0, "equal": true, "sec": 50.4}
+{"fam": "a49", "arm": 2, "z": 0, "l": 9, "r": 11, "zone": 2, "step": 0, "spec": [2, 9, 11, 2, 7, 4, 2, 0, 4, 13], "res": [141, -2059, 390085], "exact_max": -227223213, "exact_max_float": -0.00020665830834332155, "nrec": 1128, "hows": {"bfs": 1128}, "sec": 6.7}
+{"fam": "a49", "arm": 2, "z": 0, "l": 9, "r": 11, "zone": 2, "step": 1, "spec": [2, 9, 11, 2, 4, 1, 2, 0, 5, 25], "res": [5, -2016, 46072], "exact_max": -222662157, "exact_max_float": -0.00020251005207683193, "nrec": 40, "hows": {"bfs": 40}, "sec": 4.2}
+{"fam": "a49", "arm": 2, "z": 0, "l": 9, "r": 11, "zone": 2, "step": 2, "spec": [2, 9, 11, 2, 3, 1, 1, 0, 6, 13, 785], "res": [3, -2107, 19938], "exact_max": -232369876, "exact_max_float": -0.00021133917107363231, "nrec": 24, "hows": {"bfs": 24}, "sec": 4.1}
+{"fam": "a49", "arm": 2, "z": 0, "l": 9, "r": 11, "zone": 2, "step": 3, "spec": [2, 9, 11, 2, 2, 1, 1, 0, 7, 25, 680], "res": [1, -2326, 5984], "exact_max": -256668442, "exact_max_float": -0.00023343858811131213, "nrec": 8, "hows": {"bfs": 8}, "sec": 2.6}
+{"summary": "a49u_2_0_9_11_2.json", "steps": 4, "left": 0, "equal": true, "sec": 17.6}
+{"fam": "a49", "arm": 2, "z": 0, "l": 11, "r": 12, "zone": 2, "step": 0, "spec": [2, 11, 12, 2, 7, 4, 2, 0, 4, 13], "res": [150, -649215, 346800], "exact_max": -71383037270, "exact_max_float": -0.06492249419352447, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 4.6}
+{"summary": "a49u_2_0_11_12_2.json", "steps": 1, "left": 0, "equal": true, "sec": 4.6}
+{"fam": "a49", "arm": 2, "z": 0, "l": 12, "r": 14, "zone": 2, "step": 0, "spec": [2, 12, 14, 2, 7, 4, 2, 0, 4, 13], "res": [150, -2415, 347946], "exact_max": -266159127, "exact_max_float": -0.00024207031583500793, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 4.5}
+{"summary": "a49u_2_0_12_14_2.json", "steps": 1, "left": 0, "equal": true, "sec": 4.5}
+{"fam": "a49", "arm": 2, "z": 0, "l": 14, "r": 16, "zone": 2, "step": 0, "spec": [2, 14, 16, 2, 7, 4, 2, 0, 4, 13], "res": [120, -1945943, 277440], "exact_max": -213959729443, "exact_max_float": -0.1945952403211777, "nrec": 960, "hows": {"bfs": 960}, "sec": 3.4}
+{"summary": "a49u_2_0_14_16_2.json", "steps": 1, "left": 0, "equal": true, "sec": 3.4}
+{"fam": "a49", "arm": 2, "z": 40, "l": 0, "r": 9, "zone": 0, "step": 0, "spec": [2, 0, 9, 0, 7, 4, 2, 0, 4, 13], "res": [150, -2109396, 346800], "exact_max": -231930936606, "exact_max_float": -0.2109399580203899, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 8.0}
+{"summary": "a49u_2_40_0_9_0.json", "steps": 1, "left": 0, "equal": true, "sec": 8.0}
+{"fam": "a49", "arm": 2, "z": 40, "l": 9, "r": 12, "zone": 0, "step": 0, "spec": [2, 9, 12, 0, 7, 4, 2, 0, 4, 13], "res": [150, -3022169, 346800], "exact_max": -332291623786, "exact_max_float": -0.30221747127689014, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 7.0}
+{"summary": "a49u_2_40_9_12_0.json", "steps": 1, "left": 0, "equal": true, "sec": 7.0}
+{"fam": "a49", "arm": 2, "z": 40, "l": 12, "r": 14, "zone": 0, "step": 0, "spec": [2, 12, 14, 0, 7, 4, 2, 0, 4, 13], "res": [150, -1295537, 346800], "exact_max": -142446806471, "exact_max_float": -0.12955461576984817, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 5.6}
+{"summary": "a49u_2_40_12_14_0.json", "steps": 1, "left": 0, "equal": true, "sec": 5.6}
+{"fam": "a49", "arm": 2, "z": 40, "l": 14, "r": 16, "zone": 0, "step": 0, "spec": [2, 14, 16, 0, 7, 4, 2, 0, 4, 13], "res": [120, -1302310, 277440], "exact_max": -143191291894, "exact_max_float": -0.13023172131761385, "nrec": 960, "hows": {"bfs": 960}, "sec": 4.9}
+{"summary": "a49u_2_40_14_16_0.json", "steps": 1, "left": 0, "equal": true, "sec": 4.9}
+{"fam": "a49", "arm": 2, "z": 40, "l": 0, "r": 9, "zone": 1, "step": 0, "spec": [2, 0, 9, 1, 7, 4, 2, 0, 4, 13], "res": [150, -551, 621054], "exact_max": -61603763, "exact_max_float": -5.602829605777515e-05, "nrec": 1200, "hows": {"bfs": 1198, "dfs": 2}, "sec": 9.8}
+{"summary": "a49u_2_40_0_9_1.json", "steps": 1, "left": 0, "equal": true, "sec": 9.8}
+{"fam": "a49", "arm": 2, "z": 40, "l": 9, "r": 12, "zone": 1, "step": 0, "spec": [2, 9, 12, 1, 7, 4, 2, 0, 4, 13], "res": [150, -2009, 348380], "exact_max": -221691014, "exact_max_float": -0.00020162680266366806, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 5.0}
+{"summary": "a49u_2_40_9_12_1.json", "steps": 1, "left": 0, "equal": true, "sec": 5.0}
+{"fam": "a49", "arm": 2, "z": 40, "l": 12, "r": 14, "zone": 1, "step": 0, "spec": [2, 12, 14, 1, 7, 4, 2, 0, 4, 13], "res": [150, -1222952, 346800], "exact_max": -134465845347, "exact_max_float": -0.12229597391251446, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 4.4}
+{"summary": "a49u_2_40_12_14_1.json", "steps": 1, "left": 0, "equal": true, "sec": 4.4}
+{"fam": "a49", "arm": 2, "z": 40, "l": 14, "r": 16, "zone": 1, "step": 0, "spec": [2, 14, 16, 1, 7, 4, 2, 0, 4, 13], "res": [120, -1302310, 277440], "exact_max": -143191291894, "exact_max_float": -0.13023172131761385, "nrec": 960, "hows": {"bfs": 960}, "sec": 4.4}
+{"summary": "a49u_2_40_14_16_1.json", "steps": 1, "left": 0, "equal": true, "sec": 4.4}
+{"fam": "a49", "arm": 2, "z": 40, "l": 0, "r": 6, "zone": 2, "step": 0, "spec": [2, 0, 6, 2, 7, 4, 2, 0, 4, 13], "res": [123, -2003, 1018209], "exact_max": -220729853, "exact_max_float": -0.0002007526318266173, "nrec": 984, "hows": {"bfs": 984}, "sec": 15.3}
+{"fam": "a49", "arm": 2, "z": 40, "l": 0, "r": 6, "zone": 2, "step": 1, "spec": [2, 0, 6, 2, 4, 1, 2, 0, 5, 25], "res": [8, -31, 224885], "exact_max": -3759010, "exact_max_float": -3.418799678911455e-06, "nrec": 64, "hows": {"bfs": 63, "dfs": 1}, "sec": 9.0}
+{"fam": "a49", "arm": 2, "z": 40, "l": 0, "r": 6, "zone": 2, "step": 2, "spec": [2, 0, 6, 2, 3, 1, 1, 0, 6, 13, 785], "res": [3, -2009, 253609], "exact_max": -221665442, "exact_max_float": -0.00020160354506515432, "nrec": 24, "hows": {"bfs": 24}, "sec": 11.8}
+{"fam": "a49", "arm": 2, "z": 40, "l": 0, "r": 6, "zone": 2, "step": 3, "spec": [2, 0, 6, 2, 2, 1, 1, 0, 7, 25, 680], "res": [11, -2002, 1130073], "exact_max": -221190133, "exact_max_float": -0.00020117125404794933, "nrec": 88, "hows": {"bfs": 88}, "sec": 21.1}
+{"fam": "a49", "arm": 2, "z": 40, "l": 0, "r": 6, "zone": 2, "step": 4, "spec": [2, 0, 6, 2060, 4, 1, 2, 0, 5, 13, 675], "res": [5, -211253, 11560], "exact_max": -23228766678, "exact_max_float": -0.021126440222360543, "nrec": 40, "hows": {"bfs": 40}, "sec": 1.8}
+{"summary": "a49u_2_40_0_6_2.json", "steps": 5, "left": 0, "equal": true, "sec": 59.1}
+{"fam": "a49", "arm": 2, "z": 40, "l": 6, "r": 9, "zone": 2, "step": 0, "spec": [2, 6, 9, 2, 7, 4, 2, 0, 4, 13], "res": [115, -914, 558454], "exact_max": -101657506, "exact_max_float": -9.245696310244966e-05, "nrec": 920, "hows": {"bfs": 918, "dfs": 2}, "sec": 11.8}
+{"fam": "a49", "arm": 2, "z": 40, "l": 6, "r": 9, "zone": 2, "step": 1, "spec": [2, 6, 9, 2, 4, 1, 2, 0, 5, 25], "res": [10, -2010, 246114], "exact_max": -222005572, "exact_max_float": -0.00020191289149806835, "nrec": 80, "hows": {"bfs": 80}, "sec": 8.9}
+{"fam": "a49", "arm": 2, "z": 40, "l": 6, "r": 9, "zone": 2, "step": 2, "spec": [2, 6, 9, 2, 3, 1, 1, 0, 6, 13, 785], "res": [0, null, 0], "exact_max": null, "exact_max_float": null, "nrec": 0, "hows": {}, "sec": 9.5}
+{"fam": "a49", "arm": 2, "z": 40, "l": 6, "r": 9, "zone": 2, "step": 3, "spec": [2, 6, 9, 2, 2, 1, 1, 0, 7, 25, 680], "res": [3, -2001, 277551], "exact_max": -220696357, "exact_max_float": -0.0002007221673920867, "nrec": 24, "hows": {"bfs": 24}, "sec": 22.4}
+{"fam": "a49", "arm": 2, "z": 40, "l": 6, "r": 9, "zone": 2, "step": 4, "spec": [2, 6, 9, 2060, 4, 1, 2, 0, 5, 13, 675], "res": [22, -2257, 56520], "exact_max": -248964426, "exact_max_float": -0.00022643182637693826, "nrec": 176, "hows": {"bfs": 176}, "sec": 3.2}
+{"summary": "a49u_2_40_6_9_2.json", "steps": 5, "left": 0, "equal": true, "sec": 55.7}
+{"fam": "a49", "arm": 2, "z": 40, "l": 9, "r": 11, "zone": 2, "step": 0, "spec": [2, 9, 11, 2, 7, 4, 2, 0, 4, 13], "res": [131, -2035, 397455], "exact_max": -224539750, "exact_max_float": -0.00020421771296241786, "nrec": 1048, "hows": {"bfs": 1048}, "sec": 7.7}
+{"fam": "a49", "arm": 2, "z": 40, "l": 9, "r": 11, "zone": 2, "step": 1, "spec": [2, 9, 11, 2, 4, 1, 2, 0, 5, 25], "res": [6, -2009, 73506], "exact_max": -221636207, "exact_max_float": -0.000201576955987548, "nrec": 48, "hows": {"bfs": 48}, "sec": 6.5}
+{"fam": "a49", "arm": 2, "z": 40, "l": 9, "r": 11, "zone": 2, "step": 2, "spec": [2, 9, 11, 2, 3, 1, 1, 0, 6, 13, 785], "res": [1, -2109, 7214], "exact_max": -232419736, "exact_max_float": -0.0002113845184794627, "nrec": 8, "hows": {"bfs": 8}, "sec": 10.0}
+{"fam": "a49", "arm": 2, "z": 40, "l": 9, "r": 11, "zone": 2, "step": 3, "spec": [2, 9, 11, 2, 2, 1, 1, 0, 7, 25, 680], "res": [0, null, 0], "exact_max": null, "exact_max_float": null, "nrec": 0, "hows": {}, "sec": 16.0}
+{"fam": "a49", "arm": 2, "z": 40, "l": 9, "r": 11, "zone": 2, "step": 4, "spec": [2, 9, 11, 2060, 4, 1, 2, 0, 5, 13, 675], "res": [12, -5395, 28002], "exact_max": -594036469, "exact_max_float": -0.0005402730212153983, "nrec": 96, "hows": {"bfs": 96}, "sec": 2.9}
+{"summary": "a49u_2_40_9_11_2.json", "steps": 5, "left": 0, "equal": true, "sec": 43.2}
+{"fam": "a49", "arm": 2, "z": 40, "l": 11, "r": 12, "zone": 2, "step": 0, "spec": [2, 11, 12, 2, 7, 4, 2, 0, 4, 13], "res": [150, -8127, 346850], "exact_max": -894796354, "exact_max_float": -0.0008138125431287335, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 4.7}
+{"summary": "a49u_2_40_11_12_2.json", "steps": 1, "left": 0, "equal": true, "sec": 4.7}
+{"fam": "a49", "arm": 2, "z": 40, "l": 12, "r": 14, "zone": 2, "step": 0, "spec": [2, 12, 14, 2, 7, 4, 2, 0, 4, 13], "res": [140, -2116, 340255], "exact_max": -233513419, "exact_max_float": -0.00021237921737338183, "nrec": 1120, "hows": {"bfs": 1120}, "sec": 6.8}
+{"fam": "a49", "arm": 2, "z": 40, "l": 12, "r": 14, "zone": 2, "step": 1, "spec": [2, 12, 14, 2, 4, 1, 2, 0, 5, 25], "res": [2, -2176, 16489], "exact_max": -240335291, "exact_max_float": -0.00021858367381355492, "nrec": 16, "hows": {"bfs": 16}, "sec": 6.9}
+{"fam": "a49", "arm": 2, "z": 40, "l": 12, "r": 14, "zone": 2, "step": 2, "spec": [2, 12, 14, 2, 3, 1, 1, 0, 6, 13, 785], "res": [0, null, 0], "exact_max": null, "exact_max_float": null, "nrec": 0, "hows": {}, "sec": 11.3}
+{"fam": "a49", "arm": 2, "z": 40, "l": 12, "r": 14, "zone": 2, "step": 3, "spec": [2, 12, 14, 2, 2, 1, 1, 0, 7, 25, 680], "res": [0, null, 0], "exact_max": null, "exact_max_float": null, "nrec": 0, "hows": {}, "sec": 21.0}
+{"fam": "a49", "arm": 2, "z": 40, "l": 12, "r": 14, "zone": 2, "step": 4, "spec": [2, 12, 14, 2060, 4, 1, 2, 0, 5, 13, 675], "res": [8, -2289, 22375], "exact_max": -252311804, "exact_max_float": -0.00022947624893276952, "nrec": 64, "hows": {"bfs": 64}, "sec": 3.5}
+{"summary": "a49u_2_40_12_14_2.json", "steps": 5, "left": 0, "equal": true, "sec": 49.5}
+{"fam": "a49", "arm": 2, "z": 40, "l": 14, "r": 16, "zone": 2, "step": 0, "spec": [2, 14, 16, 2, 7, 4, 2, 0, 4, 13], "res": [120, -1302310, 277440], "exact_max": -143191291894, "exact_max_float": -0.13023172131761385, "nrec": 960, "hows": {"bfs": 960}, "sec": 4.4}
+{"summary": "a49u_2_40_14_16_2.json", "steps": 1, "left": 0, "equal": true, "sec": 4.4}
+{"fam": "a49", "arm": 2, "z": 80, "l": 0, "r": 9, "zone": 0, "step": 0, "spec": [2, 0, 9, 0, 7, 4, 2, 0, 4, 13], "res": [150, -2402678, 346800], "exact_max": -264177980904, "exact_max_float": -0.2402684739572578, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 8.1}
+{"summary": "a49u_2_80_0_9_0.json", "steps": 1, "left": 0, "equal": true, "sec": 8.1}
+{"fam": "a49", "arm": 2, "z": 80, "l": 9, "r": 12, "zone": 0, "step": 0, "spec": [2, 9, 12, 0, 7, 4, 2, 0, 4, 13], "res": [150, -3133967, 346800], "exact_max": -344584420538, "exact_max_float": -0.3133977047928056, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 6.5}
+{"summary": "a49u_2_80_9_12_0.json", "steps": 1, "left": 0, "equal": true, "sec": 6.5}
+{"fam": "a49", "arm": 2, "z": 80, "l": 12, "r": 14, "zone": 0, "step": 0, "spec": [2, 12, 14, 0, 7, 4, 2, 0, 4, 13], "res": [150, -516313, 346800], "exact_max": -56770380650, "exact_max_float": -0.051632360418807366, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 6.9}
+{"summary": "a49u_2_80_12_14_0.json", "steps": 1, "left": 0, "equal": true, "sec": 6.9}
+{"fam": "a49", "arm": 2, "z": 80, "l": 14, "r": 16, "zone": 0, "step": 0, "spec": [2, 14, 16, 0, 7, 4, 2, 0, 4, 13], "res": [120, -631264, 277440], "exact_max": -69408972575, "exact_max_float": -0.06312709281246498, "nrec": 960, "hows": {"bfs": 960}, "sec": 5.5}
+{"summary": "a49u_2_80_14_16_0.json", "steps": 1, "left": 0, "equal": true, "sec": 5.5}
+{"fam": "a49", "arm": 2, "z": 80, "l": 0, "r": 9, "zone": 1, "step": 0, "spec": [2, 0, 9, 1, 7, 4, 2, 0, 4, 13], "res": [150, -745, 560993], "exact_max": -82849695, "exact_max_float": -7.535135864600306e-05, "nrec": 1200, "hows": {"bfs": 1198, "dfs": 2}, "sec": 10.1}
+{"summary": "a49u_2_80_0_9_1.json", "steps": 1, "left": 0, "equal": true, "sec": 10.1}
+{"fam": "a49", "arm": 2, "z": 80, "l": 9, "r": 12, "zone": 1, "step": 0, "spec": [2, 9, 12, 1, 7, 4, 2, 0, 4, 13], "res": [150, -4081, 348190], "exact_max": -449533687, "exact_max_float": -0.00040884850659494987, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 5.6}
+{"summary": "a49u_2_80_9_12_1.json", "steps": 1, "left": 0, "equal": true, "sec": 5.6}
+{"fam": "a49", "arm": 2, "z": 80, "l": 12, "r": 14, "zone": 1, "step": 0, "spec": [2, 12, 14, 1, 7, 4, 2, 0, 4, 13], "res": [150, -416291, 346800], "exact_max": -45772446763, "exact_max_float": -0.04162979781813192, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 5.4}
+{"summary": "a49u_2_80_12_14_1.json", "steps": 1, "left": 0, "equal": true, "sec": 5.4}
+{"fam": "a49", "arm": 2, "z": 80, "l": 14, "r": 16, "zone": 1, "step": 0, "spec": [2, 14, 16, 1, 7, 4, 2, 0, 4, 13], "res": [120, -631264, 277440], "exact_max": -69408972575, "exact_max_float": -0.06312709281246498, "nrec": 960, "hows": {"bfs": 960}, "sec": 4.1}
+{"summary": "a49u_2_80_14_16_1.json", "steps": 1, "left": 0, "equal": true, "sec": 4.1}
+{"fam": "a49", "arm": 2, "z": 80, "l": 0, "r": 6, "zone": 2, "step": 0, "spec": [2, 0, 6, 2, 7, 4, 2, 0, 4, 13], "res": [125, -327, 1062033], "exact_max": -36572348, "exact_max_float": -3.326235673739575e-05, "nrec": 1000, "hows": {"bfs": 999, "dfs": 1}, "sec": 14.7}
+{"fam": "a49", "arm": 2, "z": 80, "l": 0, "r": 6, "zone": 2, "step": 1, "spec": [2, 0, 6, 2, 4, 1, 2, 0, 5, 25], "res": [14, -2005, 665611], "exact_max": -221345268, "exact_max_float": -0.00020131234850850888, "nrec": 112, "hows": {"bfs": 112}, "sec": 8.7}
+{"fam": "a49", "arm": 2, "z": 80, "l": 0, "r": 6, "zone": 2, "step": 2, "spec": [2, 0, 6, 2, 3, 1, 1, 0, 6, 13, 785], "res": [1, -2020, 203078], "exact_max": -222977885, "exact_max_float": -0.0002027972050200333, "nrec": 8, "hows": {"bfs": 8}, "sec": 6.9}
+{"fam": "a49", "arm": 2, "z": 80, "l": 0, "r": 6, "zone": 2, "step": 3, "spec": [2, 0, 6, 2, 2, 1, 1, 0, 7, 25, 680], "res": [10, -2005, 903959], "exact_max": -221438024, "exact_max_float": -0.00020139670959906653, "nrec": 80, "hows": {"bfs": 80}, "sec": 15.4}
+{"summary": "a49u_2_80_0_6_2.json", "steps": 4, "left": 0, "equal": true, "sec": 45.7}
+{"fam": "a49", "arm": 2, "z": 80, "l": 6, "r": 9, "zone": 2, "step": 0, "spec": [2, 6, 9, 2, 7, 4, 2, 0, 4, 13], "res": [119, -2010, 724801], "exact_max": -221952754, "exact_max_float": -0.0002018648538069101, "nrec": 952, "hows": {"bfs": 952}, "sec": 13.3}
+{"fam": "a49", "arm": 2, "z": 80, "l": 6, "r": 9, "zone": 2, "step": 1, "spec": [2, 6, 9, 2, 4, 1, 2, 0, 5, 25], "res": [3, -2020, 114384], "exact_max": -222726768, "exact_max_float": -0.00020256881543900818, "nrec": 24, "hows": {"bfs": 24}, "sec": 12.5}
+{"fam": "a49", "arm": 2, "z": 80, "l": 6, "r": 9, "zone": 2, "step": 2, "spec": [2, 6, 9, 2, 3, 1, 1, 0, 6, 13, 785], "res": [0, null, 0], "exact_max": null, "exact_max_float": null, "nrec": 0, "hows": {}, "sec": 20.1}
+{"fam": "a49", "arm": 2, "z": 80, "l": 6, "r": 9, "zone": 2, "step": 3, "spec": [2, 6, 9, 2, 2, 1, 1, 0, 7, 25, 680], "res": [6, -2009, 859291], "exact_max": -221428256, "exact_max_float": -0.0002013878256548196, "nrec": 48, "hows": {"bfs": 48}, "sec": 28.3}
+{"fam": "a49", "arm": 2, "z": 80, "l": 6, "r": 9, "zone": 2, "step": 4, "spec": [2, 6, 9, 2060, 4, 1, 2, 0, 5, 13, 675], "res": [22, -2013, 75208], "exact_max": -222578374, "exact_max_float": -0.00020243385188223328, "nrec": 176, "hows": {"bfs": 176}, "sec": 3.8}
+{"summary": "a49u_2_80_6_9_2.json", "steps": 5, "left": 0, "equal": true, "sec": 78.0}
+{"fam": "a49", "arm": 2, "z": 80, "l": 9, "r": 11, "zone": 2, "step": 0, "spec": [2, 9, 11, 2, 7, 4, 2, 0, 4, 13], "res": [128, -2011, 417542], "exact_max": -221859217, "exact_max_float": -0.00020177978240099037, "nrec": 1024, "hows": {"bfs": 1024}, "sec": 10.1}
+{"fam": "a49", "arm": 2, "z": 80, "l": 9, "r": 11, "zone": 2, "step": 1, "spec": [2, 9, 11, 2, 4, 1, 2, 0, 5, 25], "res": [1, -2864, 3704], "exact_max": -315620915, "exact_max_float": -0.00028705554996122373, "nrec": 8, "hows": {"bfs": 8}, "sec": 6.6}
+{"fam": "a49", "arm": 2, "z": 80, "l": 9, "r": 11, "zone": 2, "step": 2, "spec": [2, 9, 11, 2, 3, 1, 1, 0, 6, 13, 785], "res": [3, -2033, 226201], "exact_max": -224686214, "exact_max_float": -0.00020435092119441833, "nrec": 24, "hows": {"bfs": 24}, "sec": 13.6}
+{"fam": "a49", "arm": 2, "z": 80, "l": 9, "r": 11, "zone": 2, "step": 3, "spec": [2, 9, 11, 2, 2, 1, 1, 0, 7, 25, 680], "res": [5, -750, 214790], "exact_max": -83394412, "exact_max_float": -7.584677587146871e-05, "nrec": 40, "hows": {"bfs": 39, "dfs": 1}, "sec": 21.0}
+{"fam": "a49", "arm": 2, "z": 80, "l": 9, "r": 11, "zone": 2, "step": 4, "spec": [2, 9, 11, 2060, 4, 1, 2, 0, 5, 13, 675], "res": [13, -2005, 35618], "exact_max": -221164883, "exact_max_float": -0.00020114828930672957, "nrec": 104, "hows": {"bfs": 104}, "sec": 2.9}
+{"summary": "a49u_2_80_9_11_2.json", "steps": 5, "left": 0, "equal": true, "sec": 54.2}
+{"fam": "a49", "arm": 2, "z": 80, "l": 11, "r": 12, "zone": 2, "step": 0, "spec": [2, 11, 12, 2, 7, 4, 2, 0, 4, 13], "res": [150, -2135, 354675], "exact_max": -236028850, "exact_max_float": -0.0002146669885405572, "nrec": 1200, "hows": {"bfs": 1200}, "sec": 5.2}
+{"summary": "a49u_2_80_11_12_2.json", "steps": 1, "left": 0, "equal": true, "sec": 5.3}
+{"fam": "a49", "arm": 2, "z": 80, "l": 12, "r": 14, "zone": 2, "step": 0, "spec": [2, 12, 14, 2, 7, 4, 2, 0, 4, 13], "res": [129, -1731, 302577], "exact_max": -190759431, "exact_max_float": -0.00017349469180771848, "nrec": 1032, "hows": {"bfs": 1031, "dfs": 1}, "sec": 6.5}
+{"fam": "a49", "arm": 2, "z": 80, "l": 12, "r": 14, "zone": 2, "step": 1, "spec": [2, 12, 14, 2, 4, 1, 2, 0, 5, 25], "res": [3, -2209, 15828], "exact_max": -243705973, "exact_max_float": -0.0002216492912339163, "nrec": 24, "hows": {"bfs": 24}, "sec": 10.4}
+{"fam": "a49", "arm": 2, "z": 80, "l": 12, "r": 14, "zone": 2, "step": 2, "spec": [2, 12, 14, 2, 3, 1, 1, 0, 6, 13, 785], "res": [0, null, 0], "exact_max": null, "exact_max_float": null, "nrec": 0, "hows": {}, "sec": 14.4}
+{"fam": "a49", "arm": 2, "z": 80, "l": 12, "r": 14, "zone": 2, "step": 3, "spec": [2, 12, 14, 2, 2, 1, 1, 0, 7, 25, 680], "res": [0, null, 0], "exact_max": null, "exact_max_float": null, "nrec": 0, "hows": {}, "sec": 28.8}
+{"fam": "a49", "arm": 2, "z": 80, "l": 12, "r": 14, "zone": 2, "step": 4, "spec": [2, 12, 14, 2060, 4, 1, 2, 0, 5, 13, 675], "res": [11, -2241, 31564], "exact_max": -247307465, "exact_max_float": -0.0002249248291263939, "nrec": 88, "hows": {"bfs": 88}, "sec": 4.6}
+{"fam": "a49", "arm": 2, "z": 80, "l": 12, "r": 14, "zone": 2, "step": 5, "spec": [2, 12, 14, 2060, 3, 1, 1, 0, 6, 25, 680], "res": [0, null, 0], "exact_max": null, "exact_max_float": null, "nrec": 0, "hows": {}, "sec": 5.9}
+{"fam": "a49", "arm": 2, "z": 80, "l": 12, "r": 14, "zone": 2, "step": 6, "spec": [2, 12, 14, 2095, 4, 1, 2, 0, 5, 13, 675], "res": [7, -38894, 16184], "exact_max": -4277145887, "exact_max_float": -0.0038900415229363716, "nrec": 56, "hows": {"bfs": 56}, "sec": 2.5}
+{"summary": "a49u_2_80_12_14_2.json", "steps": 7, "left": 0, "equal": true, "sec": 73.2}
+{"fam": "a49", "arm": 2, "z": 80, "l": 14, "r": 16, "zone": 2, "step": 0, "spec": [2, 14, 16, 2, 7, 4, 2, 0, 4, 13], "res": [120, -631264, 277440], "exact_max": -69408972575, "exact_max_float": -0.06312709281246498, "nrec": 960, "hows": {"bfs": 960}, "sec": 4.7}
+{"summary": "a49u_2_80_14_16_2.json", "steps": 1, "left": 0, "equal": true, "sec": 4.7}

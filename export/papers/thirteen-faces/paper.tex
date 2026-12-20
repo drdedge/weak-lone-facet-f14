@@ -1,0 +1,650 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\dotp}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\Fmin}{F_{\min}}
+
+\title[Verification guide to the thirteen-face bound]{Verification guide to the thirteen-face lower bound for homogeneous polyhedra with one stable facet}
+\author{David S. Edgeley}
+\address{Independent Researcher}
+
+\thanks{ORCID: \href{https://orcid.org/0009-0005-9120-0802}{0009-0005-9120-0802}.
+GitHub: \href{https://github.com/drdedge}{drdedge}.}
+\date{18 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+A convex solid of uniform density is \emph{stable} on a face if the orthogonal
+projection of its centre of mass lies in the relative interior of that face.
+We document the computer-assisted lower bound of thirteen facets
+and give an explicit rational solid with fourteen facets and exactly one stable
+facet. The resulting bounds are $13\le\Fmin\le14$.
+
+analytic inequalities for centred convex bodies (a contraction inequality, a
+bound on weights of squared slack, and a factor-eight comparison of opposite
+half-moments in every central section) reduce the problem to a finite list of
+$4{,}766$ rooted trees on twelve labels, which two independent integer-arithmetic
+programs exclude. The thirteen-facet case lies outside the scope of this guide.
+
+\end{abstract}
+
+\maketitle
+
+\noindent\textbf{Scope.} This guide accompanies the verification programs. It gives the main analytic arguments and describes the finite certificates. Some derivations underlying the readers are omitted and identified below. This is not a self-contained proof of the lower bound.
+
+\section{Overview and main theorem}\label{sec:overview}
+
+\subsection*{In plain words}
+Put a solid, made of uniform material, on a table. It stays on a face if the vertical
+line through its centre of mass passes through the inside of that face; it tips over
+if the line misses the face. Conway and Guy asked in 1966 whether a solid can have
+only one face on which it comes to rest~\cite{conwayguy1966}. Examples with fourteen faces are
+known~\cite{reshetov2014}. How few faces can such a solid have? We prove that it needs at
+least thirteen. The proof reduces the question to a finite family of
+combinatorial shapes, using three inequalities that hold for every convex body
+whose centre of mass is placed at the origin. A computer then checks the finite
+family in exact integer arithmetic.
+
+\subsection*{Conventions}
+Let $K\subset\R^3$ be a bounded convex polytope with non-empty interior and uniform
+density. Count each maximal facet once. A facet is \emph{stable} if the orthogonal
+projection (the \emph{foot}) of the centroid onto its plane lies in the \emph{relative
+interior} of the facet. A foot on the relative boundary of a facet therefore makes that
+facet \emph{unstable} (``boundary contact counts as unstable''). No restriction is placed
+on vertices. $\Fmin$ is the least number of facets of a polytope with exactly one stable
+facet.\par
+
+\begin{theorem}[Main theorem; computer-assisted]\label{th:main}
+Let $K$ be as above. If $K$ has exactly one stable facet, then $K$ has at least $13$ facets.
+There is an explicit rational polytope with $14$ facets and exactly one stable facet.
+Hence
+\[
+ \boxed{\;13\le\Fmin\le14.\;}
+\]
+The number of unstable vertices is unrestricted.
+
+\end{theorem}
+
+\noindent\textbf{Status.} \emph{Lower bound:} the analytic lemmas of Sections~\ref{sec:prelim}--\ref{sec:chain}
+are presented below with the stated limitations. The finite part is checked by two separately written
+integer-arithmetic programs over all $4{,}766$ rooted trees on twelve labels
+(computer-assisted, exact replay; Section~\ref{sec:finite} and Section~\ref{sec:repro}).
+\emph{Upper bound:} exact rational check (Section~\ref{sec:witness}).
+\emph{No independent human review yet.}
+
+\begin{corollary}\label{cor:vertices}
+(i) Every polytope with exactly one stable facet has at least $9$ vertices.
+(ii) Every homogeneous polyhedron with exactly one stable face and exactly one unstable
+vertex (``mono-monostatic'') has at least $13$ faces.
+\end{corollary}
+\begin{proof}
+(i) For a convex polyhedron Euler's formula gives $F\le 2V-4$, so
+$V\ge (F+4)/2\ge 8.5$. (ii) Such a polyhedron has exactly one stable face, so
+Theorem~\ref{th:main} applies. \qedhere
+\end{proof}
+
+\subsection*{What is new, what is concurrent}
+An earlier submission~\cite{lts273321} reported $[13,14]$ and introduced the factor-eight central-section inequality in this context. Later submissions report the same interval~\cite{ltsother}. The preprint~\cite{lonefacet} also uses the contraction, capacity and section inequalities. Our contribution is an independent implementation with exact replay.
+
+All concurrent items are unrefereed claims that we have not verified (the preprint's text
+was read, never executed). Details are in Section~\ref{sec:prior}.
+
+\section{Polar rows, weak blockers, trees}\label{sec:prelim}
+
+Translate the centroid of $K$ to the origin; it is an interior point. Write the genuine
+facets as $a_i\cdot X\le 1$ ($i=0,\dots,F-1$), with distinct rows $a_i$, and let
+$P=K^\circ=\conv\{a_i\}$; the origin is interior to $P$. Write $G(X)=\max_i a_i\cdot X$, the
+support function of $P$ and gauge of $K=\{G\le1\}$. The foot on facet $i$ is $a_i/\norm{a_i}^2$.
+
+\begin{lemma}[weak blockers]\label{lem:block}
+If facet $i$ is unstable there is a row $j\ne i$ with
+\begin{equation}\label{eq:block}
+ a_i\cdot a_j\ \ge\ \norm{a_i}^2 .
+\end{equation}
+Then $\norm{a_j}>\norm{a_i}$ strictly.
+\end{lemma}
+\begin{proof}
+The foot $f=a_i/\norm{a_i}^2$ lies in the plane $\{a_i\cdot X=1\}$. If $f\notin K$ then
+$a_j\cdot f>1$ for some $j$, which is \eqref{eq:block} with strict inequality. If $f\in K$
+but not in the relative interior of the facet, $f$ lies in the relative boundary of the facet,
+hence on the plane of another facet $j$, so $a_j\cdot f=1$: equality in \eqref{eq:block}.
+Finally $\norm{a_i}^2\le a_i\cdot a_j\le\norm{a_i}\norm{a_j}$ gives $\norm{a_j}\ge\norm{a_i}$,
+and equality of norms would force $a_j=a_i$ by the equality case of Cauchy--Schwarz. \qedhere
+\end{proof}
+
+A row of maximal norm has no blocker, so it is a stable facet. If it is the \emph{only}
+stable facet, call it the \emph{root} $a_0$. Choose for every other row one blocker as its
+\emph{parent}; norms increase strictly along parent arrows, so there are no cycles and
+we obtain a tree on the $F$ labels directed to the root. Scale $K$ so that $\norm{a_0}=1$;
+write $e=a_0$. \emph{Weak} blockers (equality allowed) are used throughout; no
+nondegeneracy assumption is made, and no choice rule for the parent is needed.
+
+\begin{lemma}[padding]\label{lem:pad}
+If $F<12$, add distinct rows $te$ with $0<t<1$, each with parent the root. They satisfy
+\eqref{eq:block}, do not change $P$, $K$, $G$ or the centroid, and receive weight $0$ in the
+moment identities below; every counting argument uses them as labels.
+\end{lemma}
+\begin{proof}
+$(te)\cdot e=t\ge t^2$; $te\in[0,e]\subset P$; and $te\cdot X\le t<1$ whenever $e\cdot X\le1$. \qedhere
+\end{proof}
+Consequently it suffices to exclude every rooted tree with exactly twelve labels
+(Section~\ref{sec:finite}).
+
+\begin{remark}
+An older route to padding, by truncating a vertex, moves the centroid and is not valid under
+weak blockers; it is not used.
+\end{remark}
+
+\section{Three inequalities for centred bodies}\label{sec:lemmas}
+
+In this section $K$ is a convex polytope with centroid at $0$, $G$ and $P$ as above. All
+expectations are over the uniform probability on $K$ unless stated.
+
+\subsection{Contraction}
+\begin{lemma}[contraction]\label{lem:contract}
+$-K/3\subseteq K$ and $-P/3\subseteq P$. In particular, for each unit vector $e$ some row has
+$a_i\cdot(-e)\ge 1/3$.
+\end{lemma}
+\begin{proof}
+Let $\ell$ be a non-constant linear functional with $\max_K\ell=M$, $\min_K\ell=-m$ and put
+$h=(\ell+m)/(M+m)\in[0,1]$. If $x_*$ is a maximiser of $h$, the homothety with centre $x_*$
+and ratio $1-t$ maps $K$ into $\{h\ge t\}$, so $\vol\{h\ge t\}\ge(1-t)^3\vol K$. Hence
+$\E h=\int_0^1\Pr(h\ge t)\,dt\ge\int_0^1(1-t)^3dt=1/4$. Since the centroid is $0$,
+$\E h=m/(M+m)$, so $M\le3m$. Replacing $\ell$ by $-\ell$ gives $m\le 3M$. This is
+$\ell(-x/3)\le M$ for all $x\in K$ and all $\ell$, i.e.\ $-K/3\subseteq K$. Polarity reverses
+inclusion and $(-K/3)^\circ=-3K^\circ$, so $K^\circ\subseteq-3K^\circ$, i.e.\ $-P/3\subseteq P$. Finally
+$-e/3\in P$ gives $h_P(-e)\ge(-e/3)\cdot(-e)=1/3$. (The inclusion is classical; see \cite{bonnesenfenchel}.) \qedhere
+\end{proof}
+
+For the root $e$, a row with score $\ge1/3$ on $-e$ is called a \emph{mark}.
+
+\subsection{Convexity of fibre integrals}
+\begin{lemma}[fibre integrals]\label{lem:fibre}
+Let $\Omega\subset\R^{d}\times\R^{n}$ be open and convex, $f>0$ convex on $\Omega$, $k>1$, and
+for $z\in\R^n$ let $I(z)=\int_{\Omega_z} f(x,z)^{-k}\,dx$ (the integral over the fibre in $\R^d$),
+assumed finite on the projection of $\Omega$. For $d=1$, $I^{-1/(k-1)}$ is convex on that projection;
+for general $d$ iterate over coordinates.
+\end{lemma}
+\begin{proof}
+Take $d=1$; the fibres are open intervals. Let $z_0,z_1$ be in the projection, $I_s=I(z_s)$,
+$f_s=f(\cdot,z_s)$. Let $T$ be the increasing map from $\Omega_{z_0}$ onto $\Omega_{z_1}$ that
+carries the probability density $f_0^{-k}/I_0$ to $f_1^{-k}/I_1$. Then
+$T'=\lambda q^k$ with $\lambda=I_1/I_0$ and $q=f_1(T)/f_0$. For $a,b\ge0$, $a+b=1$,
+$m(x)=ax+bT(x)$ is increasing from $\Omega_{z_0}$ into the fibre over $z=az_0+bz_1$, and by
+convexity of $f$, $f(m(x),z)\le f_0(x)(a+bq)$. Hence
+\[
+ I(z)\ \ge\ \int f_0^{-k}\,\frac{a+b\lambda q^k}{(a+bq)^k}\,dx .
+\]
+By H\"older's inequality with exponents $k$ and $k/(k-1)$ applied to
+$a+bq=a^{1/k}a^{1-1/k}+(b\lambda)^{1/k}q\cdot b^{1-1/k}\lambda^{-1/k}$ we get
+$(a+bq)^k\le(a+b\lambda q^k)(a+b\lambda^{-1/(k-1)})^{k-1}$ pointwise, so the integrand is at least
+$f_0^{-k}(a+b\lambda^{-1/(k-1)})^{1-k}$. Integrating,
+$I(z)\ge I_0\,(a+b(I_0/I_1)^{1/(k-1)})^{1-k}=(aI_0^{-1/(k-1)}+bI_1^{-1/(k-1)})^{1-k}$,
+which is the convexity of $I^{-1/(k-1)}$. For $d>1$ integrate one coordinate at a time:
+$g=I_1^{-1/(k-1)}$ is positive and convex, so the next integral is of $g^{-(k-1)}$, to which
+the case $d=1$ applies with exponent $k-1$. (The same fact in the log-concave setting is due to
+Borell and to Brascamp--Lieb \cite{borell1975,brascamplieb1976}.) \qedhere
+\end{proof}
+
+\subsection{Weights of squared slack}
+\begin{proposition}[slots]\label{prop:slots}
+Let $a\in P\setminus\{0\}$ (a row, or a padded row). There are numbers $\zeta_i\in[0,1]$, one for each
+genuine facet $i$, with
+\[
+ \sum_i\zeta_i\le3,\qquad \sum_i\zeta_i\,a_i=-a .
+\]
+Consequently, for every vector $W$, $\ -a\cdot W\le$ the sum of the three largest numbers among
+$\pos{a_i\cdot W}$ (distinct slots are charged even when scores tie).
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: identities.} Let $u=1-a\cdot X\ge0$ on $K$ and $v=1-a_i\cdot X$. Let $V_i$ be the volume of the cone
+from $0$ over facet $i$, $H_i=V_i/\vol K$, and $\E_i$ the mean over facet $i$. Since the distance
+from $0$ to the plane of facet $i$ is $1/\norm{a_i}$, the area $A_i$ of facet $i$ satisfies
+$A_i/(\norm{a_i}\vol K)=3H_i$. The divergence theorem applied to $c\,u^2$ ($c$ a constant vector)
+gives $-2(c\cdot a)\int_Ku=\sum_i (c\cdot a_i/\norm{a_i})\int_{F_i}u^2dA$. With $\E u=1-a\cdot\E X=1$,
+\[
+ \sum_i\zeta_i a_i=-a,\qquad \zeta_i=\tfrac32H_i\E_iu^2\ \ge 0 .
+\]
+Applied to $Xu^2$, whose divergence is $5u^2-2u$, it gives $2\sum_i\zeta_i=5\E u^2-2$.
+
+\emph{Step 2: the total.} We need $\E u^2\le 8/5$. Suppose first that $a$ touches $K$, i.e.\ $\min_Ku=0$, and put $S=\max_Ku$. Then $y=u/S$ has a density $q$ on $[0,1]$ with $\sqrt q$ concave (Brunn--Minkowski
+\cite{schneider}), mean $m=1/S\in[1/4,3/4]$ (the proof of Lemma~\ref{lem:contract} applied to $u$).
+For $0\le r\le\infty$ let $p_r(y)=3(1-y+ry)^2/(1+r+r^2)$, whose square root is affine, with mean
+$(1+2r+3r^2)/(4(1+r+r^2))$, which runs over $[1/4,3/4]$; choose $r$ with the mean $m$. The function
+$\sqrt q-\sqrt{p_r}$ is concave, so $q-p_r$ is positive on an interval and non-positive outside it
+(possibly empty). Equal mass and equal mean make $\int(q-p_r)y^2dy=\int(q-p_r)(y-c_1)(y-c_2)dy\le0$,
+where $c_1,c_2$ are the endpoints of that interval (use $0$ or $1$ if it reaches the end of $[0,1]$).
+Hence $\E_qy^2\le\E_{p_r}y^2=(1+3r+6r^2)/(10(1+r+r^2))$ and
+\[
+ \E u^2=\frac{\E y^2}{m^2}\le\frac{16(1+3r+6r^2)(1+r+r^2)}{10(1+2r+3r^2)^2}
+ =\frac85-\frac{24\,r^3(1+r)}{5(1+2r+3r^2)^2}\le\frac85 ,
+\]
+because $(1+3r+6r^2)(1+r+r^2)=(1+2r+3r^2)^2-3r^3(1+r)$. So $\sum\zeta_i\le 3$. If $a=\lambda a_*$
+with $0<\lambda<1$ and $a_*$ touching, then $\E u^2=1-\lambda^2+\lambda^2\E u_*^2\le8/5$ as well.
+
+\emph{Step 3: $\zeta_i\le1$.} Fix a genuine facet $i$. Put $R(t)=\E[u\,\mathbf 1_{\{v>tu\}}]$ for $t\ge0$. Then $R(0)=1$ and
+$\int_0^\infty R(t)dt=\E[u\cdot v/u]=\E v=1$. We claim that $R^{-1/2}$ is convex where $R>0$.
+On the interior, substitute $Y=X/u$; then $X=Y/h$ with $h=1+a\cdot Y=1/u>0$, the Jacobian of $Y\mapsto X$
+is $h^{-4}$, so $u\,dX\propto h^{-5}dY$. Every constraint $a_k\cdot X<1$ becomes the linear constraint
+$h-a_k\cdot Y>0$, and $v>tu$ becomes $h-a_i\cdot Y>t$, so $R(t)=c\int_{D_t}h^{-5}dY$ where $\{(Y,t):Y\in D_t\}$
+is convex and $h$ is affine, positive, bounded below by $1/\max u$, and $\norm Y\le h\max_K\norm X$ (so all
+fibre integrals converge). Three integrations, with exponents $5,4,3$, and Lemma~\ref{lem:fibre} give
+that $R^{-1/2}$ is convex. Next, $-R'(0+)=2\zeta_i$: the set $\{0<v\le tu\}$ is, for small $t$, a slab
+over facet $i$ of thickness $v/\norm{a_i}$ up to $O(t^2)$ (a polytope), so
+$\E[u\mathbf 1_{\{v\le tu\}}]=t\,A_i\,\E_i u^2/(\norm{a_i}\vol K)+O(t^2)=3tH_i\E_iu^2+O(t^2)=2\zeta_it+O(t^2)$.
+So $R^{-1/2}$ is convex with value $1$ and right derivative $\zeta_i$ at $0$, hence
+$R^{-1/2}(t)\ge1+\zeta_it$, i.e.\ $R(t)\le(1+\zeta_it)^{-2}$ (trivially where $R=0$). Integrating,
+$1=\int_0^\infty R\le\int_0^\infty(1+\zeta_it)^{-2}dt=1/\zeta_i$, so $\zeta_i\le1$ (and $\zeta_i=0$ if $i$ is
+the source facet, where $u=0$). Padded sources are covered since only $u\ge0$, $\E u=1$ was used.
+
+\emph{Step 4: three slots.} For every $W$,
+$-a\cdot W=\sum_i\zeta_i\,a_i\cdot W\le\sum_i\zeta_i\pos{a_i\cdot W}$, a sum with weights in $[0,1]$ of total
+at most $3$, bounded by the sum of the three largest terms. \qedhere
+\end{proof}
+
+\begin{remark}
+An upper bound for the \emph{sum} of the largest three scores, or any relaxation that
+replaces each score by an upper bound, preserves the inequality; padded labels
+may be counted as slots, which only weakens the test.
+\end{remark}
+
+\subsection{A central section}
+\begin{lemma}[section inequality, factor $8$]\label{lem:section}
+For every plane $E$ through $0$ and every non-zero linear height $H$ on $E$,
+\begin{equation}\label{eq:section}
+ \int_{K\cap E}\pos{-H}^2\,dA\ \le\ 8\int_{K\cap E}\pos{H}^2\,dA .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Choose linear coordinates $(v,s)$, $v=(v_1,v_2)\in\R^2$, $s\in\R$, with $E=\{v_2=0\}$ and
+$H=v_1$ on $E$. For $v\ne0$ put $R(v)=\big(\int_{\R}G(v,s)^{-4}ds\big)^{-1/3}$ and $R(0)=0$. The
+integral converges because $G$ is comparable to the Euclidean norm; $R$ is positively homogeneous
+of degree one. By Lemma~\ref{lem:fibre} ($k=4$) $R$ is convex on every segment avoiding $0$;
+on a segment through $0$ homogeneity and $R\ge0$ suffice. So $B=\{R\le1\}$ is a planar convex body.
+Write $(v,s)=(r\omega,ry)$ with $\norm\omega=1$ and $dv\,ds=r^2\,dr\,dy\,d\omega$. Then
+$K=\{r\le1/G(\omega,y)\}$ and
+\[
+ \int_K v\,dv\,ds=\frac14\int_{S^1}\omega\,R(\omega)^{-3}d\omega,\qquad
+ \int_B v\,dv=\frac13\int_{S^1}\omega\,R(\omega)^{-3}d\omega .
+\]
+The first vanishes because the centroid of $K$ is $0$, so the planar convex body $B$ is also centred;
+as in Lemma~\ref{lem:contract} (dimension two) $-B/2\subseteq B$, so $R(\omega)/R(-\omega)\le2$ for every $\omega$.
+On $E$ take $\omega=\pm(1,0)$: the same polar integration gives
+$\int_{K\cap E}\pos{H}^2dA=c\cdot\tfrac14R(1,0)^{-3}$ and $\int_{K\cap E}\pos{-H}^2dA=c\cdot\tfrac14R(-1,0)^{-3}$
+with a common constant $c>0$. The ratio is $(R(1,0)/R(-1,0))^3\le 8$. \qedhere
+\end{proof}
+
+\begin{remark}
+The auxiliary planar body $\{R\le1\}$ is that of Ball~\cite{ball1988}.
+The inequality with factor $8$ was first applied to the problem of this paper in the submission~\cite{lts273321}.
+The section need not itself be centred.
+\end{remark}
+
+\begin{corollary}[tests]\label{cor:tests}
+In a hypothetical body with a rooted tree, any strict violation of the following contradicts
+the existence of the body: (a) \emph{contraction/mark:} some row scores at least $1/3$ on $-e$;
+(b) \emph{slot test:} for every row $a_j$, every $W$, the sum of the three largest clipped scores is at least $-a_j\cdot W$;
+(c) \emph{section test:} \eqref{eq:section} on every central plane, for every height. All tests are weak:
+equality never refutes a body.
+\end{corollary}
+
+\section{Chain bounds and sector estimates}\label{sec:chain}
+
+\subsection{Radii and angles along a path}
+\begin{lemma}[chain bound]\label{lem:chain}
+Let $p_0=nu$ ($\norm u=1$) and $p_1,\dots,p_m$ be a path with $\norm{p_i}^2\le p_i\cdot p_{i-1}$,
+$p_i\ne0$. For a unit vector $W$ with $p_m\cdot W>0$,
+\[
+ p_m\cdot W\ \le\ n\cos^{m+1}\!\Big(\frac{\arccos(u\cdot W)}{m+1}\Big)=:n\,F_{m+1}(u\cdot W),
+\]
+with $F_1(t)=\max(t,0)$.
+\end{lemma}
+\begin{proof}
+If $\alpha_i$ is the angle between $p_{i-1}$ and $p_i$, \eqref{eq:block} gives $\norm{p_i}\le\norm{p_{i-1}}\cos\alpha_i$,
+hence $0\le\alpha_i<\pi/2$. Let $\beta$ be the angle of $p_m$ to $W$; $\beta<\pi/2$ because the score is positive.
+Then $p_m\cdot W\le n\prod_{i\le m}\cos\alpha_i\cdot\cos\beta$. By the spherical triangle
+inequality $\sum\alpha_i+\beta\ge\arccos(u\cdot W)$, and $\log\cos$ is concave on $[0,\pi/2)$, so the product of the
+$m+1$ cosines is at most $\cos^{m+1}$ of the mean angle, which is at least $\arccos(u\cdot W)/(m+1)$. \qedhere
+\end{proof}
+Lemma~\ref{lem:chain} gives, for instance, a mark (score $\ge1/3$ on $-e$) at depth $\ge4$ from the root,
+because $F_4(-1)=\cos^4(\pi/4)=1/4<1/3$. A second family of bounds replaces each edge by the ball
+of diameter $[0,\text{parent}]$, which contains every child by \eqref{eq:block}. A joint bound for several
+descendants (``sorted walk'') assigns, after sorting the inclinations $\alpha_0=0\le\alpha_1\le\dots$ of all
+descendants from the anchor, the radii $n_i=n_{i-1}\cos(\alpha_i-\alpha_{i-1})$; the gaps charged to an edge sum
+to at most its turning angle, and splitting an acute angle increases the product of cosines.
+This guide omits the full proof of simultaneous domination by the sorted walk, including the tangent lines to $F_k$ with
+coefficients $B=w^{k-1}/U_k$, $A=BU_{k-1}$ ($U$ the Chebyshev-type recurrence) and the tridiagonal-energy bound of the
+chain.
+
+\subsection{Sector estimates}
+Fix a central plane $E$ and height $H$. In polar form,
+\[
+ \int_{K\cap E}\pos{\pm H}^2\,dA=\int_{\text{directions}}\pos{\pm H(\omega)}^2\,\frac{\rho(\omega)^4}{4}\,d\omega,\qquad\rho=1/G .
+\]
+On a sector spanned by $u,w\in E$ put $X=r((1-s)u+sw)$, $0\le s\le1$; then the contribution is
+\[
+ \frac{|\det(u,w)|}{4}\int_0^1\frac{H((1-s)u+sw)^2}{G((1-s)u+sw)^4}\,ds .
+\]
+\begin{lemma}[sector cost]\label{lem:sector}
+Let $\alpha=H(u)$, $\beta=H(w)$ and let $x,y>0$. Then
+\[
+ \int_0^1\frac{((1-s)\alpha+s\beta)^2}{((1-s)x+sy)^4}\,ds=\frac{\alpha^2y^2+\alpha\beta xy+\beta^2x^2}{3\,x^3y^3}=:C(\alpha,\beta;x,y).
+\]
+If $G(u)\le x$ and $G(w)\le y$ then the integral with $G$ in place of $(1-s)x+sy$ is $\ge C(\alpha,\beta;x,y)$
+(\emph{inner triangle}, from convexity of $G$). If $p\in P$ has $p\cdot u\ge x>0$ and $p\cdot w\ge y>0$
+(a single common witness $p$), the integral is $\le C(\alpha,\beta;x,y)$ (\emph{outer triangle}, since $G\ge p\cdot{}$).
+\end{lemma}
+\begin{proof}
+The closed form is elementary integration (substitute $\tau=(1-s)x+sy$). For the two bounds,
+$G((1-s)u+sw)\le(1-s)G(u)+sG(w)\le(1-s)x+sy$, and $G\ge p\cdot$ gives the other direction;
+the integrand is monotone in $G$. \qedhere
+\end{proof}
+Hence, for sectors on which $H\le0$ (``negative side'') upper bounds on $G$ at the rays give a rigorous
+\emph{lower} bound for the negative half-moment, and for sectors on which $H>0$ lower bounds on $G$ from one common
+point of $P$ give a \emph{upper} bound for the positive half-moment. A strict positive excess of the
+first sum over eight times the second contradicts \eqref{eq:section}. Charging one allowance to two
+sectors is avoided by the following comparison: if the cost $C$ has non-negative mixed partial on a rectangle then
+$C(x_1,y_1)+C(x_0,y_0)\ge C(x_1,y_0)+C(x_0,y_1)$ for ordered endpoints.
+The mixed derivative of the integrand is $20\,s(1-s)H^2/((1-s)x+sy)^6$. The detailed four-corner accounting and the deduction of one unit per ray for flooring are implemented in the readers and omitted here.
+
+\section{Finite reduction and certificate specification}\label{sec:finite}
+
+\subsection{The finite list}\label{sec:enum}
+By Lemmas~\ref{lem:block}, \ref{lem:pad} a hypothetical body with $F\le12$ facets and one stable facet yields a
+rooted tree on twelve labels with root of norm one satisfying \eqref{eq:block}. There are $4{,}766$ unlabelled
+rooted trees on twelve vertices (OEIS A000081). They are enumerated twice, by two constructions:
+(1) forests of total size eleven from unordered multisets of smaller rooted trees under a common root; (2) insertion of one
+leaf at every vertex of every tree on eleven labels, reduced by isomorphism (complete because removing a leaf from a tree gives a tree).
+Both readers confirm $4{,}766$ shapes (and $12{,}486$ on thirteen labels).
+
+Each shape is excluded by the first successful of a fixed sequence of tests (the counts are mutually exclusive):
+
+\begin{center}
+\begin{tabular}{lr}
+\toprule
+First successful test & Shapes\\ \midrule
+Height at most three & 565\\
+Spine profiles (marked spine with profile cover) & 3,908\\
+Forks of height at most five after permitted advances & 264\\
+Six and four after permitted advances & 21\\
+Other advanced spines & 5\\
+Three terminal trees treated individually (arm lengths $3{+}8$, $4{+}7$, $5{+}6$) & 3\\ \midrule
+Total & 4,766\\ \bottomrule
+\end{tabular}
+\end{center}
+The three terminal trees have no root leaf, so the padding of Lemma~\ref{lem:pad} (which attaches
+rows to the root) has already been handled by the earlier stages. Their identifiers are $2551$, $2743$, $2923$ (zero-based
+within size twelve); the two enumerations agree on them.
+
+\subsection{Integer chart and rounding rules}\label{sec:chart}
+Angles are indexed by integers: $g(x)=2\arctan(x/16384)$ for $0\le x\le16384$ and
+$g(x)=\pi-g(32768-x)$ above, so that cosines and sines at integral indices are rational. Supports are scaled by
+$T=10^8$; products are computed in integers. Rules: a lower endpoint of a continuous quantity is rounded down and
+an upper endpoint up (a ceiling); radii of boxes are enlarged by integer square root plus one; for integers
+$A,t,N,D$ with $D>0$, $A+\lfloor N/D\rfloor<t$ is equivalent to $(A-t)D+N<0$ and is tested in that form; equality is
+kept exactly in feasibility tests; all tests are weak, and only a strict violation after outward rounding excludes a
+case. The primary reader selects rational cosines by bisection and a polynomial recurrence; the second computes
+cosine and scaled sine by complex multiplication. Extra checks cover $122{,}880$ tangent bins in degrees $2$ to $16$
+and $40{,}780$ radius-guard checks, including damaged inputs and positive controls.
+
+\subsection{Tests of the first stage}\label{sec:first}
+\emph{First crossing.} A mark has depth at least four. Write the path from the root as $e=a_0,a_1,\dots$, $z_j=e\cdot a_j$.
+Every ancestor of a mark has norm at least $1/3$, so $z_1\ge1/9$. Use the first $i\ge2$ with $z_i\le c_i$ with $c_1=1/10$ and
+$100c_i$ (starting at $i=2$) given by the following cutoffs.
+\begin{center}
+\begin{tabular}{cl}
+\toprule Height & Cutoffs $100c_2,\dots$\\ \midrule
+4, 5 & 100\\ 6 & 35, 100\\ 7 & 40, 70, 100\\ 8 & 38, 55, 80, 100\\ 9 & 29, 40, 55, 79, 100\\
+10 & 23, 15, 36, 52, 70, 100\\ 11 & 16, 5, 13, 35, 55, 75, 100\\ \bottomrule
+\end{tabular}
+\end{center}
+Each other vertex of the tree is classified by the pair (common prefix length, distance from the departure point);
+a profile $D_0,\dots,D_i$ bounds depths; the readers test spine boxes in two variables (inclination index and radius)
+using the chain bounds, the tridiagonal energy bound, ancestor and side-branch scores, and the slot test.
+\emph{Moving the root:} for forks and advanced spines the pivot at stem depth $k$ becomes the new root, with remaining height
+$H$ and first-high-index thresholds
+
+\begin{center}
+\begin{tabular}{rrrl}
+\toprule Stem $k$ & Remaining $H$ & First high index & File\\ \midrule
+1&5&3800&forks\\ 2&5&4400&forks\\ 1&6&5600&forks\\ 1&7&6400&advance\\ 1&8&7200&advance\\ 2&6&6400&advance\\ 3&5&6000&advance\\ \bottomrule
+\end{tabular}
+\end{center}
+and the advanced spines are coded as follows (all bounds in hundredths).
+
+\begin{center}
+\begin{tabular}{cccccll}
+\toprule Code & $k,H$ & $R$ & $D$ & $W_0$ & $L,U$ & Profiles in depth order\\ \midrule
+2&1,7&218&--&148&100,160&305, 3004, 30003\\
+3&1,6&184&40&113&100,146&304, 3003\\
+5&2,6&198&--&135&73,146&304, 3003\\
+6&3,5&166&40&108&76,127&303\\
+7&1,8&255&--&188&100,173&026, 0205, 02004, 020003\\ \bottomrule
+\end{tabular}
+\end{center}
+This specification omits derivations of the profile cover, the spine-box tests (two-variable boxes, tridiagonal energy, ancestor and
+side-branch scores, shared terminal rows), the moving-root tests, and the two-anchor fork tests that replay
+the original trees T1555, T4001 and T4479.
+
+\subsection{The three terminal trees}\label{sec:terminal}
+A mark has depth at least four (Section~\ref{sec:chain}), so in the case $3{+}8$ it lies on the longer arm.
+\begin{itemize}[leftmargin=*]
+\item \textbf{T2551, arms $3$ and $8$.} Write $z_i$ for the root score of long row $i$; use the first $z_i\le c_i$ for
+$i\in\{2,3,4,5\}$ with $(c_2,\dots,c_5)=(.42,.55,.70,1)$. At these crossings both arms are bounded on one fan; the long and short
+subdivisions have $2{,}977$ and $4{,}605$ leaves.
+\item \textbf{T2743, arms $4$ and $7$.} Let $x,n$ be the inclination index and radius of the second row of the longer arm. For
+$x\le4096$ switch the comparison plane to the third or fourth long row. Otherwise split on the radius with thresholds $.80$ on
+$[4096,5000]$, $.72$ on $[5000,8192]$, $.58$ on $[8192,32768]$ (small-norm and large-norm calculations, with the junctions included).
+\item \textbf{T2923, arms $5$ and $6$.} The initial streams cover either second index through $3072$. The outer cover leaves both inclinations between
+$5750$ and $11500$, auxiliary indices below $3100$ and half-azimuth index below $1600$; ten adjoining azimuth slices cover its closure. On each slice
+the sorted walk bounds each arm by a finite recurrence over the last angle and radius.
+\end{itemize}
+The saved streams of the two-anchor fork replays (first three rows; whole-tree credit for the original trees T1555, T4001, T4479 after advances) and of the independent partial calculation for T2923 (last two rows) have these leaf counts:
+\begin{center}
+\begin{tabular}{llr}
+\toprule Stream & Domain & Leaves\\ \midrule
+55 & factors 4,4; full up to exchange & 30,829\\
+64a & factors 5,3; six-edge inclination $\ge\alpha$ & 124,479\\
+64b & factors 4,3; six-edge inclination $\le\alpha$ & 6,832\\
+65l & factors 4,4; six-edge inclination $\le\alpha$ & 30,188\\
+56l & factors 3,5; five-edge inclination $\le\alpha$, six-edge $\ge\alpha$ & 36,857\\ \bottomrule
+\end{tabular}
+\end{center}
+with $\alpha=g(3072)=2\arctan(3/16)$. The two streams 65l and 56l alone do not cover the case in which both angles exceed $\alpha$; that part is the outer calculation described above.
+The following parts of the case arguments for T2551, T2743 and T2923 are omitted here: the crossing proof (at most four first crossings), switched-plane
+calculation, high/low radius bands, angular walk and ten-slice cover, and the finite Bellman recurrence with its rounding budget.
+
+\subsection{What the two readers check, and what they share}
+Each saved stream is a pre-order list of branching choices and probes with \emph{no trusted leaf values}: both readers reconstruct
+every terminal inequality, reject invalid choices and check that the closed boxes cover the stated domain including shared
+boundaries. Both report $4{,}766$ exclusions. The programs were written separately, but they share the mathematical statements
+of the sector and interpolation bounds of Section~\ref{sec:chain}; agreement of the programs does \emph{not} independently prove those
+bounds. Only the analytic lemmas of this paper do. Positive controls (sixteen bodies in the bundled version, see Section~\ref{sec:repro})
+and mutation tests (damaged inputs are rejected) are part of the replay.
+
+\section{A fourteen-facet witness}\label{sec:witness}
+Rows $(a,b,c,d)$ denote $ax+by+cz\le d$; the origin is interior but need not be the centroid.
+\begin{center}
+\small
+\begin{tabular}{r|rrrr@{\qquad}r|rrrr}
+\toprule
+$i$ & $a$ & $b$ & $c$ & $d$ & $i$ & $a$ & $b$ & $c$ & $d$\\ \midrule
+0&-225&3&5275&5000&7&-2525&46&3825&5000\\
+1&1100&-21&1925&2500&8&-7050&129&4600&10000\\
+2&6500&-123&4700&10000&9&-3850&73&825&5000\\
+3&3600&-62&825&5000&10&-3650&101&-550&5000\\
+4&3350&-117&-575&5000&11&-2975&-19&-1675&5000\\
+5&2675&53&-1700&5000&12&-4050&-151&-4850&10000\\
+6&1800&-161&-2325&5000&13&-2300&321&-5600&10000\\ \bottomrule
+\end{tabular}
+\end{center}
+\begin{theorem}[upper bound; exact]\label{th:witness}
+The polytope $\{ax+by+cz\le d\}$ of the table is simple with $24$ vertices, $36$ edges and $14$ facets. Its centroid
+$c_0$ is a rational point (centroid $\approx(0.01574305,-0.3175857,0.01553036)$; volume $\approx294.112$; the exact values are in
+Appendix~\ref{app:vertices} and in \texttt{verify/witness\_report.expected.txt}). After re-centring at $c_0$ the polar rows are
+$b_i=a_i/(d_i-a_i\cdot c_0)$ and only facet $0$ is stable. With the parent lists $(0,1,2,3,4,5)$ and $(0,7,8,9,10,11,12)$ (arms of
+lengths $6$ and $7$ from the root) the blocker ratios $b_i\cdot b_{p(i)}/\norm{b_i}^2$ are all greater than $1.0010973$.
+\end{theorem}
+\begin{proof}[Proof (exact computation)]
+Intersect every independent triple of planes and keep the feasible points: there are $24$, all simple. Each non-zero pairwise cross product
+has both signs against the rows, so there is no recession ray. Cone each boundary triangle to $0$ using the mean of the vertices
+of the facet as fan centre and average tetrahedral centroids with absolute determinant weights; all arithmetic is in $\mathbb Q$.
+The script \texttt{verify/witness.py} (printed table only) performs this and the sign checks; it also rejects truncated, repeated and
+relabelled tables. \qedhere
+\end{proof}
+\noindent\textbf{Residuals} (exact rationals; decimals to seven digits; bit lengths of the centroid are about $850$).
+\begin{center}
+\begin{tabular}{lr}
+\toprule Quantity & Value\\ \midrule
+smallest link ratio $\min_i b_i\cdot b_{p(i)}/\norm{b_i}^2-1$ (at $i=6$) & $0.001097351$\\
+for each $i\ne0$: $\max_j b_j\cdot b_i/\norm{b_i}^2-1$ $>$ & $0.001097351$\\
+root: $1-\max_{j\ne0}b_0\cdot b_j/\norm{b_0}^2$ & $0.2665978$\\
+ratio floor at $10^8$ (output of \texttt{witness.py}) & $100109735$\\ \bottomrule
+\end{tabular}
+\end{center}
+
+\section{Reproduction}\label{sec:repro}
+Everything is run from inside the folder of this paper, with the standard library only and no network:
+\begin{verbatim}
+python3 -I run.py          # quick mode (default)
+python3 -I run.py --full   # full mode
+\end{verbatim}
+\subsection{Quick mode}
+Checks the SHA-256 of every file; runs \texttt{witness.py} and an exact report of vertices, centroid, volume and link ratios (compared byte
+for byte with a recorded receipt); and, with CPython~3.12, replays the radius-guard probe ($40{,}780$ checks), the mutation tests, the enumeration of
+$4{,}766$ trees by both readers and the sixteen control bodies. \textbf{It does not re-check the $4{,}766$ exclusions.}
+\subsection{Full mode}
+Replays the complete finite proof: both corrected readers over the full proof streams, controls, mutation tests, guard probe and rounding
+checks (about 40 minutes on one core).
+
+\subsection{What the run does not check}
+It does not check the analytic lemmas, the formalisation of the reduction in Appendix~\ref{app:lean}, the statements about
+concurrent work, or anything about thirteen facets. The bundled lower-bound package differs from the archive replayed by the earlier accepted record
+in one respect: control row~17 (a transcription of a published solid, rights unestablished) was removed, with the minimal edits this forces (two hash constants, one list of expected output lines, the pinned hashes of the instrumented probe, the recorded transcripts); see \texttt{verify/F\_PATCH.md}.
+
+\section{What remains at thirteen}\label{sec:remains}
+
+\subsection{Near-misses and the three trees (numerical, N)}
+Numerical searches over thirteen-label trees found no example. The estimated suprema in the thin limit of $\min_i(\text{link ratio}_i-1)$ are $-0.00366$, $-0.00286$, $-0.00259$ for arm splits $4{+}8$, $5{+}7$, $6{+}6$, respectively. In these computations the weak inequalities
+\eqref{eq:block} fail by that much at best. These are \emph{numerical} statements. The same three values appear in a public submission~\cite{ltsother} (a claim, to seven digits).
+
+\subsection{Conditional reduction to fourteen facets}\label{sec:conditional}
+\begin{proposition}[Conditional. The implication is machine-checked; the hypotheses are not all proved.]\label{prop:cond}
+Assume (CEN) the \emph{census}: a thirteen-facet body with one stable facet has a blocker tree of type $4{+}8$, $5{+}7$ or $6{+}6$;
+(NT) \emph{NONTHIN}: such a body has width $>1/123$; and (RES): every centred orbit of those three types that carries a positive-definite metric with all links
+$\ge1$ has a strict direction $N$ that is not negative semidefinite. Then $\Fmin=14$.
+\end{proposition}
+\noindent This guide does not establish (RES), (CEN) or (NT). The bridge from bodies to trees and the translation of (NT) into the formal hypothesis are informal. The statement is
+
+conditional on all three.
+
+\section{Prior and concurrent work and disclosure}\label{sec:prior}
+\subsection{Prior work}
+The question is due to Conway and Guy~\cite{conwayguy1966}; the first fourteen-face example with one stable face is due to Reshetov~\cite{reshetov2014};
+see also \cite{domokos2020}.
+
+\subsection{Concurrent unrefereed work}
+Public submissions to the open-problem repository, in order: an earlier $[10,14]$ by the author~\cite{earlier}; [8,14] and other early bounds; the first
+$[13,14]$ on 12 December 2026~\cite{lts273321}; later submissions that repeat $[13,14]$ and reduce the thirteen-label trees, one of which states the three near-miss values
+above~\cite{ltsother}; and a preprint~\cite{lonefacet} that claims that only two-arm trees survive at thirteen facets and uses the same contraction, capacity and section inequalities.
+All are claims. We have not verified them (we read texts; we executed none of their code).
+\subsection{Disclosure of AI assistance}
+AI systems contributed substantially to the mathematical arguments, both verification programs and the writing. Further automated reviews and adversarial tests led to corrections. The author selected the problem and scope, evaluated the arguments and takes responsibility for the result. There has been no independent human review.
+
+\appendix
+\section{Conditional Lean statement}\label{app:lean}
+
+\textbf{Status, in one paragraph.} A formalisation in Lean~4 (nine modules, about $1{,}400$ lines, no \texttt{sorry}, no added axioms, builds in about $9$~seconds) machine-checks
+the \emph{implication} below. It does not define bodies, stability or the admissible set of rows: these are opaque predicates, and two bridges (from bodies and centring to the abstract rows, and from the
+width bound to the formal hypothesis) are informal. The Lean files are not part of this bundle.
+{\scriptsize\begin{verbatim}
+structure Setting (facets : Body -> Nat) (Mono : Body -> Prop) (n : Nat)
+    (Adm : (Fin (n+2) -> V3 R) -> (Fin (n+2) -> Fin (n+2)) -> Prop) : Prop where
+  up  : exists K, Mono K /\ facets K = n + 3                      -- UP
+  low : forall K, Mono K -> n + 2 <= facets K                     -- L12
+  br  : forall K, Mono K -> facets K = n + 2 ->
+          exists b p, Adm b p /\ LinksGeOne b p                   -- BR + CEN
+
+theorem fmin_eq_14 (hlub : Complete R) {facets : Body -> Nat} {Mono : Body -> Prop}
+    (Adm : (Fin 13 -> V3 R) -> (Fin 13 -> Fin 13) -> Prop) (S : Setting facets Mono 11 Adm)
+    (hNT : forall b p, Adm b p -> Nonthin (15129 : R) b (ch b) (pa b p))
+    (hRES : forall b p, Adm b p -> LinksGeOne b p -> Flattenable b p) :
+    FMin facets Mono 14
+\end{verbatim}
+}
+(The unicode quantifiers of the Lean source are written in ASCII here.) Here \texttt{LinksGeOne b p} says $\norm{b_i}^2\le b_i\cdot b_{p(i)}$ for all $i$,
+and \texttt{FMin facets Mono m} says that $m$ is attained and is a minimum. The hypotheses:
+\begin{center}
+\small
+\begin{tabular}{p{2.6cm}p{9.5cm}}
+\toprule Hypothesis & Status\\ \midrule
+\texttt{hRES} & assumed here\\
+\texttt{hNT} & NONTHIN with $c^2=123^2$: assumed here; the translation into \texttt{Nonthin} is an informal bridge judged routine\\
+\texttt{S.low} & node L12: the lower bound $13$ (for $n=11$), i.e.\ the main theorem of this paper, taken as an input of the implication\\
+\texttt{S.br} & BR and CEN: CEN inherited, computer-assisted; BR is an informal bridge\\
+\texttt{S.up} & an exact computation outside Lean (the witness of Section~\ref{sec:witness} is for $14$ facets)\\
+\texttt{Adm, Mono, facets} & opaque\\
+\texttt{hlub} & completeness of $\mathbb R$, discharged in the real-number wrapper\\ \bottomrule
+\end{tabular}
+\end{center}
+\textbf{Not proved:} $\Fmin=14$. The theorem is an implication from the hypotheses above.
+
+\section{Vertices and exact data of the witness}\label{app:vertices}
+The $24$ vertices (exact rationals) and the exact centroid and volume are in the file \path{verify/witness_report.expected.txt}. Run \path{witness_report.py} to reproduce it.
+\begin{center}\small
+\begin{tabular}{rrrr}
+\toprule \# & $x$ & $y$ & $z$\\ \midrule
+1 & -1.7417910 & -36.1747276 & 0.5188943\\
+2 & -1.7361966 & -40.4605288 & 0.6476569\\
+3 & -1.6723105 & -22.4089076 & 0.2393391\\
+4 & -1.5716240 & -53.3382551 & 0.9111658\\
+5 & -1.4668462 & -5.2487340 & -0.3202428\\
+6 & -1.3552855 & -59.5505785 & 0.9239265\\
+7 & -1.0885948 & 4.1799132 & -1.0990143\\
+8 & -0.9507670 & 1.4391932 & -1.3127241\\
+9 & -0.8361570 & 20.9480446 & 0.3049555\\
+10 & -0.4316619 & 36.5579840 & 0.4871313\\
+11 & -0.3395160 & -48.7309688 & 0.9610999\\
+12 & -0.2437041 & 40.8368227 & 0.6552035\\
+13 & -0.0169081 & -3.0407021 & -1.9530673\\
+14 & 0.2747812 & -38.4184816 & 0.7225728\\
+15 & 0.3299567 & -36.7719948 & 0.7090056\\
+16 & 0.3442915 & 49.9164800 & 0.9341642\\
+17 & 0.6209334 & 2.9306252 & -1.8727529\\
+18 & 1.1257150 & -11.7917546 & 0.2622270\\
+19 & 1.2420782 & -2.0134553 & -1.0495024\\
+20 & 1.3430999 & 57.7386751 & 0.9723188\\
+21 & 1.5047781 & 49.9419286 & 0.9836492\\
+22 & 1.5414459 & 3.4118706 & -0.4092960\\
+23 & 1.6572189 & 33.8086539 & 0.7205407\\
+24 & 1.6775697 & 21.7902426 & 0.3778717\\
+\bottomrule
+\end{tabular}
+\end{center}
+Decimal approximations to seven places; the exact rational values are in the receipt.
+
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+\end{document}

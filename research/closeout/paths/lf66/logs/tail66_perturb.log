@@ -1,0 +1,2 @@
+rows 247 segments 234 endpoint tests 18720 concavity tests 7904 min margin 4.806135652955603e-07 failed 18716 [(0, 50, 100, 0, 0), (0, 50, 100, 1, 0), (0, 50, 100, 2, 0), (0, 50, 100, 3, 0)]
+FAIL

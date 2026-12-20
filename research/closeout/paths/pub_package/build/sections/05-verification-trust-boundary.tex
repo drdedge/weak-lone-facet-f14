@@ -1,0 +1,206 @@
+% 05-verification-trust-boundary.tex
+
+\section{Verification Architecture and Trust Boundaries}\label{sec:verify}
+
+\subsection{Scope of the checks}\label{subsec:scope-of-checks}
+
+To keep mathematical proof obligations, machine-checked theorems, audited
+integer search, and unverified external inputs cleanly separated,
+Table~\ref{tab:trust-boundary} defines the explicit trust boundary enforced by
+our two-tier verification harness (\texttt{verification/check.sh} and
+\texttt{verification/replay.sh}).
+
+\begin{table}[htbp]
+\centering
+\caption{Scope of the checks and explicit trust-boundary classification.}
+\label{tab:trust-boundary}
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{6.2cm}>{\raggedright\arraybackslash}p{5.1cm}@{}}
+\toprule
+Layer & Verified artifacts & Trust assumptions / outside scope \\
+\midrule
+\textbf{Lean~4 Kernel} (\texttt{f14lean}, \texttt{lean\_geom}) &
+  $110$ Std + $5$ $\R$ theorems (\texttt{f14lean}); $138$ concrete polytope
+  \& analytic-core theorems (\texttt{lean\_geom}, $14$ modules incl.\
+  \texttt{WeakCenterpiece} \& \texttt{LowerBound12}),
+  \texttt{UP.Witness14.cert}, \texttt{UP}, \texttt{BR}, and \texttt{NONTHIN}
+  bridges, \locator{lf}{lem64} SOS, \texttt{Adm13}, \texttt{L12d} padding,
+  \texttt{H6} transfer. Standard axioms only ($8/8$ tampers on
+  \texttt{362448b0}).
+  &
+  Lean~4.36.0 kernel + Mathlib v4.36.0 cache; \texttt{hLow}, \texttt{hCEN}, \texttt{hTreeCensus},
+  \texttt{hNT}/\texttt{hBodyNT} ($123^2$), and \texttt{hX13}/\texttt{hRES} \claimref{X3}, \claimref{X4}
+  remain explicit hypotheses. \\
+\midrule
+\textbf{Pure-stdlib exact Python} (\texttt{-IBS}, zero floats) &
+  \texttt{verify\_pub.py}, \texttt{verify\_l12\_proofs.py}, \texttt{verify\_census\_audit.py},
+  \texttt{check\_audit.py}, \texttt{verify\_fixes.py}, \texttt{check\_tail\_audit.py},
+  \texttt{reconcile\_mixed.py}, \texttt{check\_s48k\_audit.py}, \texttt{check\_s57k\_audit.py},
+  \texttt{verify\_cov4b\_review.py}, \texttt{verify\_lf48s.py}, \texttt{check\_ledger.py}, \texttt{shared\_terminal\_axial/corners.py},
+  \texttt{export/papers/thirteen-faces/run.py}.
+  &
+  Python~3.12 stdlib \texttt{int}/\texttt{Fraction}/\texttt{isqrt}; external Zenodo zips (if passed
+  to \texttt{replay.sh}) are SHA-256 checked and read strictly in memory. \\
+\midrule
+\textbf{Audited Rust \texttt{i128}/\texttt{U256}} (\texttt{-O -C overflow-checks=yes}) &
+  \texttt{shared\_terminal\_axial/shear.rs} (\texttt{\#[forbid(unsafe\_code)]}, zero floats,
+  $9/9$ controls \texttt{rc=1}, closes \texttt{c27up\_g0a}/\texttt{g0b} with zero seam gap),
+  \texttt{rust66\_s66u\_fix} (\texttt{7e3157789}, fixed \texttt{mulu}, $11/11$ bands),
+  \texttt{rust66\_r10deps\_fix} (\texttt{9bb1e09a}, $7/7$ deps), \texttt{rust66\_s66p\_tail}
+  (\texttt{ec4c6f577}, $8{,}179$ direct + $13$ \texttt{tail13.rs} sheared-section
+  exclusions), \texttt{rust57\_s57k} ($9/9$ groups), \texttt{rust48\_s48k} (\texttt{b12fce56} +
+  \texttt{adbf0608}).
+  &
+  \texttt{rustc} LLVM backend + \texttt{-C overflow-checks=yes}; all computational
+  \texttt{A}-rows across the three live arms are closed. \\
+\midrule
+\textbf{Analytic / Formalization scope} &
+  Hand-derived proofs in \texttt{PROOFS.md} (\texttt{l12\_proofs} \S\S5--6 reader
+  correspondence, \texttt{thm61}, \texttt{lf48s}, \texttt{nonstrict13}), \texttt{CLAIMS\_LEDGER.md}.
+  &
+  Lean~4 formalization of \texttt{hLow}, \texttt{hCEN}, \texttt{hTreeCensus} and \texttt{hNT}/\texttt{hBodyNT} \claimref{X3} and $F \ne 13$
+  \claimref{X4}, plus optional \texttt{RES} \claimref{R1}, lie outside Lean~4;
+  Jiang's archive code is never executed \claimref{J17}. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{\texttt{i128}/\texttt{U256} bit-width and overflow safety}\label{subsec:bitwidth-safety}
+
+Every Rust branch-and-bound solver (\texttt{rust66\_s66u}, \texttt{rust66\_r10deps},
+\texttt{rust66\_r10deps\_fix}, \texttt{rust66\_s66p\_tail}) executes exact fixed-point
+arithmetic without floating-point decisions and is compiled with
+\texttt{rustc {-}{-}edition 2021 -O -C overflow-checks=yes}. We establish bit-width
+safety across all arithmetic primitives in \texttt{u256.rs}, \texttt{tpk.rs}, and \texttt{tpk5.rs}:
+
+\begin{enumerate}[label=\arabic*.]
+  \item \emph{Input and box scaling bounds:} Scalar fixed-point quantities use
+  scale $S = 2^{40}$, while bisection box endpoints use $\BSCALE = 2^{48} = 2^8 S$
+  and table grids use $K_T = 2^{14}$. Across all domain boxes ($b_i, s, Q, R, \gamma$),
+  magnitudes are bounded by $C \le 10^4 < 2^{14}$, so scalar values satisfy
+  $|x| < 2^{54}$ and box coordinates satisfy $|x_{\mathrm{box}}| < 2^{62} \ll 2^{127} - 1$.
+  Outward box-to-scalar conversions \texttt{b\_lo}/\texttt{b\_hi} divide by $2^8$ via exact
+  Euclidean floor/ceil (\texttt{div\_floor\_i128}/\texttt{div\_ceil\_i128}).
+
+  \item \emph{Exact $256$-bit intermediate products (\texttt{U256::mul\_u128\_u128}):}
+  Signed multiply-divide \texttt{mul\_div\_floor\_i128(a, b, d)} ($d > 0$) decomposes
+  $|a|, |b| \in [0, 2^{127}]$ into $64$-bit limbs $(a_0, a_1)$ and $(b_0, b_1)$.
+  Every partial product $a_i b_j$ satisfies $a_i b_j \le (2^{64}-1)^2 < 2^{128}$.
+  Splitting each $p_{ij} = a_i b_j$ into $64$-bit low/high halves, every limb
+  column accumulator in \texttt{mul\_u128\_u128} adds at most three $< 2^{64}$ terms
+  plus a carry $\le 2$, bounded by $2 + 3(2^{64}-1) < 2^{66} \ll 2^{128}$;
+  similarly, each inner step of \texttt{U256::mul} computes
+  $a_i b_j + \mathrm{out}_k + \mathrm{carry} \le (2^{64}-1)^2 + 2(2^{64}-1) = 2^{128} - 1 < 2^{128}$,
+  preventing any \texttt{u128} intermediate overflow. The full product satisfies
+  $|a| \cdot |b| \le 2^{254} < 2^{256}$, fitting strictly inside \texttt{U256}
+  (four \texttt{u64} limbs). The general \texttt{U256::mul} checks \texttt{i + j >= 4} and nonzero
+  carry on every term, panicking on overflow.
+
+  \item \emph{Quotients, remainders, and \texttt{rhs >= 2\^{}255} safety (\texttt{U256::div\_rem}):}
+  Division checks \texttt{rhs != 0}. When both \texttt{self} and \texttt{rhs} fit in \texttt{u128}, native
+  \texttt{u128} division executes directly. Otherwise, binary long division iterates
+  down from bit $n - 1$ ($n \le 256$). Before executing \texttt{r = r.shl(1)} at bit
+  index $i$, the partial remainder satisfies $r < \mathrm{rhs}$ and in fact
+  $r \le \lfloor a / 2^{i+1} \rfloor \le \lfloor a / 2 \rfloor < 2^{255}$ for
+  every $a < 2^{256}$, so \texttt{r.shl(1)} \emph{never} overflows $256$ bits even
+  when $\mathrm{rhs} \ge 2^{255}$. All four $64$-bit limbs and bit-shifts in
+  \texttt{U256::shl} avoid shifts $\ge 64$ and assert zero shifted-out bits. Return
+  conversion \texttt{to\_u128\_checked} asserts \texttt{limbs[2] == 0 \&\& limbs[3] == 0}, and
+  signed reconstruction checks \texttt{i128::try\_from} bounds.
+
+  \item \emph{Higher-order scalings (\texttt{shr80}, \texttt{shr120}) and runtime guards:}
+  In \texttt{tpk5.rs}, triple-product terms scaled by $S^2 = 2^{80}$ or $S^3 = 2^{120}$
+  on inputs bounded by $2^{54}$ reach at most $\sim 2^{162} < 2^{256}$ inside
+  \texttt{U256}/\texttt{I256} before exact shift-out via \texttt{shr80\_to\_i128\_checked} and
+  \texttt{mul\_shr120\_floor\_i128}. Integer square roots \texttt{isqrt\_u128} use an \texttt{f64}
+  initial hint solely for $n < 2^{104}$ and enforce exact integer brackets
+  $g^2 \le n < (g+1)^2$. Compiling with \texttt{-C overflow-checks=yes} converts any
+  unexpected arithmetic overflow into an immediate non-zero abort.
+\end{enumerate}
+
+\subsection{Solver source SHA-256 registry}\label{subsec:sha256-registry}
+
+Table~\ref{tab:sha256-registry} records the exact SHA-256 source digests
+(first $16$ hex characters shown; full $64$-hex digests verified by
+\texttt{verification/check.sh} and \texttt{verification/replay.sh}) of all active audited
+Rust branch-and-bound solvers cited in this manuscript.
+
+\begin{table}[htbp]
+\centering
+\caption{Solver source SHA-256 registry across audited commits and fix crates.}
+\label{tab:sha256-registry}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{2.25cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{4.75cm}@{}}
+\toprule
+Crate / Commit & Source file & SHA-256 (16-hex) & Audit status \\
+\midrule
+\texttt{rust66\_s66p\_tail} (\texttt{ec4c6f577}) & \texttt{src/cov.rs}    & \texttt{7efb2fc0d86f0017} & \texttt{SOUND} (\texttt{rust66\_tail\_audit}) \\
+\texttt{rust66\_s66p\_tail} (\texttt{ec4c6f577}) & \texttt{src/main.rs}   & \texttt{9f3169ad13e9db3e} & \texttt{SOUND} (\texttt{rust66\_tail\_audit}) \\
+\texttt{rust66\_s66p\_tail} (\texttt{ec4c6f577}) & \texttt{src/tail13.rs} & \texttt{a1ec1f110bcf4776} & \texttt{SOUND} (\texttt{rust66\_mixed\_audit}) \\
+\texttt{rust66\_s66p\_tail} (\texttt{ec4c6f577}) & \texttt{src/tpk.rs}    & \texttt{18bd8d9e7f4e525d} & \texttt{SOUND} (\texttt{rust66\_tail\_audit}) \\
+\texttt{rust66\_s66p\_tail} (\texttt{ec4c6f577}) & \texttt{src/tpk5.rs}   & \texttt{f0e7feb8797866a0} & \texttt{SOUND} (\texttt{rust66\_tail\_audit}) \\
+\texttt{rust66\_s66p\_tail} (\texttt{ec4c6f577}) & \texttt{src/u256.rs}   & \texttt{ccb795d7d28c340b} & \texttt{SOUND} (\texttt{rust66\_tail\_audit}) \\
+\midrule
+\texttt{rust66\_s66u\_fix} (\texttt{7e3157789}) & \texttt{src/main.rs}   & \texttt{0b11adcd05d82789} & \texttt{SOUND} (\texttt{mulu} fix, Linux Spot) \\
+\texttt{rust66\_s66u} (\texttt{6cc59568})       & \texttt{src/main.rs}   & \texttt{d0ba7db8f2172dff} & \texttt{SOUND} (\texttt{mulu} fix, Windows) \\
+\texttt{rust66\_s66u} (\texttt{6cc59568})       & \texttt{src/s66u.rs}   & \texttt{bc47d48ab0219abb} & \texttt{SOUND} (\texttt{rust66\_audit}) \\
+\texttt{rust66\_s66u} (\texttt{6cc59568})       & \texttt{src/u256.rs}   & \texttt{ea66483bae77291f} & \texttt{SOUND} (\texttt{rust66\_audit}) \\
+\midrule
+\texttt{rust66\_r10deps\_fix} (\texttt{9bb1e09a}) & \texttt{src/deps.rs}  & \texttt{bb2c8b09db1c1629} & \texttt{SOUND} (\texttt{rust66\_r10deps\_fix}) \\
+\texttt{rust66\_r10deps\_fix} (\texttt{9bb1e09a}) & \texttt{src/main.rs}  & \texttt{db672716b37e7732} & \texttt{SOUND} (\texttt{rust66\_r10deps\_fix}) \\
+\texttt{rust66\_r10deps\_fix} (\texttt{9bb1e09a}) & \texttt{src/tpk.rs}   & \texttt{7edda8eac85427d8} & \texttt{SOUND} (\texttt{rust66\_r10deps\_fix}) \\
+\texttt{rust66\_r10deps\_fix} (\texttt{9bb1e09a}) & \texttt{src/u256.rs}  & \texttt{02893c2df1468af3} & \texttt{SOUND} (\texttt{rust66\_r10deps\_fix}) \\
+\midrule
+\texttt{shared\_terminal\_axial} (NB~83)  & \texttt{shear.rs}     & \texttt{6bdfc265b523ebd8} & \texttt{SOUND} ($9/9$ ctl \texttt{rc=1}) \\
+\texttt{shared\_terminal\_axial} (NB~83)  & \texttt{corners.py}   & \texttt{af3c2320273e8489} & \texttt{SOUND} ($6/6$ ctl \texttt{rc=1}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Data, code, and verification availability}\label{subsec:availability}
+
+All manuscript sources, Lean~4 modules (\texttt{f14lean} and \texttt{lean\_geom}),
+audited Rust verifiers, pure-stdlib exact Python checkers, and SHA-256 integrity
+manifests are distributed in the accompanying verification bundle built from
+\texttt{git archive HEAD} via \texttt{research/\allowbreak closeout/\allowbreak paths/\allowbreak zenodo\_release/\allowbreak build\_zenodo.sh}.
+Reproducibility is organized around the two-tier harness under
+\texttt{research/\allowbreak closeout/\allowbreak paths/\allowbreak pub\_package/\allowbreak verification/}:
+\begin{itemize}
+  \item \emph{Fast tier (\texttt{check.sh}, $< 30$~s):} verifies
+  \texttt{SHA256SUMS} across closed packages (pass \texttt{{-}{-}with-lean} to include
+  \texttt{lean\_geom/SHA256SUMS}), runs \texttt{verify\_pub.py}, and executes the
+  closed zero-float exact-rational checkers from \texttt{/tmp} under
+  \texttt{python3 -IBS}.
+  \item \emph{Clean-room replay tier (\texttt{replay.sh}):} stages sources into
+  an isolated temporary directory, logs OS and toolchain versions plus source
+  SHA-256 digests, rebuilds and tamper-tests Lean~4 modules, recompiles and
+  replays Rust verifiers under \texttt{-O -C overflow-checks=yes}, and runs
+  extended Python verifiers with negative controls.
+\end{itemize}
+Under our read-only archive policy, third-party archive binaries
+and scripts from Jiang~\cite{jiang2026lonefacet}
+(DOI \href{https://doi.org/10.5281/zenodo.25196536}{\texttt{10.5281/zenodo.25196536}})
+are \emph{never} bundled and third-party executable code is \emph{never} run
+\claimref{J17}; when an external directory is optionally supplied via
+\texttt{LF\_ARCHIVE\_DIR}, \texttt{replay.sh} checks archive SHA-256 digests
+and parses stored tables strictly in memory. Likewise, Reshetov's $2014$
+polyhedron~\cite{reshetov2014} is cited solely as prior literature
+\claimref{U4}, and no third-party coordinate data is included in the release
+package. With the TeX environment and timestamps fixed, the PDF build uses
+\texttt{\textbackslash pdftrailerid\{\}} and
+\texttt{\textbackslash pdfsuppressptexinfo=-1}.
+
+\subsection{Methodology and automated-tooling disclosure}\label{subsec:tooling-disclosure}
+
+Automated formalization, proof-search, and code-auditing tools assisted in
+drafting analytic derivations, porting exact-arithmetic search kernels, running
+cross-checks, and organizing verification artifacts under the author's
+supervision and editorial responsibility. Computational exclusions rely on the stated integer and rational readers
+and their correspondence to the mathematical tests. Negative controls and
+cross-platform replays are reported where performed. Each Lean~4 theorem is
+checked solely by the Lean~4.36.0 kernel against the three standard axioms
+(\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}) with zero
+\texttt{sorry} or \texttt{native\_decide}; and line-by-line audits record the
+defect classes caught and repaired during development
+(Section~\ref{subsec:antibug-taxonomy}).

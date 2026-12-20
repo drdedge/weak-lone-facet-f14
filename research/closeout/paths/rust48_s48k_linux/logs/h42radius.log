@@ -1,0 +1,3 @@
+{"case":"h42rad_L4_S2","ok":true,"nodes":1320883,"leaves":660442,"infeas":1396,"sec_leaves":634896,"vol_leaves":24150,"tree_id":true,"min_margin":3936483,"detail":"L4xS2 vol=true","sec":363.370}
+{"case":"h42rad_L4_S3","ok":true,"nodes":174491,"leaves":87246,"infeas":9145,"sec_leaves":74130,"vol_leaves":3971,"tree_id":true,"min_margin":7991763,"detail":"L4xS3 vol=true","sec":39.695}
+exit_code=124 wall_s=550

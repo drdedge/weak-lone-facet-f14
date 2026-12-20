@@ -1,0 +1,31 @@
+tail: records 22848 (stored 22848; regenerated key set == stored key set: True; duplicates 0)
+   reproduced bit for bit: 22848/22848
+   largest stored score s: -552356 (x1e-7)   largest exact bound: -5.523635e-02  at ['tail', 0, 15, 0, 325, 530, 2, 0]  (stored [-552356, 0, 0, 9, 7, 0, 0, 289, 301716])
+   records with exact bound >= 0: 0
+   exact - stored/1e7 in [-1.308e-06, -1.272e-07]
+edge: records 1344 (stored 1344; regenerated key set == stored key set: True; duplicates 0)
+   reproduced bit for bit: 1344/1344
+   largest stored score s: -1181234 (x1e-7)   largest exact bound: -1.181241e-01  at ['edge', 40, 15, 12, 100, 1, 1]  (stored [-1181234, 0, 0, 16, 0, 1, 1, 289, 239292])
+   records with exact bound >= 0: 0
+   exact - stored/1e7 in [-1.238e-06, -1.705e-07]
+body: records 55296 (stored 55296; regenerated key set == stored key set: True; duplicates 0)
+   reproduced bit for bit: 55296/55296
+   largest stored score s: -331 (x1e-7)   largest exact bound: -3.360437e-05  at ['body', 0, 1, 10, 600, 1, 580, 1]  (stored [0, -331, 0, 0, 4, 6, 3, 3, 289, 289])
+   records with exact bound >= 0: 0
+   exact - stored/1e7 in [-1.378e-06, -1.071e-07]
+high: records 9120 (stored 9120; regenerated key set == stored key set: True; duplicates 0)
+   reproduced bit for bit: 9120/9120
+   largest stored score s: -1270530 (x1e-7)   largest exact bound: -1.270538e-01  at ['high', 'body', 0, 800, 0, 6, 0]  (stored [-1270530, 0, 0, 0, 5, 1, 1, 289, 7844616])
+   records with exact bound >= 0: 0
+   exact - stored/1e7 in [-1.295e-06, -1.476e-07]
+outer: records 47728 (stored 47728; regenerated key set == stored key set: True; duplicates 0)
+   reproduced bit for bit: 47728/47728
+   largest stored score s: -4816 (x1e-7)   largest exact bound: -4.823977e-04  at ['outer', 40, 15, 6, 200, 2, 11, 0]  (stored [-4816, 0, 0, 9, 5, 1, 1, 337, 301716])
+   records with exact bound >= 0: 0
+   exact - stored/1e7 in [-1.370e-06, -1.192e-07]
+core: records 99360 (stored 99360; regenerated key set == stored key set: True; duplicates 0)
+   reproduced bit for bit: 99360/99360
+   largest stored score s: -23 (x1e-7)   largest exact bound: -3.132674e-06  at ['core', 0, 1, 6, 290, 3, 630, 3]  (stored [1, 0, -23, 0, 0, 6, 6, 3, 3, 289, 289])
+   records with exact bound >= 0: 0
+   exact - stored/1e7 in [-1.394e-06, -1.102e-07]
+ALL OK

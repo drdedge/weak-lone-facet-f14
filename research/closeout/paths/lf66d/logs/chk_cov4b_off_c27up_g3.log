@@ -1,0 +1,4 @@
+# replay: cd /tmp && python3 -IB $D/cov4b.py c27up --set 4 -1/4 0 --fifth 0 0   (D=research/closeout/paths/lf66d)
+cov4b c27up fifth 0 0 corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '3963/5000'), ('4/5', '1'), ('-1/4', '0')] max 20000000
+cov4b c27up fifth 0 0 corr True PASS nodes 769 leaves {'plane_B': 149, 'radius_A': 36, 'prefix_A': 15, 'volume': 185} sum 385 corr-uses {'own': 917} min gap 0.0002780271624942543 time 4.4
+rc=0

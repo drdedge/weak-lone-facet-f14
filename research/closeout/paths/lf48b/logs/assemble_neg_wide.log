@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "research/closeout/paths/lf48b/assemble48.py", line 265, in <module>
+    main()
+    ~~~~^^
+  File "research/closeout/paths/lf48b/assemble48.py", line 239, in main
+    m += other(arm, z)
+         ~~~~~^^^^^^^^
+  File "research/closeout/paths/lf48b/assemble48.py", line 127, in other
+    assert q == arm == 2 and l == 14 and h == 16 and x == 100 and y in range(100, 301, 100)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+rc=1

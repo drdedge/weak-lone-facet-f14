@@ -1,0 +1,11 @@
+PASS h42M.log: thresholds and z bands as in arms.tex; sums of lower bounds = [373, 293, 1229, 210]
+PASS h42M.log: every sum strictly positive (strict violation of the section ratio)
+PASS h42Q.log: thresholds and z bands as in arms.tex; sums of lower bounds = [6, 322, 209, 1781]
+PASS h42Q.log: every sum strictly positive (strict violation of the section ratio)
+PASS z41lower.log: d_3^L in [-.300,-.05] (S2) and [-.300,0] (S3), transverse in [-1,-.5]
+PASS z41lower.log: short pivot d ranges [0,.8] (S2) and [-.076,.8] (S3), a_S >= .78
+PASS z41extension.log K order 14: pass segments tile s in [.316,.500]  [(316, 330), (330, 352), (352, 406), (406, 500)]
+PASS z41extension.log K order 41: pass segments tile s in [.316,.500]  [(316, 330), (330, 352), (352, 406), (406, 500)]
+PASS z41extension.log O order 14: pass segments tile s in [.316,.500]  [(316, 330), (330, 352), (352, 406), (406, 500)]
+PASS z41extension.log O order 41: pass segments tile s in [.316,.500]  [(316, 330), (330, 352), (352, 406), (406, 500)]
+SUMMARY 10 checks 0 failed

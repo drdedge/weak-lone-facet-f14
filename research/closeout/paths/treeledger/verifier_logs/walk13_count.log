@@ -1,0 +1,4 @@
+11 19 Counter({7: 134, 8: 42}) Counter({8: 8}) 11
+12 142 Counter({7: 465, 8: 176}) Counter({8: 45, 7: 10}) 87
+13 815 Counter({7: 1471, 8: 641}) Counter({8: 203, 7: 69}) 543
+Counter({'walk1': 47, 'walk2': 8, 'walk3': 7, None: 7})

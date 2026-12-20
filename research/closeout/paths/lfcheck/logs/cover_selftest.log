@@ -1,0 +1,7 @@
+6+6: COVERED by 1296 closed cells (2591 split nodes)
+unknown or malformed cells 0; arms not covered 0
+6+6: GAP {'b': ['199999999999/1000000000000', '1/5'], 'k': ['11/10', '6/5'], 'sqrtz': ['1/25', '1/20']}
+unknown or malformed cells 0; arms not covered 1
+6+6: GAP {'b': ['3/20', '1/5'], 'k': ['11/10', '6/5'], 'sqrtz': ['1/25', '1/20']}
+unknown or malformed cells 0; arms not covered 1
+selftest PASS (tiling covered, thin gap found, zero-width sliver rejected)

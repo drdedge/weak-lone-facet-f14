@@ -1,0 +1,6 @@
+high ('head', 0) done 10.8
+high ('head', 40) done 12.4
+high ('body', 0) done 70.0
+high ('body', 40) done 62.0
+high ('flip', 0) done 15.0
+high ('flip', 40) done 11.5

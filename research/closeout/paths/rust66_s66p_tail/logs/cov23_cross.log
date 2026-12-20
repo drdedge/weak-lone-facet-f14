@@ -1,0 +1,16 @@
+rust66_s66p_tail cmd=cov23_cross threads=24
+  [e23m2] started 236 shards on 24 threads (max_nodes=20000000)
+  [e23m2] 5.0s | nodes 1134827 | leaves 567313 | q~100 | 226965 n/s
+  [e23m2] 10.0s | nodes 2232043 | leaves 1115936 | q~104 | 223204 n/s
+e23m2 | PASS | shards 236 | nodes 2613435 | leaves 1306718 {plane_marked: 38662, plane_other: 1268056} | corr (own:8826589 oth:7431270 iA:0 iB:0 f5:0 t2:0) | min_gap 1.621915e-6 | csum 175a03019dc50488 | 11.715s
+  [c22m0] started 237 shards on 24 threads (max_nodes=20000000)
+  [c22m0] 5.0s | nodes 1250284 | leaves 624998 | q~193 | 250057 n/s
+  [c22m0] 10.0s | nodes 2532332 | leaves 1266026 | q~193 | 253233 n/s
+  [c22m0] 15.0s | nodes 3784172 | leaves 1891965 | q~161 | 252278 n/s
+  [c22m0] 20.0s | nodes 5084140 | leaves 2541919 | q~195 | 254207 n/s
+c22m0 | PASS | shards 237 | nodes 5651525 | leaves 2825763 {plane_marked: 1003840, plane_other: 1821923} | corr (own:34392676 oth:12917647 iA:0 iB:0 f5:0 t2:0) | min_gap 5.729817e-10 | csum 1de051579f592255 | 22.191s
+  [e25m2] started 238 shards on 24 threads (max_nodes=20000000)
+  [e25m2] 5.0s | nodes 1015277 | leaves 507507 | q~174 | 203055 n/s
+  [e25m2] 10.0s | nodes 1996013 | leaves 997898 | q~121 | 199601 n/s
+  [e25m2] 15.0s | nodes 3013869 | leaves 1506840 | q~109 | 200858 n/s
+e25m2 | PASS | shards 238 | nodes 3350865 | leaves 1675433 {turn_marked: 112, plane_marked: 110099, plane_other: 1565222} | corr (own:34413708 oth:18854852 iA:0 iB:0 f5:0 t2:0) | min_gap 1.015100e-6 | csum 10a11f8b56b31ff5 | 16.603s

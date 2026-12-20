@@ -1,0 +1,6 @@
+R1 scale knots 41 min (H*_lo - P - .001) in 1e-6 units 0.0012759333400233805
+R2 rows 1.99+.70t, 1.89+1.31t checked; H(1.4) = 1.89715311617847
+R4 fourth-pole chords: intervals 560 min Bernstein coeff 8.948338542541901e-05
+R5 pole-5 licence for y >= .40: y-cells 3000 (b = -.02, 1.30) plus the tail y >= 10
+FAILS 0 []
+PASS

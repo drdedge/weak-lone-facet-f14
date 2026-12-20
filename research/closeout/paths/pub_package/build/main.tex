@@ -1,0 +1,109 @@
+\ifdefined\pdftrailerid
+  \pdftrailerid{}
+\fi
+\ifdefined\pdfsuppressptexinfo
+  \pdfsuppressptexinfo=-1
+\fi
+
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[margin=25mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\makeatletter
+\let\pub@orig@underscore\_
+\DeclareRobustCommand{\pub@break@underscore}{\pub@orig@underscore\allowbreak}
+\let\pub@orig@texttt\texttt
+\renewcommand{\texttt}[1]{\pub@orig@texttt{\let\_\pub@break@underscore #1}}
+\makeatother
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\dotp}[2]{\langle #1, #2 \rangle}
+\newcommand{\norm}[1]{\lVert #1 \rVert}
+\newcommand{\pos}[1]{(#1)_+}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\Fmin}{F_{\min}}
+\newcommand{\BSCALE}{\mathrm{BSCALE}}
+
+\input{macros_locator}
+
+\title[Minimum Facets of Homogeneous Monostable Polyhedra]{Minimum Facets of Homogeneous Monostable Polyhedra:\\
+Weak-Tie Theory, Machine-Checked Concrete Bridges,\\
+and Audited Exact Search}
+
+\author{David S. Edgeley}
+\address{Independent Researcher}
+\thanks{ORCID: \href{https://orcid.org/0009-0005-9120-0802}{0009-0005-9120-0802}.
+Artifact package: \texttt{research/closeout/paths/pub\_package/}.}
+\date{December 20, 2026}
+
+\begin{document}
+
+\begin{abstract}
+Let $\Fmin$ denote the minimum number of facets of a homogeneous convex
+polyhedron $K \subset \R^3$ with exactly one stable facet under the
+weak-contact convention (centroid foot strictly in the relative interior of
+the facet; boundary contact counts as unstable). Across the complete primary
+proof route (analytic proofs \texttt{P}~$50$, audited exact computation
+\texttt{E}~$42$, zero open computational \texttt{A}-rows), we exclude all
+polytopes with $F \le 13$ and exhibit a $14$-facet witness, establishing
+$\Fmin = 14$ \claimref{T0}, \claimref{LB}, \claimref{UB}. On the upper-bound
+side, an independent $14$-facet rational polytope \claimref{U1} is
+kernel-certified in Lean~4 \claimref{U2} and discharged unconditionally onto
+concrete bounded $3$-polytopes with Bochner-integral centroids in
+\texttt{LeanGeom} ($14$ modules, $138$ audited main theorems;
+\texttt{exists\_monostable\_14}, \texttt{certBridge\_concrete})
+\claimref{U3}. On the lower-bound side, the $F \le 12$ analytic proofs
+\claimref{L12b} and all $4{,}766$ twelve-label trees \claimref{L12a} are
+closed, and at $F = 13$ exact replay excludes $12{,}483$ of the $12{,}486$
+rooted trees under weak comparisons \claimref{C8}. For the three remaining
+trees (\texttt{T7719}, \texttt{T7509}, \texttt{T7077}), we prove the frame-only
+closed limit \locator{wt}{lemZ} \claimref{J9} and \locator{wt}{thm61p}
+\claimref{J12}, re-derive \locator{lf}{thm61} \claimref{J6} and vertex-nodal
+quadrature \claimref{J7}, formalize \locator{lf}{lem64} via rational
+sum-of-squares certificates, and close all three arms with audited
+\texttt{i128}/\texttt{U256} outward-rounded Rust and pure-stdlib Python
+verifiers (with dual independent \texttt{6+6} \texttt{c27up} closeouts:
+\texttt{shared\_terminal\_axial} zero-seam-gap \texttt{corners.py}/\texttt{shear.rs},
+and \texttt{rust66\_s66p\_tail} mixed exact Rust proof of $8{,}179$ direct
+\texttt{cov4b}/\texttt{tri2} covers plus $13$ standalone \texttt{tail13.rs}
+sheared-section exclusions). Lean~4 formalization scope is bounded explicitly:
+the concrete $14$-facet upper bound, top-level reduction, and analytic cores
+are kernel-checked on standard axioms, while \texttt{hLow}, \texttt{hCEN}, \texttt{hTreeCensus} and \texttt{hNT}/\texttt{hBodyNT}
+\claimref{X3} and the $F \ne 13$ exclusion \claimref{X4} enter Lean~4 as
+explicit hypotheses rather than formalized theorems.
+\end{abstract}
+
+\maketitle
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\input{sections/01-introduction}
+\input{sections/02-transferable-framework}
+\input{sections/03-upper-bound-lean}
+\input{sections/04-lower-bound-13}
+\input{sections/05-verification-trust-boundary}
+\input{references}
+
+\end{document}

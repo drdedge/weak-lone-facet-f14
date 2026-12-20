@@ -1,0 +1,9 @@
+# replay: cd /tmp && python3 -IB $D/cov4.py c27up --W 1/2 --minw 1/1000 --max 600000   (D=research/closeout/paths/lf66d)
+cov4 c27up corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '1/2'), ('4/5', '1'), ('-1', '1')] max 600000
+  progress 100000 15 338 s
+  progress 200000 17 745 s
+  progress 300000 17 1102 s
+cov4 c27up corr True FAIL nodes 361341 leaves {'plane_B': 17120, 'radius_A': 12278, 'prefix_A': 14, 'plane_A': 149593, 'volume': 1654, 'inclined': 5} sum 180664 corr-uses {'own': 2869809, 'oth': 1207384, 'inclB': 636265} min gap 4.233594154356979e-06 time 1308.3
+unresolved box [(-0.2607421875, -0.259765625), (0.5615234375, 0.5625), (0.29921875, 0.3), (0.94921875, 0.95), (-0.7509765625, -0.75)]
+unresolved box exact [('-267/1024', '-133/512'), ('575/1024', '9/16'), ('383/1280', '3/10'), ('243/256', '19/20'), ('-769/1024', '-3/4')]
+rc=0

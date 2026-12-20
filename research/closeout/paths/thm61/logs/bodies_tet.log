@@ -1,0 +1,36 @@
+# /tmp$ OMP_NUM_THREADS=1 <venv-python> -IB <thm61>/t61_bodies.py tet 12 10 <thm61>/logs/bodies_tet.jsonl
+tet 0 0 4 band=1.066e-03 ctl_refonly_pos=2.373e-01 ctl_unassigned_all=1.066e-03 kap=1.029e-03 l62=3.103e-03 l63=2.123e-01 ord=0.000e+00 phi=2.668e+00 pos=2.373e-01 pre=1.066e-03 vc=8.917e-01 vcU=1.277e+00
+tet 0 1 4 band=4.001e-02 ctl_refonly_pos=-1.434e+00 ctl_unassigned_all=-1.392e-01 l62=5.323e-03 l63=2.721e+01 ord=0.000e+00 phi=3.416e+01 pos=7.527e-01 pre=3.923e-03 vc=1.342e+00 vcU=9.830e+00
+tet 1 0 4 band=5.627e-04 ctl_refonly_pos=2.783e-01 ctl_unassigned_all=5.627e-04 l62=6.501e-04 l63=4.446e+00 ord=0.000e+00 phi=1.198e+01 pos=2.783e-01 pre=5.627e-04 vc=8.208e-01 vcU=1.814e+00
+tet 1 1 4 band=1.090e-01 ctl_refonly_pos=1.610e+00 ctl_unassigned_all=1.090e-01 l62=1.764e-01 l63=3.587e+00 ord=0.000e+00 phi=1.052e+01 pos=1.610e+00 pre=1.090e-01 vc=1.268e+01 vcU=7.380e+00
+tet 2 0 4 band=1.631e-03 ctl_refonly_pos=-1.928e+00 ctl_unassigned_all=-3.117e-01 l62=1.078e-03 l63=6.274e+00 ord=0.000e+00 phi=1.159e+01 pos=4.014e-02 pre=1.041e-03 vc=5.755e-02 vcU=3.442e-01
+tet 2 1 4 band=4.255e-02 ctl_refonly_pos=-7.948e-03 ctl_unassigned_all=2.950e-03 l62=2.515e-01 l63=1.444e-01 ord=0.000e+00 phi=1.778e+00 pos=2.413e-01 pre=3.334e-02 vc=2.278e+00 vcU=1.812e+00
+tet 3 0 4 band=2.225e-02 ctl_refonly_pos=-1.295e+00 ctl_unassigned_all=-2.347e-01 kap=9.207e-02 l62=3.303e-02 l63=1.198e+00 ord=0.000e+00 phi=3.922e+00 pos=1.711e-01 pre=9.513e-03 vc=5.847e-01 vcU=1.841e+00
+tet 3 1 4 band=1.401e-01 ctl_refonly_pos=8.736e-01 ctl_unassigned_all=1.401e-01 l62=2.811e-01 l63=2.190e+00 ord=0.000e+00 phi=8.257e+00 pos=8.736e-01 pre=1.401e-01 vc=1.288e+01 vcU=3.734e+00
+tet 4 0 4 band=5.627e-04 ctl_refonly_pos=2.161e-02 ctl_unassigned_all=5.627e-04 l62=1.457e-03 l63=3.003e-01 ord=0.000e+00 phi=3.602e+00 pos=2.161e-02 pre=5.627e-04 vc=5.443e-02 vcU=1.288e-01
+tet 4 1 4 band=5.627e-04 ctl_refonly_pos=1.928e-01 ctl_unassigned_all=5.627e-04 l62=1.713e-03 l63=8.726e-02 ord=0.000e+00 phi=2.373e+00 pos=1.928e-01 pre=5.627e-04 vc=5.363e-01 vcU=1.028e+00
+tet 5 0 4 band=2.537e-02 ctl_refonly_pos=-1.782e+00 ctl_unassigned_all=-4.880e-01 l62=7.185e-03 l63=5.654e+00 ord=0.000e+00 phi=1.035e+01 pos=1.610e-01 pre=6.233e-03 vc=2.369e-01 vcU=1.396e+00
+tet 5 1 4 band=5.627e-04 ctl_refonly_pos=6.844e-02 ctl_unassigned_all=5.627e-04 l62=4.025e-04 l63=1.933e+01 ord=0.000e+00 phi=2.804e+01 pos=6.844e-02 pre=5.627e-04 vc=1.937e-01 vcU=5.379e-01
+tet 6 0 4 band=5.640e-04 ctl_refonly_pos=-1.012e+00 ctl_unassigned_all=-2.210e-02 kap=5.646e-04 l62=3.388e-04 l63=3.017e+01 ord=0.000e+00 phi=3.803e+01 pos=6.850e-01 pre=5.628e-04 vc=3.776e+00 vcU=1.141e+01
+tet 6 1 4 band=1.104e-01 ctl_refonly_pos=-1.029e+00 ctl_unassigned_all=-1.917e-01 l62=1.187e-01 l63=3.970e-01 ord=0.000e+00 phi=2.183e+00 pos=9.318e-02 pre=4.355e-02 vc=2.429e+00 vcU=1.992e+00
+tet 7 0 4 band=5.627e-04 ctl_refonly_pos=3.961e-01 ctl_unassigned_all=5.627e-04 l62=5.574e-04 l63=7.174e+00 ord=0.000e+00 phi=1.529e+01 pos=3.961e-01 pre=5.627e-04 vc=1.182e+00 vcU=2.640e+00
+tet 7 1 4 band=5.734e-01 ctl_refonly_pos=1.581e+00 ctl_unassigned_all=5.734e-01 l62=1.109e+00 l63=1.204e+01 ord=0.000e+00 phi=2.084e+01 pos=1.581e+00 pre=5.734e-01 vc=1.112e+01 vcU=9.652e+00
+tet 8 0 4 band=5.627e-04 ctl_refonly_pos=5.158e-01 ctl_unassigned_all=5.627e-04 l62=5.542e-04 l63=7.252e+00 ord=0.000e+00 phi=1.544e+01 pos=5.158e-01 pre=5.627e-04 vc=1.508e+00 vcU=3.413e+00
+tet 8 1 4 band=5.627e-04 ctl_refonly_pos=3.772e-01 ctl_unassigned_all=5.627e-04 l62=7.478e-04 l63=2.930e+00 ord=0.000e+00 phi=9.779e+00 pos=3.772e-01 pre=5.627e-04 vc=1.093e+00 vcU=2.345e+00
+tet 9 0 4 band=5.634e-01 ctl_refonly_pos=1.762e-02 ctl_unassigned_all=5.241e-01 kap=3.174e-01 l62=1.640e+00 l63=4.340e+00 ord=0.000e+00 phi=1.023e+01 pos=1.762e-02 pre=5.634e-01 vc=9.898e+00 vcU=5.227e+00
+tet 9 1 4 band=5.756e-04 ctl_refonly_pos=-2.492e+00 ctl_unassigned_all=-6.344e-02 l62=3.670e-04 l63=2.477e+01 ord=0.000e+00 phi=3.165e+01 pos=1.552e-03 pre=5.636e-04 vc=2.811e-03 vcU=1.425e-02
+=== tet seed 12: 20 body/frame evaluations; global minima of the margins ===
+  band                   +5.627418e-04  (tet5/4)
+  ctl_refonly_pos        -2.491941e+00  (tet9/4)
+  ctl_unassigned_all     -4.879692e-01  (tet5/4)
+  kap                    +5.646487e-04  (tet6/4)
+  l62                    +3.387877e-04  (tet6/4)
+  l63                    +8.726130e-02  (tet4/4)
+  ord                    +0.000000e+00  (tet0/4)
+  phi                    +1.778258e+00  (tet2/4)
+  pos                    +1.552492e-03  (tet9/4)
+  pre                    +5.627418e-04  (tet5/4)
+  vc                     +2.810776e-03  (tet9/4)
+  vcU                    +1.424890e-02  (tet9/4)
+violations (excluding negative controls): 0
+rc=0

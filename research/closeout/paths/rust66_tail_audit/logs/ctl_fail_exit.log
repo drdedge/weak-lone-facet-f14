@@ -1,0 +1,8 @@
+rust66_s66p_tail cmd=ctl-fail-exit threads=4
+  [ctl_fail_exit_c26up_W0.75] started 1 shards on 4 threads (max_nodes=50000)
+  [ctl_fail_exit_c26up_W0.75] 5.0s | nodes 21504 | leaves 10737 | q~23 | 4264 n/s
+  [ctl_fail_exit_c26up_W0.75] 10.2s | nodes 43008 | leaves 21477 | q~34 | 4235 n/s
+ctl_fail_exit_c26up_W0.75 | FAIL | shards 1 | nodes 50838 | leaves 25391 {prefix_A: 77, radius_A: 2263, prefix_B: 25, radius_B: 3022, axial: 124, volume: 476, inclined: 5318, plane_A: 6396, plane_B: 7690} | corr (own:417919 oth:226354 iA:52810 iB:70242 f5:0 t2:0) | min_gap 1.848916e-5 | csum 69ac8798e9dafcf8 | 11.831s
+  fail_reason: max_nodes
+  unresolved box: [(0.1171875, 0.125), (0.640625, 0.6484375), (0.1796875, 0.1875), (0.6953125, 0.703125), (-0.90625, -0.875)]
+exit_code=1

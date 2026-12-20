@@ -1,0 +1,27 @@
+# python3 -IB bertab.py ZIP a24 ../lf66 ../lfread 
+a24 grid 19 38 30 node tables 1.2 s
+stored offset columns (o, p) of all 13 band files equal the rebuilt tables
+b-interval 100 150 done 3.9 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 150 200 done 5.9 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 200 250 done 7.8 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 250 300 done 10.0 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 300 350 done 12.2 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 350 400 done 14.3 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 400 450 done 16.5 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 450 500 done 18.7 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 500 550 done 20.9 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 550 600 done 23.3 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 600 650 done 25.3 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 650 700 done 27.5 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 700 750 done 29.9 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 750 800 done 31.8 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 800 850 done 33.9 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 850 900 done 36.2 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 900 950 done 38.4 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+b-interval 950 1000 done 40.8 s {'F1': 0, 'F2': 0, 'F3': 0, 'F4': 0}
+F1: boxes 666, needed bisection 0, failed 0, least unsplit Bernstein coefficient 7.0602e-15 []
+F2: boxes 19314, needed bisection 0, failed 0, least unsplit Bernstein coefficient 4.1521e-14 []
+F3: boxes 666, needed bisection 0, failed 0, least unsplit Bernstein coefficient 7.3976e-07 []
+F4: boxes 19314, needed bisection 0, failed 0, least unsplit Bernstein coefficient 2.4158e-06 []
+PASS control=None
+rc=0

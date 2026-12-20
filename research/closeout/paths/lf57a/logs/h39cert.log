@@ -1,0 +1,9 @@
+tmp/h39cert.txt sha256 92ae2762c2abc71a  rows 253  beta 3/5  times 15
+prefix: first-pole support <= 0.775000 < 1, second-pole support <= 0.983572 < 1
+suffix 5: 76 boxes, disjoint interiors, volume sum == domain volume: True; least N-8M (ours) = -1.97857887
+suffix 4: 134 boxes, disjoint interiors, volume sum == domain volume: True; least N-8M (ours) = 2.24571852
+suffix 3: 43 boxes, disjoint interiors, volume sum == domain volume: True; least N-8M (ours) = 7.13609879
+least negative-side slack over all 34408 row tests: 3.896e-07
+combined gap N-8M >= 0.26713965 (> 0: True)
+rc=PASS
+rc=0

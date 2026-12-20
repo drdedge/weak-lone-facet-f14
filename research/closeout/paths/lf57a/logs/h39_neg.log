@@ -1,0 +1,66 @@
+== h39check.py ZIP cert --neg val
+tmp/h39cert.txt sha256 92ae2762c2abc71a  rows 253  beta 3/5  times 15
+prefix: first-pole support <= 0.775000 < 1, second-pole support <= 0.983572 < 1
+NEGATIVE CONTROL val: perturbed row 24 (j=5)
+FAIL row 24: ('value', 5, [28000000, 30000000, 0, 8000000, 128205000, 130500000], -1.9785788672967626, -197857885)
+rc=FAIL
+rc=1
+== h39check.py ZIP cert --neg ord
+tmp/h39cert.txt sha256 92ae2762c2abc71a  rows 253  beta 3/5  times 15
+prefix: first-pole support <= 0.775000 < 1, second-pole support <= 0.983572 < 1
+NEGATIVE CONTROL ord: perturbed row 24 (j=5)
+FAIL row 24: ('negative side', 5, 4, 0, Fraction(0, 1), 1.795160362826685, 1.7787498587747108)
+rc=FAIL
+rc=1
+== h39check.py ZIP cert --neg drop
+tmp/h39cert.txt sha256 92ae2762c2abc71a  rows 253  beta 3/5  times 15
+prefix: first-pole support <= 0.775000 < 1, second-pole support <= 0.983572 < 1
+NEGATIVE CONTROL drop: removed one suffix-5 box
+suffix 5: 75 boxes, disjoint interiors, volume sum == domain volume: False; least N-8M (ours) = -1.97857887
+suffix 4: 134 boxes, disjoint interiors, volume sum == domain volume: True; least N-8M (ours) = 2.24571852
+suffix 3: 43 boxes, disjoint interiors, volume sum == domain volume: True; least N-8M (ours) = 7.13609879
+least negative-side slack over all 34272 row tests: 3.896e-07
+combined gap N-8M >= 0.26713965 (> 0: True)
+rc=FAIL
+rc=1
+== h39check.py ZIP cert --neg beta
+tmp/h39cert.txt sha256 92ae2762c2abc71a  rows 253  beta 31/50  times 15
+prefix: first-pole support <= 0.775000 < 1, second-pole support <= 0.983572 < 1
+FAIL row 26: ('negative side', 5, 7, 0, Fraction(1, 25), 1.773298160428098, 1.7732423570958904)
+rc=FAIL
+rc=1
+== h39check.py ZIP angle --neg val
+tmp/h39angle.txt sha256 fe1dbaaf2d7224d6  rows 182  beta 3/5  times 14
+prefix: first-pole support <= 0.775000 < 1, second-pole support <= 0.983572 < 1
+h40lower floor at b=-.14: k_L >= 1.06978138 > 1.0694
+NEGATIVE CONTROL val: perturbed row 118 (j=4)
+FAIL row 118: ('value', 4, [48000000, 52000000, 0, 8000000, 100000000, 128300000], -4.370132355959883, -437013234)
+rc=FAIL
+rc=1
+== h39check.py ZIP angle --neg ord
+tmp/h39angle.txt sha256 fe1dbaaf2d7224d6  rows 182  beta 3/5  times 14
+prefix: first-pole support <= 0.775000 < 1, second-pole support <= 0.983572 < 1
+h40lower floor at b=-.14: k_L >= 1.06978138 > 1.0694
+NEGATIVE CONTROL ord: perturbed row 118 (j=4)
+FAIL row 118: ('negative side', 4, 2, 0, Fraction(0, 1), 1.5623316204828426, 1.5472189531519782)
+rc=FAIL
+rc=1
+== h39check.py ZIP angle --neg drop
+tmp/h39angle.txt sha256 fe1dbaaf2d7224d6  rows 182  beta 3/5  times 14
+prefix: first-pole support <= 0.775000 < 1, second-pole support <= 0.983572 < 1
+h40lower floor at b=-.14: k_L >= 1.06978138 > 1.0694
+NEGATIVE CONTROL drop: removed one suffix-5 box
+suffix 5: 20 boxes, disjoint interiors, volume sum == domain volume: False; least N-8M (ours) = 5.53341471
+suffix 4: 118 boxes, disjoint interiors, volume sum == domain volume: True; least N-8M (ours) = -4.37013236
+suffix 3: 43 boxes, disjoint interiors, volume sum == domain volume: True; least N-8M (ours) = 2.10315630
+least negative-side slack over all 23168 row tests: 4.344e-07
+combined gap N-8M >= 1.16328236 (> 0: True)
+rc=FAIL
+rc=1
+== h39check.py ZIP angle --neg beta
+tmp/h39angle.txt sha256 fe1dbaaf2d7224d6  rows 182  beta 31/50  times 14
+prefix: first-pole support <= 0.775000 < 1, second-pole support <= 0.983572 < 1
+h40lower floor at b=-.14: k_L >= 1.06978138 > 1.0694
+FAIL row 9: ('negative side', 5, 7, 0, Fraction(1, 25), 1.8672231804271369, 1.8671852367284945)
+rc=FAIL
+rc=1

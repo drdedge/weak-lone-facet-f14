@@ -1,0 +1,8 @@
+rust66_r10deps | mode=c17angles | threads=4 | S=2^40 | BSCALE=2^48
+c17angles_m2_LL | PASS | nodes 9947 | leaves 4974 ([273, 3111, 1590, 0, 0, 0]) | min_gap 5.763024e-4 | csum e1e18b43ab114681 | 2.723s
+c17angles_m3_LH | PASS | nodes 45881 | leaves 22941 ([728, 16908, 5305, 0, 0, 0]) | min_gap 3.799635e-4 | csum 258f8057998bb2c4 | 7.481s
+c17angles_m4_HL2 | PASS | nodes 41885 | leaves 20943 ([557, 11270, 9116, 0, 0, 0]) | min_gap 5.957765e-5 | csum 6289106fadd234ee | 9.226s
+c17angles_m5_HL3 | PASS | nodes 11833 | leaves 5917 ([272, 2323, 3071, 251, 0, 0]) | min_gap 1.891395e-3 | csum 6697ae368a918818 | 1.167s
+c17angles_ctl | FAIL | nodes 100001 | leaves 49990 ([29991, 19996, 3, 0, 0, 0]) | min_gap 1.534356e-1 | csum 83d6253b9782bb87 | 13.680s
+  unresolved: [(0.9765625, 0.984375), (-0.9140625, -0.90625), (0.833984375, 0.8359375), (0.009765625, 0.01171875), (-0.8125, -0.78125)]
+OVERALL: PASS

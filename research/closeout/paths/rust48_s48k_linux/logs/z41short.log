@@ -1,0 +1,6 @@
+{"case":"z41short_u3_08","ok":true,"nodes":1553,"leaves":777,"infeas":0,"sec_leaves":777,"vol_leaves":0,"tree_id":true,"min_margin":43157868,"detail":"chain=8 i=2 phi_bisect=true case=z41short_u3_08_i2","sec":18.606}
+{"case":"z41short_u3_08","ok":true,"nodes":609,"leaves":305,"infeas":0,"sec_leaves":305,"vol_leaves":0,"tree_id":true,"min_margin":374308359,"detail":"chain=8 i=3 phi_bisect=true case=z41short_u3_08_i3","sec":2.476}
+{"case":"z41short_u3_08","ok":true,"nodes":169,"leaves":85,"infeas":0,"sec_leaves":85,"vol_leaves":0,"tree_id":true,"min_margin":3297658891,"detail":"chain=8 i=4 phi_bisect=true case=z41short_u3_08_i4","sec":0.739}
+{"case":"z41short_u3_08","ok":true,"nodes":79,"leaves":40,"infeas":0,"sec_leaves":40,"vol_leaves":0,"tree_id":true,"min_margin":96056539914,"detail":"chain=8 i=5 phi_bisect=true case=z41short_u3_08_i5","sec":0.350}
+{"case":"z41short_u3_08","ok":true,"nodes":41,"leaves":21,"infeas":0,"sec_leaves":21,"vol_leaves":0,"tree_id":true,"min_margin":1054747144869,"detail":"chain=8 i=6 phi_bisect=true case=z41short_u3_08_i6","sec":0.122}
+exit_code=0 wall_s=23

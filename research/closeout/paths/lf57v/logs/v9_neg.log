@@ -1,0 +1,29 @@
+NEG L2 P 1.99+.28t t=0: scaled by 1.112536, float max 1.020000 at b,z=(1.3340,0.080): rejected
+NEG L2 Q 1.85+.50t t=0: scaled by 1.408203, float max 1.020000 at b,z=(0.8000,0.080): rejected
+NEG L2 W 2.16+.10t t=0: scaled by 1.027941, float max 1.020000 at b,z=(0.8000,0.080): rejected
+NEG L2 P 1.99+.28t t=58/25: scaled by 1.028455, float max 1.020000 at b,z=(1.3340,0.080): rejected
+NEG L2 Q 1.85+.50t t=58/25: scaled by 1.176556, float max 1.020000 at b,z=(0.8000,0.080): rejected
+NEG L2 W 2.16+.10t t=58/25: scaled by 1.030544, float max 1.020000 at b,z=(0.8000,0.080): rejected
+NEG L2 S7 node t=0: scaled by 1.029111, float max 1.020000 at b,z=(0.8000,0.080): rejected
+NEG L2 S7 node t=7/5: scaled by 1.034643, float max 1.020000 at b,z=(0.8000,0.080): rejected
+NEG L2 S7 node t=17/10: scaled by 1.034870, float max 1.020000 at b,z=(0.8000,0.080): rejected
+NEG L2 S7 node t=39/20: scaled by 1.035011, float max 1.020000 at b,z=(0.8000,0.080): rejected
+NEG L2 S7 node t=21/10: scaled by 1.025374, float max 1.020000 at b,z=(0.7256,0.080): rejected
+NEG L2 S7 node t=107/50: scaled by 1.023299, float max 1.020000 at b,z=(0.7519,0.080): rejected
+NEG L3 L 1.65+.42t t=0: scaled by 1.341786, float max 1.020000 at b,z=(1.3340,0.080): rejected
+NEG L3 S6 1.73+.21t t=0: scaled by 1.044081, float max 1.020000 at b,z=(1.7000,0.080): rejected
+NEG L3 L 1.65+.42t t=58/25: scaled by 1.034216, float max 1.020000 at b,z=(1.3340,0.080): rejected
+NEG L3 S6 1.73+.21t t=58/25: scaled by 1.053530, float max 1.020000 at b,z=(1.7000,0.080): rejected
+NEG L3 REVERSE node t=0: scaled by 1.035016, float max 1.020000 at b,z=(1.7000,0.080): rejected
+NEG L3 REVERSE node t=2/5: scaled by 1.038930, float max 1.020000 at b,z=(1.7000,0.080): rejected
+NEG L3 REVERSE node t=4/5: scaled by 1.028002, float max 1.020000 at b,z=(1.7000,0.080): rejected
+NEG L3 REVERSE node t=6/5: scaled by 1.029460, float max 1.020000 at b,z=(1.7000,0.080): rejected
+NEG L3 REVERSE node t=8/5: scaled by 1.033731, float max 1.020000 at b,z=(1.7000,0.080): rejected
+NEG L3 REVERSE node t=19/10: scaled by 1.027654, float max 1.020000 at b,z=(1.7000,0.080): rejected
+NEG L3 REVERSE node t=21/10: scaled by 1.022691, float max 1.020000 at b,z=(0.1360,0.080): rejected
+NEG L3 REVERSE node t=107/50: scaled by 1.020920, float max 1.020000 at b,z=(0.1705,0.080): rejected
+NEG S3 reverse 1.99+.28t t=0: scaled by 1.277341, float max 1.020000 at b,z=(1.6200,0.080): rejected
+NEG S3 reverse 1.99+.28t t=58/25: scaled by 1.200365, float max 1.020000 at b,z=(-0.0900,0.080): rejected
+NEG rejected 26/26
+PASS v9 --neg (all controls rejected)
+rc=0

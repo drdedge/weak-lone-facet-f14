@@ -1,0 +1,12 @@
+A census trees 281 classes 1318 sha256 57a779d04ef09a73
+B rows 35 layers [28, 7] shared first pole 19 deps [((4001, 6), (2923, 6)), ((7509, 5), (2923, 6)), ((8797, 6), (7653, 6)), ((10461, 5), (7507, 5)), ((10462, 5), (7508, 5)), ((10543, 6), (7704, 6)), ((10603, 6), (7716, 6))]
+C independent fixed point 35 equal to stored set True orbits with some placement 36
+D 907-list keys 907 overlap 23 equal to stored within907 True
+C orbits with a placement but unresolved targets [(10458, 5)] [[(7504, 5), None]]
+NEG root 2->1 rows broken 35 of 35
+NEG p2 2->1 rows broken 28 of 35
+NEG q2 5->4 rows broken 15 of 35
+NEG q3 4->3 rows broken 15 of 35
+NEG q4 3->2 rows broken 15 of 35
+NEG drop E4 rows broken 35 of 35
+PASS orbit combinatorics rows sha256 b59bb3e6ecbcd2bb

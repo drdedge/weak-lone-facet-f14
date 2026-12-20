@@ -1,0 +1,12 @@
+PASS: u256_and_gm
+PASS: spec48_constants_and_guards
+PASS: h42_and_tpk_math
+PASS: verify_audit_findings (2 BUGs + 3 CAVEATs reproduced exactly)
+PASS: negative_control[ko_missing_eps_y] rejected
+PASS: negative_control[u_lo_muld_neg_b] rejected
+PASS: negative_control[fallback_missing_s] rejected
+PASS: negative_control[pred_clip_c1_neg_s] rejected
+PASS: negative_control[strict_decision6_tie] rejected
+PASS: negative_control[z41guard_bad_bpre] rejected
+PASS: negative_control[unsound_cut08_on_2_3] rejected
+ALL CHECKS PASSED (7/7 negative controls rejected, zero floats used)

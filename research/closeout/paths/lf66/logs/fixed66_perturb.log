@@ -1,0 +1,7 @@
+R1 scale nodes 19 min slack 1.1765459848928829e-07
+R2 first-pole row 1.99+.70t: endpoints checked
+R3 opposite row 2.04-.10t: tests 72 min slack -0.005398212932771634
+R4 third-pole chords: leaves 0 subdivisions 416052 min Bernstein coeff None
+R5 fifth-pole non-reference at y>=.52: b=.10,1 tested
+FAILS 419334 [('R2', Fraction(0, 1)), ('R2', Fraction(58, 25)), ('R3', Fraction(0, 1), 1000), ('R3', Fraction(58, 25), 550), ('R3', Fraction(58, 25), 550), ('R3', Fraction(58, 25), 600), ('R4', 0, 0, 100), ('R4', 0, 0, 100)]
+FAIL

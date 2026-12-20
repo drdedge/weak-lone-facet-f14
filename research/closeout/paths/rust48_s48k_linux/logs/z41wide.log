@@ -1,0 +1,7 @@
+{"case":"z41I_L2_S2","ok":true,"nodes":64179,"leaves":32090,"infeas":0,"sec_leaves":24624,"vol_leaves":7466,"tree_id":true,"min_margin":571759295,"detail":"L2xS2 vol=true","sec":25.654}
+{"case":"z41I_L2_S3","ok":true,"nodes":51885,"leaves":25943,"infeas":4089,"sec_leaves":15395,"vol_leaves":6459,"tree_id":true,"min_margin":16611204,"detail":"L2xS3 vol=true","sec":19.457}
+{"case":"z41I_L3_S2","ok":true,"nodes":785083,"leaves":392542,"infeas":4949,"sec_leaves":335360,"vol_leaves":52233,"tree_id":true,"min_margin":7235758,"detail":"L3xS2 vol=true","sec":258.471}
+{"case":"z41I_L3_S3","ok":true,"nodes":279267,"leaves":139634,"infeas":9583,"sec_leaves":107520,"vol_leaves":22531,"tree_id":true,"min_margin":157568379,"detail":"L3xS3 vol=true","sec":87.719}
+{"case":"z41I_L4_S2","ok":true,"nodes":52673,"leaves":26337,"infeas":6622,"sec_leaves":12335,"vol_leaves":7380,"tree_id":true,"min_margin":1177662401,"detail":"L4xS2 vol=true","sec":13.833}
+{"case":"z41I_L4_S3","ok":true,"nodes":36945,"leaves":18473,"infeas":6361,"sec_leaves":8199,"vol_leaves":3913,"tree_id":true,"min_margin":2543485535,"detail":"L4xS3 vol=true","sec":9.115}
+exit_code=0 wall_s=415

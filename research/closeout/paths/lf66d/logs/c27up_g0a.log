@@ -1,0 +1,19 @@
+# replay: cd /tmp && python3 -IB $D/cov4.py c27up --set 4 -1 -49/50   (D=research/closeout/paths/lf66d)
+cov4 c27up corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '3963/5000'), ('4/5', '1'), ('-1', '-49/50')] max 20000000
+  progress 100000 13 197 s
+  progress 200000 13 399 s
+  progress 300000 13 630 s
+  progress 500000 13 1182 s
+  progress 900000 13 2264 s
+  progress 1000000 15 2676 s
+  progress 1200000 15 3417 s
+  progress 1300000 15 3781 s
+  progress 1500000 17 4595 s
+  progress 1600000 15 5024 s
+  progress 1800000 15 5841 s
+  progress 1900000 19 6252 s
+  progress 2100000 15 6950 s
+  progress 2200000 17 7283 s
+  progress 2400000 15 7912 s
+rc=143
+rc=STOPPED: moved to local18 (owner's 18-core run), 20 Dec

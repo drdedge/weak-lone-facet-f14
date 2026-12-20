@@ -1,0 +1,5 @@
+{"case":"z41G_L5_S2","ok":true,"nodes":136921,"leaves":68461,"infeas":8169,"sec_leaves":60292,"vol_leaves":0,"tree_id":true,"min_margin":64266474,"detail":"L5xS2 vol=false shards=32 threads=4","sec":11.608}
+{"case":"z41G_L5_S3","ok":true,"nodes":73927,"leaves":36964,"infeas":7090,"sec_leaves":29874,"vol_leaves":0,"tree_id":true,"min_margin":195371846,"detail":"L5xS3 vol=false shards=32 threads=4","sec":6.777}
+{"case":"z41G_L6_S2","ok":true,"nodes":12843,"leaves":6422,"infeas":1488,"sec_leaves":4934,"vol_leaves":0,"tree_id":true,"min_margin":769266871,"detail":"L6xS2 vol=false shards=32 threads=4","sec":0.735}
+{"case":"z41G_L6_S3","ok":true,"nodes":11369,"leaves":5685,"infeas":1898,"sec_leaves":3787,"vol_leaves":0,"tree_id":true,"min_margin":3163530749,"detail":"L6xS3 vol=false shards=32 threads=4","sec":0.537}
+exit_code=0 wall_s=20

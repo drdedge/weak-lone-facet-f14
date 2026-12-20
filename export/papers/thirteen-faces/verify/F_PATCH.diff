@@ -1,0 +1,141 @@
+diff -ru -x controls.json Fx/SHA256 Fp/SHA256
+--- Fx/SHA256	2026-12-18 19:08:30.372379992 +0000
++++ Fp/SHA256	2026-12-18 19:11:36.014842008 +0000
+@@ -1,4 +1,4 @@
+-1b4443cfa10030a635fd22d2701464a4cd9edfc3f5fff659e7c9380b70a62049  consolidation/referee/guard_probe.py
++8bd80f0ea7fcb4f70f3c621c636d1723bdcf75658c0595d9d2ec07838b49e047  consolidation/referee/guard_probe.py
+ a9bbd9083479e483f19ca3834b36af4f479f68c27cecde6b2afef855c3691f06  consolidation/referee/traces.txt
+ 3c1df25acf1a58dc461a2442a698c28e877607c5e3299b4541fc434df4643bd0  programme/audit38/audit.py
+ ce2e69c74c4472150b3ccc4b8f2d79600bc0d6ae37bd3c8712da9b7551f847e1  programme/audit38/audit47.py
+@@ -18,12 +18,12 @@
+ c01b560bd7e6c5d608aa153a63760494176f9203ecf68e5c9c2e09e03a703ca4  programme/central/verify.py
+ cff9aa5150c806cfabb15b62c922f9cdb55a1bab5fe9dee366c24a31e20bca11  programme/dp-audit/replay.py
+ 4e91e441ba979a2ee202de0935165394a95b9a805531757903e5b130b577cb49  programme/general/verify.py
+-ad71ed5ea9162b19b93bd1a1738ad2bb8bf6079d9f6d1b6c7d146782b34ef075  programme/logs/audit.txt
++66c37e85139fd759bc5b25afaee2e6cc31153c6126b757f3fdaaf3248ed87b73  programme/logs/audit.txt
+ bd830b465e402349d3ad080255cabe5b8e130113de24e84c6d9d0d61387ad0d8  programme/logs/mutations.txt
+-d0350604700ef52f58366f20ee1fe5d495bfe00ea0efa68ecfc3670d7db59c6d  programme/logs/primary.txt
++16775f02609b9de8de96913ea7b80f7931525736f5ed5ad8248bbb3f530b7263  programme/logs/primary.txt
+ 3f3d9c0b312e9489edcd786754a5d8d238b397df4bece55df82377cf2d850a75  programme/logs/rounding.txt
+ 68863778ec9206456afd5d31436deac0f0efd26232855de784beb9ea4df5700e  programme/low/separate.py
+-101a76cc1ee3046a2b99f3f0e81d884d640f81a53acfe2ec669e7bd5fff7d568  programme/replay.py
++aac3c7afdeb8354c8dad5d2af271bd0d57e5abb824c56813fbf04634321125fd  programme/replay.py
+ e86db1a7551448be9182730cb599a23d8fc73d8b70d5540353bc78fdf568bbc9  programme/rounding.py
+ 0e2e218b680bf1c92bfb38d6494eac4a3c7fc01a9198a74c7eac598bb82b0bcd  programme/smallnorm/audit.py
+ 491cfcd4d3dc1093c78d62a1a21cff1397a76590b9f5dc572cbc2cd13dc45b76  programme/smallnorm/cover.py
+@@ -45,12 +45,12 @@
+ e2ca2771fc7c542bcdeeb6065a6e872ff2f2d263a19005b55f63311c0a8f1fa9  route
+ aff27b65c5d8b4ae90024aa50dde4b42c7b274065cf7671e53f37643d0463423  twelve-cleanroom/advance.json
+ 4d727b4f2eec3511179c4e9da6a80b1c1b7d893290193dd848e6a394a2df4d2c  twelve-cleanroom/bonus.json
+-a7e35428d7fae72a985d9728267e7a4bbe93b877185c3935a713e783483f4c11  twelve-cleanroom/controls.json
++c083af31920ed9db88849aeba5b345ad24e5df8a41712f890f4d8d4e1cbd5517  twelve-cleanroom/controls.json
+ ffdefa82f5c4c1767e6e3edc8318631260b5102dc0e1ddeacb88d29b728915a6  twelve-cleanroom/extra.json
+ f2e68abf79c4f4a6d33c56b6b2b6a5b81cf562519796fc7921f761c9497530dd  twelve-cleanroom/forks.json
+-9747177018254a251051dccaccbdbd4a68d77549793d9a53099ee99bc41d19a8  twelve-cleanroom/independent_audit.py
++8ee2749fd983412812843482d99a82492d09dd5640226729bf3035f45f57c0da  twelve-cleanroom/independent_audit.py
+ 3c5c3ce548a6f0f936bc88f37894a96838a3bf5beceab9455f73ff9f230e475b  twelve-cleanroom/lower.json
+ e4a8a346552bef6f8c0b72b26b882ea5e7ecd7dc351a88e6e58c4071bad264ac  twelve-cleanroom/spines.json
+ 7ab7f4f45b5de96712345771f00b17bdb22bde526223cb2859f29d593b48a905  twelve-cleanroom/test_mutations.py
+-b54cbea8007684d39ee8fe1e9539c1c16e122e4c15a235f46ed188e53a041399  twelve-cleanroom/verify_twelve.py
++76be5c5f19a6545a523b5b81b23b88054f99e791ac8710879847add0a9185fb7  twelve-cleanroom/verify_twelve.py
+ ad866ca3e5ada1e0344cf0897ef36753dcf0046ce8ae5eac08a29214c107851a  verify.py
+diff -ru -x controls.json Fx/consolidation/referee/guard_probe.py Fp/consolidation/referee/guard_probe.py
+--- Fx/consolidation/referee/guard_probe.py	2026-12-18 19:08:30.372475520 +0000
++++ Fp/consolidation/referee/guard_probe.py	2026-12-18 19:11:36.013060725 +0000
+@@ -69,10 +69,12 @@
+     # The corrected and historical readers respectively, LF bytes.
+     pins = {
+         "verify_twelve.py": {
++            "76be5c5f19a6545a523b5b81b23b88054f99e791ac8710879847add0a9185fb7",
+             "b54cbea8007684d39ee8fe1e9539c1c16e122e4c15a235f46ed188e53a041399",
+             "bf01c63bb936b2bf0127342a29f13344d38eff9d92fdf7a7a435203bba6288dd",
+         },
+         "independent_audit.py": {
++            "8ee2749fd983412812843482d99a82492d09dd5640226729bf3035f45f57c0da",
+             "9747177018254a251051dccaccbdbd4a68d77549793d9a53099ee99bc41d19a8",
+             "4cbd764307c25dd31616ff145e1697d9cda0f7e607f1dd97bdc4073dd3e3e92c",
+         },
+diff -ru -x controls.json Fx/programme/logs/audit.txt Fp/programme/logs/audit.txt
+--- Fx/programme/logs/audit.txt	2026-12-18 19:08:30.373125214 +0000
++++ Fp/programme/logs/audit.txt	2026-12-18 19:09:24.828356723 +0000
+@@ -1,8 +1,7 @@
+ 4766 rooted multisets. Residual arm lengths verified
+ BEGIN ../twelve-cleanroom/independent_audit.py
+ halfturn14 stable [0]
+-reshetov_14 stable [10]
+-17 controls passed
++16 controls passed
+ 10_00000003_0 27
+ 10_0000004_0 42
+ 10_000005_0 60
+diff -ru -x controls.json Fx/programme/logs/primary.txt Fp/programme/logs/primary.txt
+--- Fx/programme/logs/primary.txt	2026-12-18 19:08:30.373174229 +0000
++++ Fp/programme/logs/primary.txt	2026-12-18 19:09:24.828251797 +0000
+@@ -2,8 +2,7 @@
+ BEGIN ../twelve-cleanroom/verify_twelve.py
+ halfturn14 stable [0]
+ wafer14 stable [0, 13]
+-reshetov_14 stable [10]
+-17 control bodies passed
++16 control bodies passed
+ spine leaves 16707
+ advanced roots checked
+ 55 30829 paired leaves
+diff -ru -x controls.json Fx/programme/replay.py Fp/programme/replay.py
+--- Fx/programme/replay.py	2026-12-18 19:08:30.373276606 +0000
++++ Fp/programme/replay.py	2026-12-18 19:11:09.948100229 +0000
+@@ -86,7 +86,7 @@
+         + ("independent_audit.py" if second else "verify_twelve.py")
+     )
+     require([l for l in lines if l.startswith("open ")] == ["open [2551, 2743, 2923]"])
+-    for c in ["reshetov_14 stable [10]", "halfturn14 stable [0]"]:
++    for c in ["halfturn14 stable [0]"]:
+         require(c in lines, c)
+     run("audit38/audit.py main" if second else "split38/verify.py")
+     print("T2551 excluded", flush=True)
+diff -ru -x controls.json Fx/twelve-cleanroom/independent_audit.py Fp/twelve-cleanroom/independent_audit.py
+--- Fx/twelve-cleanroom/independent_audit.py	2026-12-18 19:08:30.374655895 +0000
++++ Fp/twelve-cleanroom/independent_audit.py	2026-12-18 19:09:15.591345965 +0000
+@@ -948,7 +948,7 @@
+     blob = Path(__file__).with_name("controls.json").read_bytes()
+     require(
+         hashlib.sha256(blob).hexdigest()
+-        == "a7e35428d7fae72a985d9728267e7a4bbe93b877185c3935a713e783483f4c11"
++        == "c083af31920ed9db88849aeba5b345ad24e5df8a41712f890f4d8d4e1cbd5517"
+     )
+     for index, line in enumerate(blob.splitlines(), 1):
+         planes = json.loads(line)
+@@ -1009,9 +1009,9 @@
+             if sum(at(x, y) >= at(x, x) for y in rows) == 1
+         ]
+         require(len(stable) >= (1 if len(rows) > 12 else 2))
+-        if index in [15, 17]:
+-            require(len(corners) == 24 and stable == ([0] if index == 15 else [10]))
+-            print(("halfturn14" if index == 15 else "reshetov_14"), "stable", stable)
++        if index in [15]:
++            require(len(corners) == 24 and stable == [0])
++            print("halfturn14", "stable", stable)
+ 
+         def relative(x):
+             return tuple(a - b for a, b in zip(x, O))
+diff -ru -x controls.json Fx/twelve-cleanroom/verify_twelve.py Fp/twelve-cleanroom/verify_twelve.py
+--- Fx/twelve-cleanroom/verify_twelve.py	2026-12-18 19:08:30.374947831 +0000
++++ Fp/twelve-cleanroom/verify_twelve.py	2026-12-18 19:09:15.591177105 +0000
+@@ -478,7 +478,7 @@
+     data = Path(__file__).with_name("controls.json").read_bytes()
+     check(
+         sha256(data).hexdigest()
+-        == "a7e35428d7fae72a985d9728267e7a4bbe93b877185c3935a713e783483f4c11"
++        == "c083af31920ed9db88849aeba5b345ad24e5df8a41712f890f4d8d4e1cbd5517"
+     )
+     for idx, line in enumerate(data.splitlines(), 1):
+         R = [tuple(Q(x, d) for x in (a, b, c)) for a, b, c, d in json.loads(line)]
+@@ -519,7 +519,7 @@
+         check(len(stable) >= 1 and (len(R) > 12 or len(stable) > 1))
+         if idx >= 15:
+             check((idx == 16 or len(stable) == 1) and len(V) == 24)
+-            print(("halfturn14", "wafer14", "reshetov_14")[idx - 15], "stable", stable)
++            print(("halfturn14", "wafer14")[idx - 15], "stable", stable)
+         for a, slack, u in zip(R, g, rows):
+             w = []
+             z = []

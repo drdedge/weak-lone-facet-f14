@@ -1,0 +1,13 @@
+COVER EXACT d14s_box_-1000000_1000000_333333_421875_0_10000000_-1000000_1000000_4.json records 23 overlaps 0 vol_sum==domain True sha256 eb71bf2558e895d6
+COVER EXACT d14s_box_-1000000_1000000_333333_421875_1750000_10000000_-1000000_875000_2.json records 10 overlaps 0 vol_sum==domain True sha256 eb5039b6f5f77532
+COVER EXACT d14s_box_-1000000_1000000_333333_421875_1750000_10000000_-1000000_970000_3.json records 4 overlaps 0 vol_sum==domain True sha256 644ccbd974ca292c
+COVER EXACT d14s_box_850000_1000000_333333_421875_0_1750000_-1000000_970000_3.json records 121 overlaps 0 vol_sum==domain True sha256 bf337456770be2d7
+COVER EXACT d14s_targets.json records 174 overlaps 0 vol_sum==domain True sha256 363157df8ca05952
+COVER EXACT d14s_clean_L2.json records 183 overlaps 0 vol_sum==domain True sha256 3804d9ff00fec3d8
+COVER EXACT d14s_clean_M350_500_333_422.json records 160 overlaps 0 vol_sum==domain True sha256 826668372a2e1bca
+COVER EXACT d14s_clean_M500_610_333_422.json records 307 overlaps 0 vol_sum==domain True sha256 50bf569f2e2969d7
+COVER EXACT d14s_clean_M610_850_333_390.json records 28 overlaps 0 vol_sum==domain True sha256 2091cec1ee38918b
+COVER EXACT d14s_tilt_610000_700000_390000_421875.json records 96 overlaps 0 vol_sum==domain True sha256 9182d3d5d8d40ae9
+COVER EXACT d14s_arc_700000_780000_390000_421875.json records 480 overlaps 0 vol_sum==domain True sha256 bbe3217641c91b30
+COVER EXACT d14s_arc_780000_850000_390000_421875.json records 90 overlaps 0 vol_sum==domain True sha256 da02abe9948c1f5d
+COVER total records 1676

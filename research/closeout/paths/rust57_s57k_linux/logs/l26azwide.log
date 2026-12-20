@@ -1,0 +1,3 @@
+l26azwide_L2 | PASS | nodes 6125 | leaves 3063 ([0, 2380, 189, 494, 0, 0]) | min_gap 4.205294e-3 | csum ca1d7a3bd8813cd6 | 1.159s
+l26azwide_L3 | PASS | nodes 51261 | leaves 25631 ([2388, 17112, 1052, 5079, 0, 0]) | min_gap 1.457902e-3 | csum 1386faaa8dfa1114 | 7.075s
+rc=0

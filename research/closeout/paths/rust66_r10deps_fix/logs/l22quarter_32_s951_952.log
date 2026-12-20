@@ -1,0 +1,19 @@
+sub_l22_32 | shard=951 | subs=16 | threads=4 | parent=[(140737488355328, 281474976710656), (63331869759897, 126663739519795), (211106232532992, 281474976710656), (270981378472650, 281474976710656), (-281474976710656, 0)]
+  [shard 951 sub 0/16] ok=true nodes=8593 leaves=4297 (7.87s)
+  [shard 951 sub 4/16] ok=true nodes=23 leaves=12 (0.02s)
+  [shard 951 sub 5/16] ok=true nodes=555 leaves=278 (0.24s)
+  [shard 951 sub 6/16] ok=true nodes=23 leaves=12 (0.02s)
+  [shard 951 sub 7/16] ok=true nodes=591 leaves=296 (0.32s)
+  [shard 951 sub 8/16] ok=true nodes=23 leaves=12 (0.01s)
+  [shard 951 sub 2/16] ok=true nodes=20423 leaves=10212 (18.15s)
+  [shard 951 sub 10/16] ok=true nodes=23 leaves=12 (0.01s)
+  [shard 951 sub 1/16] ok=true nodes=62393 leaves=31197 (59.21s)
+  [shard 951 sub 12/16] ok=true nodes=23 leaves=12 (0.02s)
+  [shard 951 sub 13/16] ok=true nodes=29365 leaves=14683 (23.15s)
+  [shard 951 sub 14/16] ok=true nodes=31 leaves=16 (0.03s)
+  [shard 951 sub 15/16] ok=true nodes=34463 leaves=17232 (26.47s)
+  [shard 951 sub 9/16] ok=true nodes=171591 leaves=85796 (114.02s)
+  [shard 951 sub 3/16] ok=true nodes=208651 leaves=104326 (203.84s)
+  [shard 951 sub 11/16] ok=true nodes=304819 leaves=152410 (235.04s)
+l22quarter_32[951..952] | PASS | nodes 841605 | leaves 420803 ([74452, 0, 43276, 15070, 287891, 114]) | min_gap 2.059273e-6 | 253.205s
+OVERALL: PASS

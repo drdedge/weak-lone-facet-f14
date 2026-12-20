@@ -1,0 +1,13 @@
+h41mdomain.md sha 73b82339b7e494cd K [1000, 1001, 1002, 1004, 1006, 1009, 1013, 1018, 1025, 1035, 1050, 1070, 1095, 1125, 1165, 1215, 1285] b nodes [-140, -80, -20, 40, 90, 130, 170, 200, 230, 260, 290, 320, 350, 380, 410, 440, 480, 520, 560, 600, 650, 700, 750, 800]
+check1 cot(3alpha/2) >= 0.23067907595431997 > .215: True
+  float cot(3a/2) 0.2306790759543201 archive form 0.23067907595431994
+check2 4b+5 > 0 at b=-.14: pass
+check3 interval 0 [-140,-80]  f(b1) >= 1.046509950  idx 9 K=1035  ok  last admissible idx 9  (archive 9, equal: True)
+check3 interval 1 [-80,-20]  f(b1) >= 1.028752434  idx 8 K=1025  ok  last admissible idx 8  (archive 8, equal: True)
+check3 interval 2 [-20,40]  f(b1) >= 1.015804675  idx 6 K=1013  ok  last admissible idx 6  (archive 6, equal: True)
+check3 interval 3 [40,90]  f(b1) >= 1.008245146  idx 4 K=1006  ok  last admissible idx 4  (archive 4, equal: True)
+check3 interval 4 [90,130]  f(b1) >= 1.004082351  idx 3 K=1004  ok  last admissible idx 3  (archive 3, equal: True)
+check3 interval 5 [130,170]  f(b1) >= 1.001433598  idx 1 K=1001  ok  last admissible idx 1  (archive 1, equal: True)
+check4 float: min over grid of bound - envelope 0.0 (>= 0 expected); ratio increasing in theta: True
+PASS v11
+rc=0

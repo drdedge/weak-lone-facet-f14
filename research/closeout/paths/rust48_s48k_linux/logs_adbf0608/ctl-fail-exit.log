@@ -1,0 +1,6 @@
+ctl_fail_exit shard 1/16 unresolved reason=max_nodes scale=281474976710656 B+,B-,s,analytic-Q,R=[(28147497670912, 31643944647244), (5866994045816, 11733988091632), (56294995342080, 58054213946528), (0, 0), (284078620245216, 286682263779776)] Q=[360287970189568,721983315262976] replay=ko-shard ctl_fail_exit 1 --depth 0 
+ctl_fail_exit shard 1/16 s=(56294995342080, 70368744177664) R=(281474976710656, 302304124987136) Q=[360287970189568,721983315262976] scale=281474976710656 nodes=65 ok=false
+ctl_fail_exit unresolved scale=281474976710656 [(28147497670912, 31643944647244), (5866994045816, 11733988091632), (56294995342080, 58054213946528), (0, 0), (284078620245216, 286682263779776)]
+{"case":"ctl_fail_exit","ok":false,"nodes":65,"leaves":24,"infeas":0,"sec_leaves":24,"vol_leaves":0,"tree_id":false,"min_margin":null,"detail":"full L2xS2 m_scale=100% shards=16 threads=1 oct(7)","sec":0.000}
+ctl-fail-exit: mutated box correctly FAILED -> exiting with code 1
+exit_code=1

@@ -1,0 +1,5 @@
+worst 6+6 a24: exact upper bound -2.572829645e-04 at rec66_all.jsonl  s=230 t=240 b=100 k=1255 (claimed -2.5680000e-04)
+worst 6+6 a26: exact upper bound -3.965226983e-04 at rec26_all.jsonl geo26 s=230 t=240 b=1000 k=1255 (claimed -3.9610000e-04)
+worst 6+6 a27: exact upper bound -4.838637627e-01 at rec27_all.jsonl a27 s=None t=None b=1300 k=1255 (claimed -4.8386350e-01)
+records 1174, FAILURE 0, mismatch with logged exact bound 0
+records with a claimed score 1174; exact bound above the claim in 0 (informational: the claim is the archive's own rounding)

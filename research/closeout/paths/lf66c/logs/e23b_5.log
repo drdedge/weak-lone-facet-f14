@@ -1,0 +1,7 @@
+  progress 50000 11 38 s
+  progress 150000 11 109 s
+  progress 250000 11 216 s
+  progress 350000 15 334 s
+  progress 550000 13 548 s
+e23b mode 5 rho_hi 4/5 main PASS nodes 562027 leaves {'plane_marked': 103920, 'turn': 27559, 'prefix': 426, 'plane_other': 119192, 'axial': 29917} sum 281014 min gap 4.5223756387713365e-05 time 554.6
+rc=0

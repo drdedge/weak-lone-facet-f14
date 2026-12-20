@@ -1,0 +1,17 @@
+rust66_s66p_tail cmd=c26up_g0 threads=24
+  [c26up_g0] started 241 shards on 24 threads (max_nodes=50000000)
+  [c26up_g0] 5.0s | nodes 613360 | leaves 306533 | q~193 | 122647 n/s
+  [c26up_g0] 10.0s | nodes 1186032 | leaves 592839 | q~192 | 118591 n/s
+  [c26up_g0] 15.0s | nodes 1734384 | leaves 866993 | q~192 | 115618 n/s
+  [c26up_g0] 20.0s | nodes 2278384 | leaves 1138971 | q~192 | 113891 n/s
+  [c26up_g0] 25.0s | nodes 2825456 | leaves 1412522 | q~194 | 112996 n/s
+  [c26up_g0] 30.0s | nodes 3379696 | leaves 1689635 | q~192 | 112630 n/s
+  [c26up_g0] 35.0s | nodes 3941104 | leaves 1970323 | q~192 | 112580 n/s
+  [c26up_g0] 40.0s | nodes 4519920 | leaves 2259740 | q~195 | 112978 n/s
+  [c26up_g0] 45.0s | nodes 5097200 | leaves 2548363 | q~197 | 113253 n/s
+  [c26up_g0] 50.0s | nodes 5667312 | leaves 2833420 | q~192 | 113330 n/s
+  [c26up_g0] 55.0s | nodes 6238960 | leaves 3119245 | q~193 | 113415 n/s
+  [c26up_g0] 60.0s | nodes 6801904 | leaves 3400728 | q~194 | 113342 n/s
+c26up_g0 | FAIL | shards 241 | nodes 6852698 | leaves 3426113 {prefix_A: 124, radius_A: 122524, prefix_B: 21, radius_B: 403975, axial: 559, volume: 5989, inclined: 1308389, plane_A: 1476849, plane_B: 107683} | corr (own:56180049 oth:55013094 iA:11244862 iB:11292776 f5:0 t2:0) | min_gap 3.137757e-10 | csum a8261dd7c3c38352 | 60.451s
+  fail_reason: min_width
+  unresolved box: [(0.2499949336051941, 0.24999499320983887), (0.7372199296951294, 0.7372199892997742), (0.43843066692352295, 0.4384307265281677), (0.8081081509590149, 0.8081082105636597), (-0.9743042588233948, -0.97430419921875)]

@@ -1,0 +1,3 @@
+c28 chart controls W90 kappa1 CUT80 half-B domain and equality rejected
+c28four_ctl_plain_only | FAIL | nodes 487323 | leaves 243646 ([96495, 0, 0, 147151, 0, 0]) | min_gap 7.561237e-6 | csum 81ed53ba000bfb99 | 324.979s
+  unresolved: [(0.34375, 0.359375), (0.498501562499996, 0.5125062499999977), (0.6640625, 0.671875), (0.9921875, 1.0), (-0.75, -0.6875)]

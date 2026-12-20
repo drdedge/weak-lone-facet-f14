@@ -1,0 +1,6 @@
+verify_twelve.py inventory {'trials': 92100, 'disagreements': 451, 'advances': 34376, 'flagged': 123}
+verify_twelve.py moves {'trials': 19545, 'disagreements': 409, 'advances': 6404, 'flagged': 103}
+independent_audit.py books {'trials': 76380, 'disagreements': 201, 'advances': 29772, 'flagged': 36}
+independent_audit.py additional {'trials': 15720, 'disagreements': 250, 'advances': 4604, 'flagged': 87}
+independent_audit.py shifts {'trials': 19545, 'disagreements': 409, 'advances': 6404, 'flagged': 103}
+Total per reader {'trials': 111645, 'disagreements': 860, 'advances': 40780, 'flagged': 226}

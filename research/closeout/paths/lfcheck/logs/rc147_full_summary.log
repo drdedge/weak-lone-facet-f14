@@ -1,0 +1,9 @@
+M: boxes 495/495, PASS 495, FAIL 0, missing 0
+   clean_M350_500_333_422.json              leaf checks    1382481   archive replay 1382481   EQUAL
+   clean_M500_610_333_422.json              leaf checks    3583898   archive replay 3583898   EQUAL
+   clean_M610_850_333_390.json              leaf checks     247434   archive replay 247434   EQUAL
+   per-file totals equal to the archive replay counts: True
+arc: boxes 570/570, PASS 570, FAIL 0, missing 0
+   arc_700000_780000_390000_421875.jso      leaf checks    9742170   archive replay 9742170   EQUAL
+   arc_780000_850000_390000_421875.jso      leaf checks    1507308   archive replay 1507308   EQUAL
+   per-file totals equal to the archive replay counts: True

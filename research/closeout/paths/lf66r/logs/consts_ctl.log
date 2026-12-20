@@ -1,0 +1,26 @@
+# python3 -IB consts.py --control
+PASS 8/(3 sqrt3) > 1.5396 (min of H)
+PASS c = sqrt(1 - s^2) >= .97 for s <= .24
+FAIL 1/4 - 9/20^2 < .1^2  (so P = q1.e < .60 and |q1.E| < .10)
+PASS 1/2.04 > .49 (a failure q1.D < -1/2.04 implies q1.D < -.49)
+FAIL .60*8/5 - .97*.49 + .24*.10 = 0.5087 < .4
+PASS rg > .4(g+b) >= .4(sqrt(1.01) + .1) > .4 (b >= .10, radius theorem)
+PASS -2/2.04 + (1 + 1.4/sqrt2.96)/2 < 0
+PASS 8/(3 sqrt3) > 1.4 + beta S^2
+FAIL 3H > 3b + 6beta on [.10, 1.40] (130 cells, failures 52)
+FAIL 21/10^2 + (beta S t)^2 < 4(1+t) at t = 0, 2.32 (concave in t)
+PASS 1.808^2 + (beta S 2.32)^2 < 4(1 + 2.32)
+FAIL chord integral formula (200 random exact cases)
+PASS 12 int_0^1 x^2 (K - Bx) dx = 4K - 3B
+PASS 1/sqrt(99) > .10 (c22low gives b2 > .1005 > .10)
+PASS a24: 1.25 (P + .001878) < 1.255 P for P >= 1.535
+PASS a27: 1.25 (P + .001001) < 1.255 P for P >= 1 (lf66b/lf66c: P > 1.3 there)
+PASS 40/57 > .701754 (e17prefix)
+PASS 57/40 < 1.4251 (the l23split radius constant is the prefix bound)
+PASS sqrt(1 - .93^2) <= .3676
+PASS (1 + .93)/(2 * .93) = 193/186
+PASS 5/6 < .833334 (c17baseline)
+
+21 checks, 5 failed control
+CONTROL OK (failures expected)
+rc=0

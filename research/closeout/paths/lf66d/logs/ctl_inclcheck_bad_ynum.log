@@ -1,0 +1,4 @@
+# replay: cd /tmp && python3 -IB $D/inclcheck.py 4000 1 --bad ynum   (D=research/closeout/paths/lf66d)
+inclcheck N 4000 seed 1 B 6499/5000 A 61/100 bad ynum with triangle 1032 violations 582
+first violation (0.5492064775779497, 0.8097442594917779, -0.5782479911953776, 0.42, (1.0, 0.45558777468568223), (0.7361622273685032, 0.5455157528342144, 0.01231204065560959))
+rc=0

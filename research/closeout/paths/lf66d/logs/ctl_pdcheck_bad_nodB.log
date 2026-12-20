@@ -1,0 +1,4 @@
+# replay: cd /tmp && python3 -IB $D/pdcheck.py 3000 1 --bad nodB   (D=research/closeout/paths/lf66d)
+pdcheck N 3000 seed 1 B 6/5 bad nodB with correction 1317 violations 467
+first violation ('inside predecessor', -0.008341903209672574, 0.32402687029708194, 0.9587572937738769, True, (0.5803586664587783, 3.224082546385754), (0.9779691357657421, 0.3418620643549668, -0.7298782523095))
+rc=0

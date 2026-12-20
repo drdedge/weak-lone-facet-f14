@@ -1,0 +1,19 @@
+# /tmp$ OMP_NUM_THREADS=1 <venv-python> -IB <thm61>/t61_search.py l62 21 4 120
+start 0 (n=4): min l62 margin (float) 2.304875e-06
+start 1 (n=9): min l62 margin (float) 1.008133e-03
+start 2 (n=4): min l62 margin (float) 1.054549e-06
+start 3 (n=5): min l62 margin (float) 7.183664e-07
+best float margin 7.183664e-07; exact re-check of that body:
+  5 facets, 1 admissible choices
+  band     +4.0667850604e-05
+  l62      +1.3013125540e-05
+  l63      +1.7752791387e+02
+  ord      +0.0000000000e+00
+  phi      +1.9080267780e+02
+  pos      +4.8040732060e+00
+  pre      +4.0667850604e-05
+  vc       +2.8409911239e+00
+  vcU      +2.5078910873e+01
+  poles (exactly centred, as floats): [[0.851211, -0.343794, 1.091964], [0.001598, 0.039752, 0.006867], [0.054366, 0.01897, -0.011383], [-0.949348, 0.303811, -1.046807], [0.095899, 0.000413, -0.05268]]
+violations: 0
+rc=0

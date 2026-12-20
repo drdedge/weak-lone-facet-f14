@@ -1,0 +1,3 @@
+rust66_r10deps_fix | mode=c18proof_m10 | threads=4 | S=2^40 | BSCALE=2^48
+c18proof_m10_32[896..1024] | PASS | nodes 3254870 | leaves 1627499 ([419584, 92403, 123628, 991884, 0, 0]) | min_gap 1.390090e-7 | csum 53fe523faf0e4590 | 478.577s
+OVERALL: PASS

@@ -1,0 +1,21 @@
+=== g1 [-3/4, -1/2] ===
+cov4 c27up corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '3963/5000'), ('4/5', '1'), ('-3/4', '-1/2')] max 20000000
+cov4 c27up corr True PASS nodes 15429 leaves {'plane_B': 1162, 'radius_A': 817, 'prefix_A': 22, 'plane_A': 165, 'volume': 5373, 'inclined': 176} sum 7715 corr-uses {'own': 53419, 'oth': 2, 'inclB': 230, 'inclA': 8706} min gap 0.000740051174943801 time 126.4
+=== g2 [-1/2, -1/4] ===
+cov4 c27up corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '3963/5000'), ('4/5', '1'), ('-1/2', '-1/4')] max 20000000
+cov4 c27up corr True PASS nodes 1557 leaves {'plane_B': 245, 'radius_A': 63, 'prefix_A': 17, 'volume': 454} sum 779 corr-uses {'own': 2363, 'inclA': 119} min gap 0.08061584594634041 time 15.3
+=== g3 [-1/4, 0] ===
+cov4 c27up corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '3963/5000'), ('4/5', '1'), ('-1/4', '0')] max 20000000
+cov4 c27up corr True PASS nodes 769 leaves {'plane_B': 149, 'radius_A': 36, 'prefix_A': 15, 'volume': 185} sum 385 corr-uses {'own': 917, 'inclA': 1} min gap 0.0002780271624942543 time 9.2
+=== g4 [0, 1/4] ===
+cov4 c27up corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '3963/5000'), ('4/5', '1'), ('0', '1/4')] max 20000000
+cov4 c27up corr True PASS nodes 553 leaves {'plane_B': 125, 'radius_A': 28, 'prefix_A': 14, 'volume': 110} sum 277 corr-uses {'own': 617} min gap 0.25501167073252873 time 7.9
+=== g5 [1/4, 1/2] ===
+cov4 c27up corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '3963/5000'), ('4/5', '1'), ('1/4', '1/2')] max 20000000
+cov4 c27up corr True PASS nodes 495 leaves {'plane_B': 119, 'radius_A': 25, 'prefix_A': 14, 'volume': 90} sum 248 corr-uses {'own': 562} min gap 0.36927403421213967 time 7.9
+=== g6 [1/2, 3/4] ===
+cov4 c27up corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '3963/5000'), ('4/5', '1'), ('1/2', '3/4')] max 20000000
+cov4 c27up corr True PASS nodes 533 leaves {'plane_B': 150, 'radius_A': 28, 'prefix_A': 14, 'volume': 75} sum 267 corr-uses {'own': 667} min gap 0.45347579237386526 time 8.1
+=== g7 [3/4, 1] ===
+cov4 c27up corr True absw True box [('-1', '1'), ('0', '1'), ('1/10', '3963/5000'), ('4/5', '1'), ('3/4', '1')] max 20000000
+cov4 c27up corr True PASS nodes 555 leaves {'plane_B': 202, 'radius_A': 27, 'prefix_A': 14, 'plane_A': 35} sum 278 corr-uses {'own': 803} min gap 0.06208525001784437 time 6.6

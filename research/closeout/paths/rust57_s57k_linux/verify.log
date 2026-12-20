@@ -1,0 +1,15 @@
+PASS: verify_g_and_t8
+PASS: verify_e28pos (1280 records, 10240 rows, strict rear guard)
+PASS: verify_c28 (16-knot tiling, prune weight, pred constants, pen peak)
+PASS: verify_tilted3d_and_s66u (simultaneous_scale, ecy_up, pen factor 2, oct/cube)
+PASS: verify_meridian (1-bp perturbation, step=2 u<0 cut)
+PASS: verify_bugs_discovered (acos_enc & c22_opp_cut_lo exact proofs + fixes)
+PASS (negative control caught): neg1_strict_moment_equality
+PASS (negative control caught): neg2_meridian_1bp_perturbation
+PASS (negative control caught): neg3_tilted3d_missing_scale_s
+PASS (negative control caught): neg4_s66u_missing_pen_factor_2
+PASS (negative control caught): neg5_e28pos_rear_equality
+PASS (negative control caught): neg6_signed_ecy_negative_py
+PASS (negative control caught): neg7_c28_weakened_b_pred
+PASS (negative control caught): neg8_buggy_acos_enc_enclosure
+ALL CHECKS PASSED (8 negative controls caught)

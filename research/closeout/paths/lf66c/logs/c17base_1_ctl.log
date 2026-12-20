@@ -1,0 +1,4 @@
+  progress 50000 13 35 s
+c17base mode 1 cap 1 N 24 ext 40 control FAIL nodes 200001 leaves {'axial': 48692, 'radius': 23638, 'plane_p': 24537, 'plane_q': 3129} sum 99996 min gap 0.00011330208417348331 time 105.1
+unresolved box [(0.9375, 1.0), (-0.75, -0.6875), (0.953125, 0.96875), (0.40625, 0.4375), (0.25, 0.5)]
+rc=0

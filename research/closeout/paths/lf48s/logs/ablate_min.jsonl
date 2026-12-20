@@ -1,0 +1,7 @@
+{"kernel": "M", "box": "z43cell", "flags": ["nocube", "noexit", "noexitall", "nosave"], "closed": true, "nodes": 44713, "exits": 0, "integral": 22357, "min_margin": 47, "cube": 0, "sec": 101.5}
+{"kernel": "M", "box": "a51cell", "flags": ["nocube", "noexit", "noexitall", "nosave"], "closed": true, "nodes": 1303, "exits": 0, "integral": 652, "min_margin": 209, "cube": 0, "sec": 3.2}
+{"kernel": "M", "box": "z43", "flags": ["nocube", "noexit", "noexitall", "nosave"], "closed": true, "nodes": 49185, "exits": 0, "integral": 24593, "min_margin": 26, "cube": 0, "sec": 108.1}
+{"kernel": "M", "box": "a51", "flags": ["nocube", "noexit", "noexitall", "nosave"], "closed": true, "nodes": 1425, "exits": 0, "integral": 713, "min_margin": 873, "cube": 0, "sec": 3.8}
+{"kernel": "M", "box": "negbox", "flags": ["nocube", "noexit", "noexitall", "nosave"], "closed": false, "nodes": 61, "exits": 0, "integral": 0, "min_margin": 9223372036854775807, "cube": -800000, "sec": 0.2}
+{"kernel": "M", "box": "z43", "flags": ["nocube", "noexit", "noexitall", "nogamma", "nosave"], "closed": false, "nodes": 12140, "exits": 0, "integral": 6054, "min_margin": 112, "cube": -891603, "sec": 30.0}
+{"kernel": "M", "box": "a51", "flags": ["nocube", "noexit", "noexitall", "nogamma", "nosave"], "closed": false, "nodes": 5541, "exits": 0, "integral": 2754, "min_margin": 27, "cube": -848243, "sec": 15.5}

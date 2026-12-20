@@ -1,0 +1,14 @@
+outer (0, -1, 0) done 19.2
+outer (40, -1, 0) done 21.7
+outer (0, 14, 0) done 29.8
+outer (40, 14, 0) done 27.4
+outer (0, -2, 0) done 22.0
+outer (40, -2, 0) done 18.1
+outer (40, -2, 6) done 19.6
+outer (40, -2, 9) done 20.6
+outer (40, -2, 12) done 20.3
+outer (0, 15, 0) done 22.5
+outer (40, 15, 0) done 19.7
+outer (40, 15, 6) done 21.8
+outer (40, 15, 9) done 31.2
+outer (40, 15, 12) done 21.3

@@ -1,0 +1,52 @@
+SHA256 verified: sources=fe3381ae1d89cef7... proof=1896f8d1297a7f90... (read strictly in memory, read-only policy)
+Zero-float AST self-check: PASS
+=== SECTION 1: Meridian box semantics & cell-slot containment ===
+  [OK] m41.py plans and zbound match tmp/z43radius.py and tmp/a51radius.py
+  [OK] zbound exact rational boxes & m41.out identities verified (incl. a51 37/43 nodes)
+  [OK] z41MN.log cross-check 4/4 equal in lf48b/logs/m41.out
+  [OK] Exact S48k necessity witnesses confirmed (.10 <= d_2^L, .78 <= a, d_2^S <= .80)
+  [OK] Transverse inner product gamma = 2z - 1 verified identically (z in [0, .10] <=> gamma in [-1, -.80])
+  [OK] z43radius 1st-calc: 5,400 missing slots (120 vs 150 per slope-slot) all in zbound(300,1165,0)
+  [OK] z43radius 2nd-calc: Z44 3018 section boxes, Z45 720 section boxes verified
+  [OK] a51radius: 7 A51 entries (97 slots, b_S <= .40) + 15 H23 cells (b_S <= .60) all in a51 box
+  [OK] z41M/z41N 5-box coordinate permutation verified
+  [OK] z44angle count identities: 30 tables, totals=[22, 908, 930, 117, 33363, 22526]
+=== SECTION 2: Meridian M/N kernel inequalities & rounding ===
+  [OK] Kernel constants, Chebyshev identities, tangents (20,010 entries), and caps(K=64) verified
+  [OK] G3+4 slack, a:meridian, opp-cut M/N equivalence, a:simplex 81, and 200 octahedron dets verified
+  [OK] z41N.gain implicit A >= 0 verified near p.b = L - 1 (N_num >= 0)
+  [OK] All 6 exact rational geometric configs (incl. weak ties & a51 L2S3): M, N >= exact 12*int T_+^2, disjoint cuts
+  [OK] Weak-tie axial check, z41M fan (81 rays), z41N square (115 rays) verified
+=== SECTION 3: First- and second-calculation quadrature lower bounds ===
+  [OK] Exact polynomial-basis identities verified (cell mass, triangle, edge, axial, z43 axis)
+  [OK] a44/a49(wall)/z43/z45(wall) end-to-end exact <= continuous integral & Prop5.1==Prop5.3 verified
+       a44 Q_int <= L_hi: 843444211/10000000 <= 86.189218
+       a49w Q_int <= L_hi: 432491333/5000000 <= 88.402816
+       z43 Q_int <= L_hi: 649401619/10000000 <= 68.478125
+       z45w Q_int <= L_hi: 164056553/2500000 <= 68.576175
+  [OK] a16weights:65 Simpson rule verified exact on affine pieces (unused by 4+8 anyway)
+=== SECTION 4: Negative / mutation controls (all MUST fail!) ===
+  [CAUGHT] coord_c_lowered_by_1: fails
+  [CAUGHT] coord_bL_010_without_S48k: d(.10)<.10
+  [CAUGHT] coord_kL_1285_without_S48k: 1/1.285<.78
+  [CAUGHT] coord_bS_1334_without_pivot_cut: d(1.334)>.80
+  [CAUGHT] coord_flipped_gamma_sign: gamma=1 not in [-1,-.80]
+  [CAUGHT] coord_wrong_z41N_perm: swapped a_L and d_S
+  [CAUGHT] coord_a51_hole_at_bL0: b_L=0 outside d_2^L >= .10
+  [CAUGHT] kernel_flip_H_down: H_bad=812502 < H_exact=812502.968756
+  [CAUGHT] kernel_cheb_node_lowered: z < cos(pi/7)
+  [CAUGHT] kernel_tangent_intercept_floored: floored tangent lies below G_6
+  [CAUGHT] kernel_relaxed_ge_z41M: relaxed >= wrongly accepts tie N == 8M
+  [CAUGHT] kernel_relaxed_ge_z41N: relaxed >= wrongly accepts score == 0
+  [CAUGHT] kernel_relaxed_ge_cube: relaxed >= wrongly accepts tie 81*U^2
+  [CAUGHT] kernel_drop_opp_cutoff: T_exact=-0.442853 < 0 without opposite cutoff
+  [CAUGHT] quad_midpoint_1d_tent: midpoint Simpson 2/3 > exact 1/2
+  [CAUGHT] quad_midpoint_2d_triangle: 2D midpoint -8 > exact -17/2
+  [CAUGHT] quad_midpoint_on_48_edge: 4+8 edge midpoint 227.812500 > exact 142.382812
+  [CAUGHT] quad_negative_jump_weight: negative or zero jump weight!
+  [CAUGHT] quad_a44_flip_w3_floor: a44 floor w3: 1 > 1/10
+  [CAUGHT] quad_z43_flip_w3_ceil: z43 ceil w3: 100 > 991/10
+  [CAUGHT] quad_wrong_col_for_d_neg: d<0 picking w1: -20 > -22
+  [CAUGHT] quad_clip_floor_w2: clip floored w2: 50000000000 < 50000000001
+  [OK] All 22/22 negative/mutation controls CAUGHT
+RESULT: PASS (all sections + 22/22 negative controls caught) in 32.00s

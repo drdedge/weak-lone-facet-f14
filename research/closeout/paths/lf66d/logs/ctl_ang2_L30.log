@@ -1,0 +1,4 @@
+# replay: cd /tmp && python3 -IB $D/cov6.py ang2 --set 0 -1 3/10 --set 1 -1 3/10 --minw 1/1000 --max 600000   (D=research/closeout/paths/lf66d)
+cov6 ang2 corr True absw True box [('-1', '3/10'), ('-1', '3/10'), ('0', '1'), ('0', '1'), ('-1', '1')] max 600000
+rc=143
+rc=SKIPPED: cov6 not used for credit (c17 covers by )

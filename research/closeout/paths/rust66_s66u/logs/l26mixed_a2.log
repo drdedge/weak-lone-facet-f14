@@ -1,0 +1,3 @@
+rust66_s66u (ArmTree pairing) | mode=l26mixed_a2 | threads=24 | S=2^40
+l26mixed_a2 | PASS | cells 1152/1152 | nodes 214952085 | moment 107474585 | infeas 1458 | min_ratio 1000000001 | csum c57847d08496fb00 | 606.628s
+OVERALL: PASS

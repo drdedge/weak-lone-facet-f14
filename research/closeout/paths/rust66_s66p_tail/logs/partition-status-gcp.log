@@ -1,0 +1,8 @@
+c27up_check rc=0
+fifth_controls rc=0
+ctl-fail-exit rc=1
+controls rc=0
+l22_cross rc=0
+cov23_cross rc=0
+c26up_g0_f5 rc=0
+l22_32 rc=0

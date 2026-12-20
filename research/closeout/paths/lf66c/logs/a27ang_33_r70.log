@@ -1,0 +1,3 @@
+  progress nodes 2000 stack 5 6 s
+case 33 Z 3 N 30 perturb PASS nodes 3401 leaves {'volume': 1040, 'plane_B': 242, 'plane_A': 419} sum 1701 min plane gap 0.008304645273710776 time 8.5
+rc=0 (robustness run, see README)

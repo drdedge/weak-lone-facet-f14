@@ -1,0 +1,2 @@
+cov2 c22m3 corr True absw True fan 89 tilts [(18, 100), (24, 100), (12, 100), (32, 100), (7, 100), (42, 100), (55, 100)] box [('0', '1/10'), ('350877/500000', '1'), ('-1', '1'), ('0', '1'), ('-1', '1')] max 8000000
+cov2 c22m3 corr True PASS nodes 13495 leaves {'turn': 478, 'plane_marked': 3351, 'prefix': 23, 'plane_other': 2768, 'axial': 128} sum 6748 corr-uses {'own': 68875, 'oth': 13255} min gap 0.0006329126399577945 time 48.2

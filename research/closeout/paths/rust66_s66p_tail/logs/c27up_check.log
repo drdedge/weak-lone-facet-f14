@@ -1,0 +1,6 @@
+rust66_s66p_tail cmd=c27up_check threads=24
+  [c27up_g0c] started 64 shards on 24 threads (max_nodes=20000000)
+c27up_g0c | PASS | shards 64 | nodes 59713 | leaves 29857 {prefix_A: 26, radius_A: 2982, volume: 17969, inclined: 5704, plane_A: 860, plane_B: 2316} | corr (own:321918 oth:67622 iA:59595 iB:12197 f5:0 t2:0) | min_gap 4.333738e-4 | csum f81d4dd0d0d8d975 | 0.599s
+chk_cov4b_c27up_g1 | PASS | shards 1 | nodes 15279 | leaves 7640 {prefix_A: 22, radius_A: 813, volume: 5296, inclined: 255, plane_A: 161, plane_B: 1093} | corr (own:52911 oth:2 iA:0 iB:0 f5:193 t2:0) | min_gap 7.400512e-4 | csum cb18c7e652209f0a | 1.746s
+chk_cov4b_c27up_g3 | PASS | shards 1 | nodes 769 | leaves 385 {prefix_A: 15, radius_A: 36, volume: 185, plane_B: 149} | corr (own:917 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 2.780272e-4 | csum 01ccde295fd15e81 | 0.057s
+chk_cov4b_off_c27up_g3 | PASS | shards 1 | nodes 769 | leaves 385 {prefix_A: 15, radius_A: 36, volume: 185, plane_B: 149} | corr (own:917 oth:0 iA:1 iB:0 f5:0 t2:0) | min_gap 2.780272e-4 | csum 01ccde295fd15e81 | 0.044s

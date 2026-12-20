@@ -1,0 +1,34 @@
+UNIT PASS isqrt_u128
+UNIT PASS sin_cos(0)
+UNIT PASS cos(pi/3) encloses 1/2
+UNIT PASS g3(0) encloses 0.649519
+UNIT PASS g4(0) encloses 0.728553
+UNIT PASS g5(0) encloses 0.778093
+UNIT PASS g6(0) encloses 0.812199
+UNIT PASS g7(0) encloses 0.837158
+UNIT PASS g9(0) encloses 0.871291
+UNIT PASS c_up(9, 0) >= g9_l
+UNIT PASS c_up(7, -1) encloses cos^7(pi/7)
+UNIT PASS c_theta_enc(3, 0, 0) = 1
+UNIT PASS b_z_up(-0.95) >= c_up(6, -0.95)
+UNIT PASS b_z_up(-0.50) >= c_up(6, -0.50)
+UNIT PASS secant_lemma_sound == 15*S
+UNIT PASS secant_lemma_drop_j0 caught (45*S > 15*S)
+
+thread 'main' (253931) panicked at research/closeout/paths/rust48_s48k_linux/src/z41.rs:907:5:
+SAFETY GUARD: predecessor loss must NEVER be used as an H_i lower bound in meridian fallback!
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+UNIT PASS meridian_fallback_guard_panics_on_pred_loss
+UNIT PASS short2_pred_row_ok_feasible_and_rejects_low_h
+UNIT guard detail: S3@-0.10:PASS,S3@-0.076:PASS,L3@-0.313:PASS,H_bounds:PASS
+UNIT PASS z41guard_all_checks
+UNIT PASS ko_r_knots_tail_exact
+UNIT PASS h42_chord_prefix_ball_corners
+UNIT PASS h42_bridge_prefix_ball_corners
+UNIT PASS g_tangent_m3_sound_all_l
+UNIT PASS g_tangent_m4_sound_all_l
+UNIT PASS g_tangent_m5_sound_all_l
+UNIT PASS ko_arm_w_pred_exact
+UNIT PASS ko_ext_mode_labels_match_arms
+UNIT SUMMARY ok=true elapsed=4.880s
+exit_code=0 wall_s=5

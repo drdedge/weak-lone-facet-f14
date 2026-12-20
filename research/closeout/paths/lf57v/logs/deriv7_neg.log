@@ -1,0 +1,12 @@
+encoding: max relative difference coef-form vs vector formula 3.290621746906132e-14
+soundness (2, 'cond', 'rand') samples 310 min relative gap (I/k - bound)/(I/k) 1.993e-01
+soundness (2, 'cond', 'tight') samples 1198 min relative gap (I/k - bound)/(I/k) -2.328e-04
+soundness (2, 'direct', 'rand') samples 293 min relative gap (I/k - bound)/(I/k) 5.149e-02
+soundness (2, 'direct', 'tight') samples 1000 min relative gap (I/k - bound)/(I/k) -1.893e-03
+soundness (3, 'cond', 'rand') samples 288 min relative gap (I/k - bound)/(I/k) 3.376e-01
+soundness (3, 'cond', 'tight') samples 994 min relative gap (I/k - bound)/(I/k) -1.241e-03
+soundness (3, 'direct', 'rand') samples 280 min relative gap (I/k - bound)/(I/k) 1.092e-02
+soundness (3, 'direct', 'tight') samples 1063 min relative gap (I/k - bound)/(I/k) -1.952e-03
+NEG-CONTROL rejected in [(2, 'cond', 'tight'), (2, 'direct', 'tight'), (3, 'cond', 'tight'), (3, 'direct', 'tight')]
+PASS deriv7 negative control
+rc=0

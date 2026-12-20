@@ -1,0 +1,16 @@
+{"kernel": "M", "box": "z43", "flags": [], "closed": true, "nodes": 4299, "exits": 0, "integral": 2150, "min_margin": 425, "cube": 1, "sec": 19.5}
+{"kernel": "M", "box": "a51", "flags": [], "closed": true, "nodes": 37, "exits": 0, "integral": 19, "min_margin": 609372, "cube": 0, "sec": 0.1}
+{"kernel": "N", "box": "z43", "flags": [], "closed": true, "nodes": 4461, "exits": 0, "integral": 2231, "min_margin": 469, "solid": 0, "sec": 25.8}
+{"kernel": "N", "box": "a51", "flags": [], "closed": true, "nodes": 43, "exits": 0, "integral": 22, "min_margin": 59865, "solid": 0, "sec": 0.2}
+{"kernel": "M", "box": "z43cell", "flags": [], "closed": true, "nodes": 4017, "exits": 0, "integral": 2009, "min_margin": 1320, "cube": 1, "sec": 15.1}
+{"kernel": "M", "box": "a51cell", "flags": [], "closed": true, "nodes": 37, "exits": 0, "integral": 19, "min_margin": 74243, "cube": 0, "sec": 0.1}
+{"kernel": "N", "box": "z43cell", "flags": [], "closed": true, "nodes": 4221, "exits": 0, "integral": 2111, "min_margin": 16, "solid": 0, "sec": 22.3}
+{"kernel": "N", "box": "a51cell", "flags": [], "closed": true, "nodes": 45, "exits": 0, "integral": 23, "min_margin": 284689, "solid": 0, "sec": 0.2}
+{"kernel": "M", "box": "z43", "flags": ["nocube"], "closed": true, "nodes": 4301, "exits": 0, "integral": 2151, "min_margin": 425, "cube": 0, "sec": 11.5}
+{"kernel": "M", "box": "z43", "flags": ["nosave"], "closed": true, "nodes": 26059, "exits": 0, "integral": 13030, "min_margin": 57, "cube": 624, "sec": 107.3}
+{"kernel": "M", "box": "z43", "flags": ["nogamma"], "closed": true, "nodes": 51131, "exits": 0, "integral": 25566, "min_margin": 9, "cube": 294, "sec": 144.9}
+{"kernel": "M", "box": "z43", "flags": ["nocube", "nosave"], "closed": true, "nodes": 49185, "exits": 0, "integral": 24593, "min_margin": 26, "cube": 0, "sec": 59.2}
+{"kernel": "M", "box": "z43", "flags": ["nogamma", "nosave"], "closed": false, "nodes": 10682, "exits": 0, "integral": 5325, "min_margin": 112, "cube": -891603, "sec": 22.5}
+{"kernel": "M", "box": "a51", "flags": ["nosave"], "closed": true, "nodes": 575, "exits": 23, "integral": 265, "min_margin": 2891, "cube": 0, "sec": 0.9}
+{"kernel": "M", "box": "a51", "flags": ["nogamma"], "closed": true, "nodes": 39, "exits": 0, "integral": 20, "min_margin": 659618, "cube": 0, "sec": 0.0}
+rc=0

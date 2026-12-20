@@ -1,0 +1,3 @@
+rust66_s66p_tail cmd=l22_cross threads=24
+l22_22 | PASS | shards 1/1 | nodes 15085 | leaves 7543 {volume: 4885, plane_A: 882, plane_B: 917, rot_A: 475, rot_B: 384} | corr (own:6332 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 9.459756e-4 | csum a28a99547ac4f257 | 2.962s
+l22_33 | PASS | shards 1/1 | nodes 166591 | leaves 83296 {order: 3468, prefix_A: 374, prefix_B: 87, azimuth: 21143, axial: 1550, volume: 9035, inclined: 19743, plane_A: 17829, plane_B: 9664, rot_A: 240, rot_B: 163} | corr (own:1008060 oth:140542 iA:175393 iB:117808 f5:0 t2:0) | min_gap 1.490347e-6 | csum dfdbe682c31286a8 | 37.007s

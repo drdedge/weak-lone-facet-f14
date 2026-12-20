@@ -1,0 +1,9 @@
+NEG rejected L2 a40t main tie at (('a40t', '980_1080_0_40_0.json', 'X'), 7, 0, 3) -> ('margin', (('a40t', '980_1080_0_40_0.json', 'X'), 7, 0, 3))
+NEG rejected L2 a40t cap tie at ('a40t', '750_800_40_80_1.json', 'cap14', 27, 0, 3) -> ('margin', ('a40t', '750_800_40_80_1.json', 'cap14', 27, 0, 3))
+NEG rejected L3 h40m main tie at ('h40m_380_410_0_40_1.json', 'g', 5, 3, 4, 3) -> ('margin', ('h40m_380_410_0_40_1.json', 'g', 5, 3, 4, 3))
+NEG rejected L3 h40m cap tie at ('h40m_230_260_40_80_1.json', 'cap14', 27, 0, 1) -> ('margin', ('h40m_230_260_40_80_1.json', 'cap14', 27, 0, 1))
+NEG rejected L3 h40high tie at ('h40high_1300_0.json', 'L7', 3) -> ('margin', ('h40high_1300_0.json', 'L7', 3))
+NEG rejected L2 a40t cap 1.7e6 -> ('margin', ('a40t', '100_175_0_40_1.json', 'cap14', 0, 0, 0))
+NEG rejected L3 h40m cap 1.7e6 -> ('margin', ('h40m_-140_-80_0_40_1.json', 'cap14', 0, 0, 1))
+PASS v10 --neg (7/7 controls rejected)
+rc=0

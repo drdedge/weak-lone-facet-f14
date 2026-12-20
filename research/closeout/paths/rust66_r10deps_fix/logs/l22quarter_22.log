@@ -1,0 +1,11 @@
+rust66_r10deps_fix | mode=l22quarter_22 | threads=4 | S=2^40 | BSCALE=2^48
+  [l22quarter_22] progress 128/1024 shards (0.4s)
+  [l22quarter_22] progress 256/1024 shards (0.9s)
+  [l22quarter_22] progress 384/1024 shards (1.9s)
+  [l22quarter_22] progress 512/1024 shards (4.3s)
+  [l22quarter_22] progress 640/1024 shards (4.7s)
+  [l22quarter_22] progress 768/1024 shards (6.5s)
+  [l22quarter_22] progress 896/1024 shards (8.5s)
+  [l22quarter_22] progress 1024/1024 shards (58.3s)
+l22quarter_22 | PASS | nodes 119681 | leaves 59841 ([0, 0, 28536, 0, 14307, 16998]) | min_gap 6.796618e-6 | csum 372245b4f2450d64 | 58.334s
+OVERALL: PASS

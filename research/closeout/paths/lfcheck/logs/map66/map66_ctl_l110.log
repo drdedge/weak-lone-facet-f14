@@ -1,0 +1,109 @@
+====================================================================================================
+kkt57 6+6 I   s = sqrt(z) = 0.000000e+00
+  whole body: M = 7.863793  N = 53.582473
+  arm L (end 1, pivot pole 2, tip pole 6): b2 = 0.603592  r2 = 0.757252  k (sandwich, C2/r) = 1.001486  k (archive, g/(P r)) = 1.002622
+    cell: s-band [0, 50], b in [600, 650], k in [1000, 1018]; weights (600,1000) 0.7930, (650,1000) 0.0614, (600,1018) 0.1352, (650,1018) 0.0105
+    m (record) = 3.9129352  >=  M_arm = 3.9318964 : FAIL   (slack -1.896e-02)
+    n (record, b-bound) = 26.8514403  <=  N_arm[0, 2.13] = 26.7285635 : FAIL   (slack -1.229e-01)
+    archive bound at the body (max over 92416 interpolated entries) = -5.272490e-01
+  arm S (end 2, pivot pole 8, tip pole 12): b2 = 0.603592  r2 = 0.757252  k (sandwich, C2/r) = 1.001486  k (archive, g/(P r)) = 1.002622
+    cell: s-band [0, 50], b in [600, 650], k in [1000, 1018]; weights (600,1000) 0.7930, (650,1000) 0.0614, (600,1018) 0.1352, (650,1018) 0.0105
+    m (record) = 3.9129352  >=  M_arm = 3.9318964 : FAIL   (slack -1.896e-02)
+    n (record, b-bound) = 26.8514403  <=  N_arm[0, 2.13] = 26.7285635 : FAIL   (slack -1.229e-01)
+    archive bound at the body (max over 92416 interpolated entries) = -5.272490e-01
+  bands L 0 / S 0:  m_L + m_S = 7.825870 >= M FAIL;  n_L + n_S = 53.702881 <= N FAIL
+   lambda = -0.000000  Phi_perf = +0.0533  targets N+ 63.3122  Mq+^1.5 62.3418  N- 63.3122  Mq-^1.5 62.3418   tips: L swap, S id
+     orientation L id   S id              any j      j_L [0, 1] j_S [0, 1]: fronts 149 x 149, feasible pairs 0, best relative slack -1.0885e-01  -> INVALID
+     orientation L id   S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 149 x 149, feasible pairs 0, best relative slack -1.0164e-01  -> INVALID
+     orientation L swap S id   (physical) any j      j_L [0, 1] j_S [0, 1]: fronts 149 x 149, feasible pairs 0, best relative slack -1.0164e-01  -> INVALID
+     orientation L swap S id   (physical) physical j j_L [1] j_S [1]: fronts 217 x 217, feasible pairs 0, best relative slack -1.0164e-01  -> INVALID
+     orientation L swap S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 149 x 149, feasible pairs 0, best relative slack -1.0885e-01  -> INVALID
+   lambda = +0.000000  Phi_perf = +0.0533  targets N+ 63.3122  Mq+^1.5 62.3418  N- 63.3122  Mq-^1.5 62.3418   tips: L swap, S id
+     orientation L id   S id              any j      j_L [0, 1] j_S [0, 1]: fronts 149 x 149, feasible pairs 0, best relative slack -1.0885e-01  -> INVALID
+     orientation L id   S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 149 x 149, feasible pairs 0, best relative slack -1.0164e-01  -> INVALID
+     orientation L swap S id   (physical) any j      j_L [0, 1] j_S [0, 1]: fronts 149 x 149, feasible pairs 0, best relative slack -1.0164e-01  -> INVALID
+     orientation L swap S id   (physical) physical j j_L [1] j_S [1]: fronts 217 x 217, feasible pairs 0, best relative slack -1.0164e-01  -> INVALID
+     orientation L swap S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 149 x 149, feasible pairs 0, best relative slack -1.0885e-01  -> INVALID
+  (35 s)
+====================================================================================================
+kkt57 6+6 II   s = sqrt(z) = 7.210619e-06
+  whole body: M = 7.855988  N = 53.012570
+  arm L (end 1, pivot pole 2, tip pole 6): b2 = 0.608195  r2 = 0.759344  k (sandwich, C2/r) = 1.000624  k (archive, g/(P r)) = 1.001668
+    cell: s-band [0, 50], b in [600, 650], k in [1000, 1018]; weights (600,1000) 0.7586, (650,1000) 0.1487, (600,1018) 0.0775, (650,1018) 0.0152
+    m (record) = 3.8920595  >=  M_arm = 3.9189626 : FAIL   (slack -2.690e-02)
+    n (record, b-bound) = 26.7013702  <=  N_arm[0, 2.13] = 26.2863204 : FAIL   (slack -4.150e-01)
+    archive bound at the body (max over 92416 interpolated entries) = -5.270513e-01
+  arm S (end 2, pivot pole 8, tip pole 12): b2 = 0.599627  r2 = 0.756449  k (sandwich, C2/r) = 1.000901  k (archive, g/(P r)) = 1.002112
+    cell: s-band [0, 50], b in [550, 600], k in [1000, 1018]; weights (550,1000) 0.0066, (600,1000) 0.8761, (550,1018) 0.0009, (600,1018) 0.1164
+    m (record) = 3.9111292  >=  M_arm = 3.9370257 : FAIL   (slack -2.590e-02)
+    n (record, b-bound) = 26.8526254  <=  N_arm[0, 2.13] = 26.6039921 : FAIL   (slack -2.486e-01)
+    archive bound at the body (max over 92416 interpolated entries) = -5.262652e-01
+  bands L 0 / S 0:  m_L + m_S = 7.803189 >= M FAIL;  n_L + n_S = 53.553996 <= N FAIL
+   lambda = -0.002923  Phi_perf = +0.0598  targets N+ 62.6599  Mq+^1.5 61.7132  N- 64.2314  Mq-^1.5 62.6763   tips: L id, S swap
+     orientation L id   S id              any j      j_L [0, 1] j_S [0, 1]: fronts 152 x 154, feasible pairs 0, best relative slack -1.1681e-01  -> INVALID
+     orientation L id   S swap (physical) any j      j_L [0, 1] j_S [0, 1]: fronts 152 x 154, feasible pairs 0, best relative slack -1.0567e-01  -> INVALID
+     orientation L id   S swap (physical) physical j j_L [1] j_S [1]: fronts 222 x 220, feasible pairs 0, best relative slack -1.0567e-01  -> INVALID
+     orientation L swap S id              any j      j_L [0, 1] j_S [0, 1]: fronts 152 x 154, feasible pairs 0, best relative slack -1.0498e-01  -> INVALID
+     orientation L swap S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 152 x 154, feasible pairs 0, best relative slack -1.0229e-01  -> INVALID
+   lambda = -0.002923  Phi_perf = +0.0598  targets N+ 62.6599  Mq+^1.5 61.7132  N- 64.2314  Mq-^1.5 62.6763   tips: L id, S swap
+     orientation L id   S id              any j      j_L [0, 1] j_S [0, 1]: fronts 152 x 154, feasible pairs 0, best relative slack -1.1681e-01  -> INVALID
+     orientation L id   S swap (physical) any j      j_L [0, 1] j_S [0, 1]: fronts 152 x 154, feasible pairs 0, best relative slack -1.0567e-01  -> INVALID
+     orientation L id   S swap (physical) physical j j_L [1] j_S [1]: fronts 222 x 220, feasible pairs 0, best relative slack -1.0567e-01  -> INVALID
+     orientation L swap S id              any j      j_L [0, 1] j_S [0, 1]: fronts 152 x 154, feasible pairs 0, best relative slack -1.0498e-01  -> INVALID
+     orientation L swap S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 152 x 154, feasible pairs 0, best relative slack -1.0229e-01  -> INVALID
+  (26 s)
+====================================================================================================
+Bprime 6+6 I   s = sqrt(z) = 0.000000e+00
+  whole body: M = 7.917208  N = 56.944132
+  arm L (end 1, pivot pole 2, tip pole 6): b2 = 0.603592  r2 = 0.753185  k (sandwich, C2/r) = 1.006894  k (archive, g/(P r)) = 1.008036
+    cell: s-band [0, 50], b in [600, 650], k in [1000, 1018]; weights (600,1000) 0.5138, (650,1000) 0.0398, (600,1018) 0.4144, (650,1018) 0.0321
+    m (record) = 3.9940376  >=  M_arm = 3.9586039 : PASS   (slack +3.543e-02)
+    n (record, b-bound) = 27.3773587  <=  N_arm[0, 2.13] = 28.4716657 : PASS   (slack +1.094e+00)
+    archive bound at the body (max over 92416 interpolated entries) = -5.321680e-01
+  arm S (end 2, pivot pole 8, tip pole 12): b2 = 0.603592  r2 = 0.753185  k (sandwich, C2/r) = 1.006894  k (archive, g/(P r)) = 1.008036
+    cell: s-band [0, 50], b in [600, 650], k in [1000, 1018]; weights (600,1000) 0.5138, (650,1000) 0.0398, (600,1018) 0.4144, (650,1018) 0.0321
+    m (record) = 3.9940376  >=  M_arm = 3.9586039 : PASS   (slack +3.543e-02)
+    n (record, b-bound) = 27.3773587  <=  N_arm[0, 2.13] = 28.4716657 : PASS   (slack +1.094e+00)
+    archive bound at the body (max over 92416 interpolated entries) = -5.321680e-01
+  bands L 0 / S 0:  m_L + m_S = 7.988075 >= M PASS;  n_L + n_S = 54.754717 <= N PASS
+   lambda = -0.000000  Phi_perf = -0.2681  targets N+ 67.1350  Mq+^1.5 66.1316  N- 67.1350  Mq-^1.5 66.1316   tips: L swap, S id
+     orientation L id   S id              any j      j_L [0, 1] j_S [0, 1]: fronts 147 x 147, feasible pairs 0, best relative slack -6.5567e-02  -> INVALID
+     orientation L id   S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 147 x 147, feasible pairs 0, best relative slack -6.0167e-02  -> INVALID
+     orientation L swap S id   (physical) any j      j_L [0, 1] j_S [0, 1]: fronts 147 x 147, feasible pairs 0, best relative slack -6.0167e-02  -> INVALID
+     orientation L swap S id   (physical) physical j j_L [1] j_S [1]: fronts 211 x 211, feasible pairs 0, best relative slack -6.0167e-02  -> INVALID
+     orientation L swap S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 147 x 147, feasible pairs 0, best relative slack -6.5567e-02  -> INVALID
+   lambda = +0.000000  Phi_perf = -0.2681  targets N+ 67.1350  Mq+^1.5 66.1316  N- 67.1350  Mq-^1.5 66.1316   tips: L swap, S id
+     orientation L id   S id              any j      j_L [0, 1] j_S [0, 1]: fronts 147 x 147, feasible pairs 0, best relative slack -6.5567e-02  -> INVALID
+     orientation L id   S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 147 x 147, feasible pairs 0, best relative slack -6.0167e-02  -> INVALID
+     orientation L swap S id   (physical) any j      j_L [0, 1] j_S [0, 1]: fronts 147 x 147, feasible pairs 0, best relative slack -6.0167e-02  -> INVALID
+     orientation L swap S id   (physical) physical j j_L [1] j_S [1]: fronts 211 x 211, feasible pairs 0, best relative slack -6.0167e-02  -> INVALID
+     orientation L swap S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 147 x 147, feasible pairs 0, best relative slack -6.5567e-02  -> INVALID
+  (18 s)
+====================================================================================================
+Bprime 6+6 II   s = sqrt(z) = 7.210615e-06
+  whole body: M = 7.916746  N = 56.818438
+  arm L (end 1, pivot pole 2, tip pole 6): b2 = 0.608195  r2 = 0.754707  k (sandwich, C2/r) = 1.006771  k (archive, g/(P r)) = 1.007822
+    cell: s-band [0, 50], b in [600, 650], k in [1000, 1018]; weights (600,1000) 0.4728, (650,1000) 0.0927, (600,1018) 0.3633, (650,1018) 0.0712
+    m (record) = 3.9839973  >=  M_arm = 3.9494218 : PASS   (slack +3.458e-02)
+    n (record, b-bound) = 27.2981612  <=  N_arm[0, 2.13] = 28.2243030 : PASS   (slack +9.261e-01)
+    archive bound at the body (max over 92416 interpolated entries) = -5.330987e-01
+  arm S (end 2, pivot pole 8, tip pole 12): b2 = 0.599627  r2 = 0.751830  k (sandwich, C2/r) = 1.007050  k (archive, g/(P r)) = 1.008269
+    cell: s-band [0, 50], b in [550, 600], k in [1000, 1018]; weights (550,1000) 0.0040, (600,1000) 0.5366, (550,1018) 0.0034, (600,1018) 0.4559
+    m (record) = 4.0035784  >=  M_arm = 3.9673243 : PASS   (slack +3.625e-02)
+    n (record, b-bound) = 27.4515129  <=  N_arm[0, 2.13] = 28.5938354 : PASS   (slack +1.142e+00)
+    archive bound at the body (max over 92416 interpolated entries) = -5.314892e-01
+  bands L 0 / S 0:  m_L + m_S = 7.987576 >= M PASS;  n_L + n_S = 54.749674 <= N PASS
+   lambda = -0.002991  Phi_perf = -0.3076  targets N+ 66.9772  Mq+^1.5 65.9957  N- 68.6945  Mq-^1.5 67.0559   tips: L id, S swap
+     orientation L id   S id              any j      j_L [0, 1] j_S [0, 1]: fronts 154 x 152, feasible pairs 0, best relative slack -6.7089e-02  -> INVALID
+     orientation L id   S swap (physical) any j      j_L [0, 1] j_S [0, 1]: fronts 154 x 152, feasible pairs 0, best relative slack -5.8725e-02  -> INVALID
+     orientation L id   S swap (physical) physical j j_L [1] j_S [1]: fronts 216 x 210, feasible pairs 0, best relative slack -5.8725e-02  -> INVALID
+     orientation L swap S id              any j      j_L [0, 1] j_S [0, 1]: fronts 154 x 152, feasible pairs 0, best relative slack -5.7876e-02  -> INVALID
+     orientation L swap S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 154 x 152, feasible pairs 0, best relative slack -5.4128e-02  -> INVALID
+   lambda = -0.002991  Phi_perf = -0.3076  targets N+ 66.9772  Mq+^1.5 65.9957  N- 68.6945  Mq-^1.5 67.0559   tips: L id, S swap
+     orientation L id   S id              any j      j_L [0, 1] j_S [0, 1]: fronts 154 x 152, feasible pairs 0, best relative slack -6.7089e-02  -> INVALID
+     orientation L id   S swap (physical) any j      j_L [0, 1] j_S [0, 1]: fronts 154 x 152, feasible pairs 0, best relative slack -5.8725e-02  -> INVALID
+     orientation L id   S swap (physical) physical j j_L [1] j_S [1]: fronts 216 x 210, feasible pairs 0, best relative slack -5.8725e-02  -> INVALID
+     orientation L swap S id              any j      j_L [0, 1] j_S [0, 1]: fronts 154 x 152, feasible pairs 0, best relative slack -5.7876e-02  -> INVALID
+     orientation L swap S swap            any j      j_L [0, 1] j_S [0, 1]: fronts 154 x 152, feasible pairs 0, best relative slack -5.4128e-02  -> INVALID
+  (16 s)
+wrote map66_ctl_l110.json; total 96 s

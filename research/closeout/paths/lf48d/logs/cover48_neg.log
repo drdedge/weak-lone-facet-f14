@@ -1,0 +1,13 @@
+PASS L2S2: grids span the paper box b_L 0.1..0.895, b_S 0.0..1.334; 150 rectangles
+PASS L2S3: grids span the paper box b_L 0.1..0.895, b_S -0.076..1.334; 150 rectangles
+PASS L3S2: grids span the paper box b_L -0.051..1.101, b_S 0.0..1.334; 210 rectangles
+PASS L3S3: grids span the paper box b_L 0.0..0.9, b_S -0.076..1.334; 165 rectangles
+PASS records read (8 corners each)  561680
+PASS archive meridian holes: all L2S3, length band (14,16), b_L cell [.10,.20], b_S cells starting .1/.2/.3  97
+PASS archive meridian hole entries = 7 (arms.tex:2375 "the first calculation leaves seven trial boxes")  7
+PASS a51radius box: cos(arccot .20) = .2/sqrt(1.04) <= .196117 and 1/1.165 <= .858370
+PASS second-calculation meridian boxes: cos(arccot .2)<=.196117, 1/1.095<=.913243, cos(arccot .4)<=.371391, 1/1.165<=.858370
+FAIL every (pair, z band, L8 case, slope cell, b_L cell, b_S cell) covered for k_L in [1,1.285] or a listed meridian hole  (450, [('L2S2', 0, 'rev1', 0, (100, 200), (0, 100), [(0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14)]), ('L2S2', 0, 'rev1', 0, (100, 200), (100, 200), [(0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14)]), ('L2S2', 0, 'rev1', 0, (100, 200), (200, 300), [(0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (0, 9), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14), (12, 14)])])
+meridian holes used: {'z43radius': 5310, 'a51radius': 97}
+FAIL z43radius holes = 2 x 15 x 3 x 60 = 5400 (k_L >= 1.165, b_L <= .30)  5310
+SUMMARY 11 checks 2 failed

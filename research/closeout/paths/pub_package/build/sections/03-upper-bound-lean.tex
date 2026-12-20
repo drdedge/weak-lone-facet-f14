@@ -1,0 +1,169 @@
+% 03-upper-bound-lean.tex
+
+\section{Upper Bound and Concrete Lean~4 Formalization}\label{sec:upper}
+
+\subsection{The independent \texorpdfstring{$14$}{14}-facet rational witness}\label{subsec:witness-14}
+
+Paper~A \cite{paperA2026} constructs an explicit rational $14$-facet polytope
+$K_{14}$ with $24$ vertices and $36$ edges \claimref{U1}. Its facets satisfy
+$a_i \cdot x \le d_i$ with rational normals and exact rational volume centroid
+$g \approx (0.015743053, -0.31758569, 0.015530357)$ and volume
+$\approx 294.1120469$. Exact rational verification (\texttt{verify/\allowbreak witness.py} and
+\texttt{f14lean/\allowbreak F14/\allowbreak UpWitness14.lean}) establishes that:
+\begin{itemize}
+  \item plane $0$ is strictly stable with root residual $-0.26659777 < 0$;
+  \item all $13$ remaining facets $i \in \{1, \dots, 13\}$ are strictly unstable,
+  with smallest residual $+1.0973511 \times 10^{-3} > 0$ (all polar blocker
+  ratios exceed $1.0010973$).
+\end{itemize}
+Because all $14$ residual signs are strict, $K_{14}$ is monostable under both
+contact conventions \claimref{U1}. Its coordinates are completely independent of
+Reshetov's $2014$ polytope \claimref{U4}, and no third-party coordinate data is
+bundled anywhere in this package.
+
+\subsection{Kernel-checked certificate \texttt{UP.Cert}}\label{subsec:up-cert}
+
+In \texttt{research/\allowbreak closeout/\allowbreak paths/\allowbreak f14lean/} (\texttt{F14/\allowbreak UpCert.lean},
+\texttt{F14/\allowbreak UpWitness14.lean}), the finite rational predicate \texttt{UP.Cert d} encodes:
+(i) exact half-space feasibility and vertex-plane incidence, (ii) simple vertex
+degree ($3$ incident facets per vertex), (iii) convex counter-clockwise face
+polygons with distinct planes, (iv) edge-reversal matching across adjacent faces,
+(v) positive tetrahedral fan determinants, (vi) exact rational centroid identity
+$E \cdot M = 4 \cdot S \cdot D \cdot G$, and (vii) strict root-stability and
+non-root instability inequalities \claimref{U2}. The Lean~4 kernel verifies
+\texttt{UP.Witness14.cert : UP.Cert UP.Witness14.data} via \texttt{decide +kernel} using
+only the three standard axioms $\{\texttt{propext}, \texttt{Classical.choice},
+\texttt{Quot.sound}\}$.
+
+\subsection{Concrete \texorpdfstring{$3$}{3}-polytopes in \texttt{LeanGeom}}\label{subsec:lean-geom}
+
+The \texttt{LeanGeom} library (\texttt{research/\allowbreak closeout/\allowbreak paths/\allowbreak lean\_\allowbreak geom/}, Lean \texttt{v4.36.0} +
+Mathlib \texttt{v4.36.0}) removes the informal body-level bridges
+that previously sat outside Lean in \texttt{f14lean}, and adds the
+route-independent analytic core for weak-contact limits and $F \le 12$
+padding. \texttt{LeanGeom} now comprises $14$ modules (\texttt{LeanGeom.lean}
+plus $13$ submodules) and $138$ audited main theorems, every one depending
+exclusively on $\{\texttt{Classical.choice}, \texttt{Quot.sound}, \texttt{propext}\}$
+with zero \texttt{sorry}, \texttt{admit}, \texttt{axiom},
+\texttt{native\_decide}, \texttt{unsafe}, \texttt{set\_option},
+or custom syntax declarations (the preceding $99$-theorem snapshot at
+commit \texttt{362448b0} passed a clean-room \texttt{lake build} of
+$6{,}080$ jobs with $0$ errors and rejected $8/8$ tamper injections):
+
+\begin{enumerate}[label=\arabic*.,itemsep=2pt]
+  \item \texttt{LeanGeom/Polytope.lean} ($7$ main theorems): concrete
+  $\R^3 = \mathrm{Fin}\,3 \to \R$, \texttt{HPoly}, Lebesgue \texttt{polyVol},
+  Bochner-integral \texttt{centroid}, \texttt{foot}, \texttt{IsRelInt},
+  \texttt{IsFacet}, \texttt{StableFacet}, \texttt{Irredundant},
+  \texttt{polarRow}, intrinsic bounded \texttt{Polytope},
+  \texttt{Polytope.\allowbreak numFacets}, and weak-convention
+  \texttt{Polytope.\allowbreak Mono} (\texttt{hyperplane\_\allowbreak volume\_\allowbreak zero},
+  \texttt{HPoly.\allowbreak mono\_\allowbreak iff\_\allowbreak polar},
+  \texttt{Polytope.\allowbreak exists\_\allowbreak irredundant},
+  \texttt{Polytope.\allowbreak numFacets\_\allowbreak eq}).
+  \item \texttt{LeanGeom/SimplexIntegral.lean} ($6$ main theorems): Fubini
+  evaluation on \texttt{stdSimplex}, tetrahedral change-of-variables
+  (\texttt{polyVol\_\allowbreak tet}, \texttt{setIntegral\_\allowbreak tet}),
+  and a.e.-disjoint union additivity
+  (\texttt{polyVol\_\allowbreak biUnion\_\allowbreak ae\_\allowbreak disjoint},
+  \texttt{setIntegral\_\allowbreak biUnion\_\allowbreak ae\_\allowbreak disjoint}).
+  \item \texttt{LeanGeom/FanPartition.lean} ($8$ main theorems): radial gauge
+  $\max_i (N_i \cdot x)/h_i$, edge-reversal divergence identity, face fan
+  cover, cone a.e.-disjointness, and exact evaluation of \texttt{UP.Cert d}
+  (\texttt{cert\_\allowbreak polyVol\_\allowbreak eq},
+  \texttt{cert\_\allowbreak centroid\_\allowbreak eq},
+  \texttt{polytopeOfCert\_\allowbreak numFacets},
+  \texttt{polytopeOfCert\_\allowbreak mono}).
+  \item \texttt{LeanGeom/\allowbreak CertBridge.lean} ($2$ main theorems): unconditionally
+  discharges \texttt{F14.\allowbreak CertBridge} (\texttt{certBridge\_\allowbreak concrete})
+  and proves
+  \[
+    \texttt{exists\_monostable\_14} : \exists K : \texttt{Polytope},\;
+    \texttt{Polytope.Mono}\ K \land K.\texttt{numFacets} = 14
+  \]
+  directly from \texttt{UP.\allowbreak Witness14.\allowbreak cert} \claimref{U3}.
+  \item \texttt{LeanGeom/\allowbreak BRBridge.lean} ($4$ main theorems):
+  \texttt{parent\_\allowbreak acyclic}, \texttt{br\_\allowbreak of\_\allowbreak mono}
+  for arbitrary facet count $n + 1$, \texttt{exists\_\allowbreak posDef\_\allowbreak sqrt},
+  and \texttt{nonthin\_\allowbreak of\_\allowbreak body\_\allowbreak nonthin}
+  (\texttt{BodyNonthin 123} $\Rightarrow$ \texttt{F14.Nonthin 15129}).
+  \item \texttt{LeanGeom/\allowbreak TopConcrete.lean} ($4$ main theorems):
+  \texttt{setting\_\allowbreak concrete},
+  \texttt{fmin\_\allowbreak eq\_\allowbreak 14\_\allowbreak of\_\allowbreak x13\_\allowbreak concrete},
+  \texttt{fmin\_\allowbreak eq\_\allowbreak 14\_\allowbreak concrete}, and
+  \texttt{fmin\_\allowbreak eq\_\allowbreak 14\_\allowbreak body\_\allowbreak concrete}
+  with \texttt{UP}, \texttt{BR}, and \texttt{NONTHIN} $\to$ \texttt{Nonthin}
+  discharged \claimref{X5}.
+  \item \texttt{LeanGeom/\allowbreak Sec6Algebra.lean} ($25$ main theorems):
+  \texttt{secF}, \texttt{secG}, \texttt{secG3}, \texttt{score5},
+  \locator{lf}{lem64} (\texttt{secG\_\allowbreak convexOn},
+  \texttt{secG3\_\allowbreak convexOn}),
+  \texttt{score5\_\allowbreak r11\_\allowbreak jensen},
+  \texttt{r11\_\allowbreak all\_\allowbreak 16\_\allowbreak assignments} (kernel \texttt{decide}),
+  \texttt{weak\_\allowbreak blocker\_\allowbreak cos\_\allowbreak step},
+  \texttt{log\_\allowbreak cos\_\allowbreak concaveOn},
+  \texttt{chain\_\allowbreak cap\_\allowbreak cos\_\allowbreak pow}, and
+  \texttt{lemma\_\allowbreak W\_\allowbreak wall\_\allowbreak bound}.
+  \item \texttt{LeanGeom/\allowbreak Mono\allowbreak Unstable\allowbreak Transfer.lean} ($5$ main theorems):
+  \texttt{Unstable\allowbreak Vertex}, \texttt{Mono\allowbreak Unstable},
+  \texttt{unstableVertex\_\allowbreak iff\_\allowbreak finset},
+  \texttt{blocker\_\allowbreak strict\_\allowbreak lt\_\allowbreak one\_\allowbreak iff},
+  \texttt{h6\_\allowbreak weak\_\allowbreak tie\_\allowbreak hazard},
+  \texttt{regTet\_\allowbreak centroid\_\allowbreak eq\_\allowbreak zero}, and
+  \texttt{regTet\_\allowbreak all\_\allowbreak facets\_\allowbreak stable\_\allowbreak and\_\allowbreak all\_\allowbreak vertices\_\allowbreak unstable}.
+  \item \texttt{LeanGeom/Spec.lean} (frozen Mathlib-only specification):
+  imports only Mathlib (zero local \texttt{LeanGeom}/\texttt{F14} imports) and defines
+  \texttt{Polytope3}, \texttt{centroid3}, \texttt{IsFacet3}, \texttt{StableFacet3},
+  \texttt{SpecExistsMono14}, \texttt{SpecFMin}, and \texttt{SpecFMin14OfNo13}.
+  \item \texttt{LeanGeom/SpecBridge.lean} ($15$ main theorems): equivalence
+  bridges to the frozen spec, exporting
+  \texttt{exists\_\allowbreak monostable\_\allowbreak 14\_\allowbreak frozen},
+  \texttt{fmin\_\allowbreak eq\_\allowbreak 14\_\allowbreak of\_\allowbreak no13\_\allowbreak frozen},
+  \texttt{fmin\_\allowbreak eq\_\allowbreak 14\_\allowbreak of\_\allowbreak x13\_\allowbreak frozen},
+  \texttt{fmin\_\allowbreak eq\_\allowbreak 14\_\allowbreak body\_\allowbreak frozen},
+  \texttt{br\_\allowbreak of\_\allowbreak mono\_\allowbreak frozen}, and
+  \texttt{nonthin\_\allowbreak of\_\allowbreak body\_\allowbreak nonthin\_\allowbreak frozen}.
+  \item \texttt{LeanGeom/IntervalCert.lean} ($23$ main theorems): exact
+  rational interval arithmetic (\texttt{Q}, \texttt{Iv}, \texttt{sqrt\_mem}),
+  \texttt{nonthin\_\allowbreak sq\_\allowbreak eq},
+  \texttt{wall\_\allowbreak cutoff\_\allowbreak lt\_\allowbreak 235741}, and
+  \texttt{lemma\_\allowbreak W\_\allowbreak wall\_\allowbreak iv\_\allowbreak bound}.
+  \item \texttt{LeanGeom/WeakCenterpiece.lean} ($18$ main theorems): named
+  concrete $13$-node census predicate \texttt{Adm13}
+  (\texttt{IsRootedTree13}, \texttt{IsLiveTwoArm13},
+  \texttt{adm13\_\allowbreak isCentredRows},
+  \texttt{fmin\_\allowbreak eq\_\allowbreak 14\_\allowbreak of\_\allowbreak adm13}),
+  frame-only closed-limit lemmas (\texttt{zero\_\allowbreak row\_\allowbreak wall\_\allowbreak time\_\allowbreak diverge},
+  \texttt{tendsto\_\allowbreak score5},
+  \texttt{score5\_\allowbreak limit\_\allowbreak contradiction} for
+  \locator{wt}{lemZ} and \locator{wt}{thm61p}),
+  \locator{wt}{lemA} non-dependence (\texttt{lemma\_\allowbreak A\_\allowbreak affine\_\allowbreak no\_\allowbreak y\_\allowbreak bonus}),
+  and height-$\le 3$ chain caps
+  (\texttt{height\_\allowbreak le\_\allowbreak 3\_\allowbreak chain\_\allowbreak cap\_\allowbreak lt\_\allowbreak one\_\allowbreak third},
+  \texttt{weak\_\allowbreak blocker\_\allowbreak chain\_\allowbreak norm\_\allowbreak lt}).
+  \item \texttt{LeanGeom/LowerBound12.lean} ($21$ main theorems):
+  weak-blocker padding to $12$ labels avoiding strict-only
+  \locator{lf}{lem102} truncation (\texttt{ValidWeakTree},
+  \texttt{pad\_\allowbreak weak\_\allowbreak blocker\_\allowbreak tree},
+  \texttt{exists\_\allowbreak valid\_\allowbreak tree12\_\allowbreak of\_\allowbreak mono\_\allowbreak le\_\allowbreak 12}),
+  polar contraction duality (\texttt{polar\_\allowbreak contraction\_\allowbreak iff},
+  \texttt{polar\_\allowbreak contraction\_\allowbreak dual\_\allowbreak support}),
+  \texttt{hLow} reduction bridge (\texttt{hLow\_\allowbreak of\_\allowbreak tree12\_\allowbreak excluded},
+  \texttt{fmin\_\allowbreak ge\_\allowbreak 13\_\allowbreak of\_\allowbreak tree12\_\allowbreak excluded},
+  \texttt{fmin\_\allowbreak eq\_\allowbreak 14\_\allowbreak of\_\allowbreak tree12\_\allowbreak and\_\allowbreak x13}),
+  \texttt{section\_\allowbreak ratio\_\allowbreak eight\_\allowbreak contradiction}, and
+  depth-$1$--$4$ chain cosine bounds.
+  \item \texttt{LeanGeom.lean}: umbrella re-export module.
+\end{enumerate}
+
+In \texttt{TopConcrete.lean} (and \texttt{fmin\_\allowbreak eq\_\allowbreak 14\_\allowbreak of\_\allowbreak adm13} /
+\texttt{fmin\_\allowbreak eq\_\allowbreak 14\_\allowbreak of\_\allowbreak tree12\_\allowbreak and\_\allowbreak x13}),
+the remaining external theorem parameters are the finite $12$-label tree
+exclusion (entering \texttt{hLow} via \texttt{LowerBound12}), the
+$13$-node census reduction into \texttt{Adm13} (\texttt{hTreeCensus},
+\claimref{X3}), \texttt{hNT}/\texttt{hBodyNT} (\texttt{NONTHIN}, \claimref{X3}),
+and \texttt{hX13} or \texttt{hRES} (\claimref{X4}, \claimref{R1}). The preceding
+$99$-theorem baseline (commit \texttt{362448b0}, $12$ modules, Mathlib
+\texttt{v4.36.0} at \texttt{fc4f59e5}) passed an isolated clean-room
+\texttt{lake build} ($6{,}080$ jobs, $0$ errors, $8/8$ tamper rejections);
+reproducible verification runs via \texttt{verification/\allowbreak replay.sh}.

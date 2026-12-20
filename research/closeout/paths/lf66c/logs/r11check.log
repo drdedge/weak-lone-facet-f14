@@ -1,0 +1,8 @@
+mode archive-rule assignments 16 failing 0
+rc=0
+mode sign assignments 16 failing 8
+rc=0
+mode plan assignments 16 failing 8
+rc=0
+mode own assignments 16 failing 0
+rc=0

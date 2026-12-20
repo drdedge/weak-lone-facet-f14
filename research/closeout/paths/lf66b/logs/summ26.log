@@ -1,0 +1,7 @@
+records 351 distinct keys 351
+stored == ours: {'n': 351, 'count': 351, 'g': 350, 'sc': 351, 'worst': 351}
+exact Phi_hi < 0: 351 / 351 ; maximising entry = archive worst entry: 351
+largest Phi_hi -0.0003965226982750452 at {'s': 230, 't': 240, 'b': 1000, 'k': 1255} stored g+sc -3961
+Phi_hi - (g+sc)/1e7 in [-6.314e-07, -1.146e-07]
+entries in the Pareto fronts 82825
+NOT ALL

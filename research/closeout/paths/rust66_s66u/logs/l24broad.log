@@ -1,0 +1,5 @@
+rust66_s66u (ArmTree pairing) | mode=l24broad | threads=24 | S=2^40
+l24broad_a | PASS | cells 864/864 | nodes 270045217 | moment 135022018 | infeas 591 | min_ratio 1000000001 | csum 50ee143403c93082 | 833.672s
+l24broad_b | FAIL | cells 864/864 | nodes 377520047 | moment 188759868 | infeas 154 | min_ratio 1000000001 | csum 9f537259ad45dc30 | 6193.183s
+  unresolved: s=[0.24000,0.24037] Bp=[1.12031,1.12109] Bm=[1.19678,1.19785] Q=[1.50000,1.81000] R=[1.00000,1.50000]
+OVERALL: FAIL

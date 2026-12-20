@@ -1,0 +1,50 @@
+PASS T1.identity assigned (1-l)(I-I0-A(v-v0)) + (v-v0)(A(1-l)-t)
+PASS T1.identity unassigned (I-I0-A(v-v0)) + l(H-H*) + (A-t)(v-v0)
+PASS T1.sampled conclusions (20000 exact samples, both rows, closed cutoffs) 0
+PASS T1.neg assigned row fails for t slightly above A(1-l)
+PASS T1.neg unassigned row fails for t slightly above A
+PASS T1.neg sign-zero (assigned) bound cannot be used up to t=A
+PASS T1.neg H < H* (H not an upper bound of the reference) fails at v=v0
+PASS T2.L2 paper table = archive R8 rows
+PASS T2.L2 slopes strictly increasing
+PASS T2.L2 every row active on [0,2.03]: breakpoints increasing in (0,2.03] ['1/2', '1', '3/2', '9/5', '39/20', '2']
+PASS T2.L2 envelope pieces in slope order
+PASS T2.L2 terminal point (2.03, 1.20) on the last row 6/5
+PASS T2.L2 h + v T interpolates the two intercepts at the two slopes
+PASS T2.L2 interpolated row >= min(row r,row r+1) for t in [0,10]
+PASS T2.L2 left tail: a_1 is the envelope value at t=0
+PASS T2.L2 right tail ray valid up to t=2.03 inclusive
+PASS T2.L2 neg: right tail fails beyond 2.03 (v=20)
+PASS T2.L2 from v=1 the smallest intercept is 3.54
+PASS T2.L3 paper table = archive R8 rows
+PASS T2.L3 slopes strictly increasing
+PASS T2.L3 every row active on [0,2.03]: breakpoints increasing in (0,2.03] ['1/2', '25/24', '26/15', '37/20', '39/20', '2']
+PASS T2.L3 envelope pieces in slope order
+PASS T2.L3 terminal point (2.03, 1.20) on the last row 6/5
+PASS T2.L3 h + v T interpolates the two intercepts at the two slopes
+PASS T2.L3 interpolated row >= min(row r,row r+1) for t in [0,10]
+PASS T2.L3 left tail: a_1 is the envelope value at t=0
+PASS T2.L3 right tail ray valid up to t=2.03 inclusive
+PASS T2.L3 neg: right tail fails beyond 2.03 (v=20)
+PASS T2.L3 from v=1 the smallest intercept is 3.54
+PASS T2.zone0 rows = slopes -.34..1 (v<=1, gap 0, kept on both signs)
+PASS T2.zone1 rows = slopes {1,3} (1<=v<=3)
+PASS T2.zone2 rows = slopes {3,8} (v>=3, cutoff 2.03 for the v>=8 ray)
+PASS T2.wall zone row = slope 3 (v>=3, single point (T0, 7.44-3T0))
+PASS T2.wall T0=103/50: h=7.44-3T0=63/50 > 0 and growth form I0=7.44, A=T0, v0=3
+PASS T2.wall T0=419/200: h=7.44-3T0=231/200 > 0 and growth form I0=7.44, A=T0, v0=3
+PASS T2.wall T0=429/200: h=7.44-3T0=201/200 > 0 and growth form I0=7.44, A=T0, v0=3
+PASS T2.wall T0=11/5: h=7.44-3T0=21/25 > 0 and growth form I0=7.44, A=T0, v0=3
+PASS T3.small <= end*k_left and <= 2.32 (and <= large for end<=2.25) for all 17 nodes and 9 ends
+PASS T3.2.25*1.095 > 2.32
+PASS T3.T = min(2.32, floor(2250 k)/1000) equals 2.32 from node 1035
+PASS T3.neg ceiling rounding would exceed 2.03*k
+PASS T4.h43outer: min derivative bound 2032170e-6 >= 2030000e-6 over 30 tables
+PASS T4.h43outer: min (top - ref) = 33455389e-6 > 0 (I0 > H, row is never the reference)
+PASS T4.h44outer: min derivative bound 2026295e-6 >= 2026000e-6 over 42 tables
+PASS T4.h44outer: min (top - ref) = 33740684e-6 > 0 (I0 > H, row is never the reference)
+PASS T4.A48: cap*K[l] >= 1000 t on all 20880 A48 records (cutoffs 2.03/2.14 scaled by left node)
+PASS T5.S2: max ref = 2096054e-6; excess 3.54 - 1.285 ref = 0.846571 > 0
+PASS T5.S3: max ref = 1710496e-6; excess 3.54 - 1.285 ref = 1.342013 > 0
+PASS T5.paper excess .846570 (S2) and 1.342012 (S3) are lower bounds of ours (0.84657061, 1.34201264)
+SUMMARY 49 checks 0 failed

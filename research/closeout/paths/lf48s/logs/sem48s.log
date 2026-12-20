@@ -1,0 +1,15 @@
+S1 v_L.v_S = 2z - 1, v_L = cD + Y, v_S = -cD + Y, D.Y = 0: PASS 622 exact pairs
+N1 v_L.v_S = 1 - 2z: FAIL (as required) 
+   z43cell [99503, 287348, 778210, 858370, 0, 800144, 778210, 1000000, -1000000, -800000]
+   a51cell [99503, 196117, 778210, 858370, -76000, 800144, 778210, 1000000, -1000000, -800000]
+S2a L2S2 hole cells (b_L <= .30, k_L >= 1.165) inside z43cell: PASS 12 cell classes
+S2b L2S3 hole cells (b_L in [.10,.20], k_L >= 1.165) inside a51cell: PASS 
+N2 cell b_L in [.20,.31] inside z43cell: FAIL (as required) 
+S3 archive box z43 is inside z43cell: PASS narrower in: ['u_L lo', 'a_L lo', 'u_S hi', 'a_S lo']
+S3 archive box a51 is inside a51cell: PASS narrower in: ['u_L lo', 'a_L lo', 'u_S hi', 'a_S lo']
+S4 (1+u)/(2u) <= 9/8 on u in [.8, 1] (decreasing; grid of 201 exact values): PASS 
+N3 (1+u)/(2u) <= 9/8 at u = .79: FAIL (as required) 
+S5 C_(m+1)(x) >= C_m(x), m = 1..7, x grid (float sanity): PASS min difference 0.000e+00
+SUMMARY: checks 7 pass / 0 fail; controls 3 fail as required / 0 did not fail
+ALL OK
+rc=0

@@ -1,0 +1,36 @@
+rust66_s66p_tail cmd=controls threads=24
+  [ctl_c26up_g0_W0.70] started 1 shards on 24 threads (max_nodes=200000)
+ctl_c26up_g0_W0.70 | FAIL | shards 1 | nodes 203198 | leaves 101419 {prefix_A: 83, radius_A: 453, prefix_B: 23, radius_B: 2455, axial: 143, volume: 584, inclined: 42358, plane_A: 15407, plane_B: 39913} | corr (own:1811800 oth:1502350 iA:347213 iB:326305 f5:0 t2:0) | min_gap 2.566572e-6 | csum 0574423bbb2518b8 | 1.912s
+  fail_reason: max_nodes
+  unresolved box: [(0.00390625, 0.0048828125), (0.6220703125, 0.62255859375), (0.3173828125, 0.318359375), (0.74853515625, 0.7490234375), (-0.97265625, -0.96875)]
+  [ctl_c26up_g0_nocorr] started 1 shards on 24 threads (max_nodes=200000)
+ctl_c26up_g0_nocorr | FAIL | shards 1 | nodes 49693 | leaves 24612 {prefix_A: 42, radius_A: 1395, prefix_B: 23, radius_B: 4895, axial: 83, volume: 133, inclined: 2560, plane_A: 1338, plane_B: 14143} | corr (own:0 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 8.427833e-8 | csum 6cf31e994348d716 | 0.443s
+  fail_reason: min_width
+  unresolved box: [(-0.01953125, -0.019531190395355225), (0.5541991591453552, 0.55419921875), (-0.00146484375, -0.0014647841453552246), (0.5473632216453552, 0.54736328125), (-0.9988518357276917, -0.9988517761230469)]
+  [ctl_c27up_g0a_W0.70] started 1 shards on 24 threads (max_nodes=200000)
+ctl_c27up_g0a_W0.70 | FAIL | shards 1 | nodes 202866 | leaves 101328 {prefix_A: 12, radius_A: 610, inclined: 6, plane_A: 100105, plane_B: 595} | corr (own:1841407 oth:1832022 iA:399836 iB:375239 f5:0 t2:0) | min_gap 2.524555e-6 | csum 809b0bf7b6f70853 | 1.524s
+  fail_reason: max_nodes
+  unresolved box: [(0.13671875, 0.140625), (0.673828125, 0.67578125), (0.39765624999999716, 0.3999999999999986), (0.9812499999999957, 0.9843749999999964), (-0.9899999999999984, -0.9799999999999969)]
+  [ctl_c27up_g0b_nocorr] started 1 shards on 24 threads (max_nodes=200000)
+  [ctl_c27up_g0b_nocorr] 5.0s | nodes 109312 | leaves 54446 | q~193 | 21758 n/s
+ctl_c27up_g0b_nocorr | FAIL | shards 1 | nodes 203231 | leaves 101392 {prefix_A: 23, radius_A: 19769, volume: 254, inclined: 8155, plane_A: 8352, plane_B: 64839} | corr (own:0 oth:0 iA:0 iB:0 f5:7572 t2:0) | min_gap 2.614261e-6 | csum e98e460ebef161e8 | 9.292s
+  fail_reason: max_nodes
+  unresolved box: [(0.05859375, 0.0595703125), (0.611328125, 0.6123046875), (0.5545187499999962, 0.5558714843749932), (0.8796874999999922, 0.8804687499999915), (-0.9462500000000027, -0.9434375000000053)]
+  [ctl_c27up_g0b_W0.75] started 1 shards on 24 threads (max_nodes=200000)
+  [ctl_c27up_g0b_W0.75] 5.0s | nodes 123136 | leaves 61445 | q~151 | 24608 n/s
+ctl_c27up_g0b_W0.75 | FAIL | shards 1 | nodes 203170 | leaves 101445 {prefix_A: 18, radius_A: 1362, volume: 2924, inclined: 49179, plane_A: 45793, plane_B: 2169} | corr (own:1500578 oth:1241312 iA:0 iB:0 f5:48367 t2:0) | min_gap 1.360237e-6 | csum b112101fdce8ef1a | 9.079s
+  fail_reason: max_nodes
+  unresolved box: [(0.201171875, 0.203125), (0.701171875, 0.7021484375), (0.41484374999999574, 0.4173828124999943), (0.9843749999999964, 0.985937499999995), (-0.8956250000000026, -0.8900000000000006)]
+  [ctl_l22_32_nocorr] started 1 shards on 24 threads (max_nodes=200000)
+ctl_l22_32_nocorr | FAIL | shards 1 | nodes 203746 | leaves 101706 {prefix_A: 134, azimuth: 22171, volume: 25429, inclined: 8069, plane_A: 2035, plane_B: 43681, rot_A: 22, rot_B: 165} | corr (own:0 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 8.027746e-8 | csum 725887e26033f311 | 2.722s
+  fail_reason: max_nodes
+  unresolved box: [(0.609375, 0.6094970703125), (0.6871337890625, 0.687255859375), (0.26301269531249005, 0.2632324218749922), (0.9997087441406229, 0.9998543720703097), (-0.87353515625, -0.873046875)]
+  [ctl_l22_33_nocorr] started 1 shards on 24 threads (max_nodes=200000)
+ctl_l22_33_nocorr | FAIL | shards 1 | nodes 17099 | leaves 8222 {order: 2516, prefix_A: 189, prefix_B: 37, azimuth: 2132, axial: 536, volume: 488, inclined: 192, plane_A: 670, plane_B: 1412, rot_A: 28, rot_B: 22} | corr (own:0 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 3.152018e-5 | csum 5f92e9bf94351916 | 0.181s
+  fail_reason: min_width
+  unresolved box: [(0.5, 0.5000000596046448), (0.734375, 0.7343750596046448), (0.4999999403953552, 0.5), (0.751953125, 0.7519531846046448), (-0.8985164165496826, -0.8985163569450378)]
+  [ctl_c27up_g0b_nofifth] started 1 shards on 24 threads (max_nodes=200000)
+ctl_c27up_g0b_nofifth | FAIL | shards 1 | nodes 202485 | leaves 101126 {prefix_A: 19, radius_A: 856, volume: 2073, inclined: 28211, plane_A: 37046, plane_B: 32921} | corr (own:1777131 oth:1221410 iA:360467 iB:262167 f5:0 t2:0) | min_gap 8.352577e-6 | csum 2656f9128ad81e10 | 1.970s
+  fail_reason: max_nodes
+  unresolved box: [(0.4140625, 0.421875), (0.7109375, 0.71875), (0.5761624999999952, 0.586984374999993), (0.9937499999999986, 1.0), (-0.9800000000000004, -0.9350000000000023)]
+controls overall: PASS

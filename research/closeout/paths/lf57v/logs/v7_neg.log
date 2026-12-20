@@ -1,0 +1,44 @@
+== v7.py ZIP a39d --only 0 --neg 1
+NEG-CONTROL rejected a39d_100_175_0_40_1.json at (('L2base2', 2, -550, -380, 'direct', 0, 0), 0) stored 1701707 bound*N 2013079.4611916249 -> ('entry above its bound', ('L2base2', 2, -550, -380, 'direct', 0, 0), 0, 2013080, 2013079.4611916249)
+NEG-CONTROL done
+rc=0
+== v7.py ZIP a39d --only 0 --neg 300
+NEG-CONTROL rejected a39d_100_175_0_40_1.json at (('L2base3', 3, 810, 1060, 'direct', 0, 0), 3) stored 2602718 bound*N 2602718.2766889534 -> ('entry above its bound', ('L2base3', 3, 810, 1060, 'direct', 0, 0), 3, 2602719, 2602718.2766889534)
+NEG-CONTROL done
+rc=0
+== v7.py ZIP a39d --only 30 --neg 700
+NEG-CONTROL rejected a39d_175_250_40_80_1.json at (('late', 5, 880, 955, 'direct', 0, 0), 3) stored 2361166 bound*N 2361166.934775101 -> ('entry above its bound', ('late', 5, 880, 955, 'direct', 0, 0), 3, 2361167, 2361166.934775101)
+NEG-CONTROL done
+rc=0
+== v7.py ZIP a40t --only 0 --neg 1
+NEG-CONTROL rejected a40t_100_175_0_40_1.json at (('L2base2', 2, -550, -380, 'direct', 0, 0), 0) stored 1701707 bound*N 2013079.4611916249 -> ('entry above its bound', ('L2base2', 2, -550, -380, 'direct', 0, 0), 0, 2013080, 2013079.4611916249)
+NEG-CONTROL done
+rc=0
+== v7.py ZIP a40t --only 0 --neg 5000
+NEG-CONTROL rejected a40t_100_175_0_40_1.json at (('late', 5, 790, 880, 'joint', 285, 360, 1, 1), 3) stored 2463817 bound*N 2463817.5881531993 -> ('entry above its bound', ('late', 5, 790, 880, 'joint', 285, 360, 1, 1), 3, 2463818, 2463817.5881531993)
+NEG-CONTROL done
+rc=0
+== v7.py ZIP a40t --only 57 --neg 11000
+NEG-CONTROL rejected a40t_1280_1334_40_80_0.json at (('late', 4, 1800, 2100, 'joint', 405, 430, 1, 1), 3) stored 5495943 bound*N 5504099.901327046 -> ('entry above its bound', ('late', 4, 1800, 2100, 'joint', 405, 430, 1, 1), 3, 5504100, 5504099.901327046)
+NEG-CONTROL done
+rc=0
+== v7.py ZIP h40m --only 0 --neg 1
+NEG-CONTROL rejected h40m_-140_-80_0_40_1.json at (('base', 2, -635, -360, 'direct', 0, 0), 0) stored 1610527 bound*N 1629382.280517741 -> ('entry above its bound', ('base', 2, -635, -360, 'direct', 0, 0), 0, 1629383, 1629382.280517741)
+NEG-CONTROL done
+rc=0
+== v7.py ZIP h40m --only 0 --neg 9000
+NEG-CONTROL rejected h40m_-140_-80_0_40_1.json at (('late', 4, 1415, 1450, 'joint', 1580, 1870, 0, 1), 3) stored 3364594 bound*N 3373870.993167125 -> ('entry above its bound', ('late', 4, 1415, 1450, 'joint', 1580, 1870, 0, 1), 3, 3373871, 3373870.993167125)
+NEG-CONTROL done
+rc=0
+== v7.py ZIP h40m --only 45 --neg 20000
+NEG-CONTROL rejected h40m_750_800_40_80_1.json at (('body2310', 5, 2310, 2450, 'joint', 1190, 1235, 0, 0), 3) stored 4527310 bound*N 4527416.924606961 -> ('entry above its bound', ('body2310', 5, 2310, 2450, 'joint', 1190, 1235, 0, 0), 3, 4527417, 4527416.924606961)
+NEG-CONTROL done
+rc=0
+== v7.py ZIP h40high --only 0 --neg 1
+NEG-CONTROL rejected h40high_800_0.json at (('base2', 2, -635, -360, 'direct', 0, 0), 0) stored 1132439 bound*N 1393308.8663568753 -> ('entry above its bound', ('base2', 2, -635, -360, 'direct', 0, 0), 0, 1393309, 1393308.8663568753)
+NEG-CONTROL done
+rc=0
+== v7.py ZIP h40high --only 19 --neg 800
+NEG-CONTROL rejected h40high_1600_40.json at (('L7', 5, 2850, 3300, 'direct', 0, 1), 3) stored 7533281 bound*N 7553946.801470518 -> ('entry above its bound', ('L7', 5, 2850, 3300, 'direct', 0, 1), 3, 7553947, 7553946.801470518)
+NEG-CONTROL done
+rc=0

@@ -1,0 +1,3 @@
+# replay: cd /tmp && python3 -IB $D/fifthgain.py 300 2 --bad x3   (D=research/closeout/paths/lf66d)
+fifthgain N 300 seed 2 fifth 4 12 bad x3 checked 224 violations 104 max gain/(direct - base) 0.9999
+rc=0

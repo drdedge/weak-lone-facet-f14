@@ -1,0 +1,6 @@
+opposite envelope cells 1220 failed 0
+j 3 cells 40 min N-8M 22.25830427075991 at (1000, 1000)
+j 5 cells 130 min N-8M -14.946838254926421 at (500, 1000)
+knot tests 6630 failed 6228 [('knot', 3, 1000, 1000, 0), ('knot', 3, 1000, 1000, 1), ('knot', 3, 1000, 1000, 2), ('knot', 3, 1000, 1000, 3), ('knot', 3, 1000, 1000, 4)]
+combined lower bound of N - 8M (must be > 0): 7.31146601583349
+FAIL

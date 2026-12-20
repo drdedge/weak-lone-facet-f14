@@ -1,0 +1,17 @@
+# python3 -IB bertab.py ZIP a26 ../lf66 ../lf66b --control o
+a26 grid 9 26 30 node tables 0.3 s
+stored offset columns (o, p) of all 13 band files equal the rebuilt tables
+b-interval 1000 1050 done 2.6 s {'F1': 0, 'F2': 0, 'F3': 2, 'F4': 370}
+b-interval 1050 1100 done 4.6 s {'F1': 0, 'F2': 0, 'F3': 3, 'F4': 730}
+b-interval 1100 1150 done 7.1 s {'F1': 0, 'F2': 0, 'F3': 4, 'F4': 1078}
+b-interval 1150 1200 done 9.4 s {'F1': 0, 'F2': 0, 'F3': 5, 'F4': 1413}
+b-interval 1200 1250 done 11.5 s {'F1': 0, 'F2': 0, 'F3': 5, 'F4': 1734}
+b-interval 1250 1300 done 13.9 s {'F1': 0, 'F2': 0, 'F3': 5, 'F4': 2047}
+b-interval 1300 1350 done 16.6 s {'F1': 0, 'F2': 0, 'F3': 5, 'F4': 2349}
+b-interval 1350 1400 done 19.2 s {'F1': 0, 'F2': 0, 'F3': 11, 'F4': 3023}
+F1: boxes 200, needed bisection 0, failed 0, least unsplit Bernstein coefficient 2.5598e-13 []
+F2: boxes 5800, needed bisection 0, failed 0, least unsplit Bernstein coefficient 3.3144e-13 []
+F3: boxes 200, needed bisection 11, failed 11, least unsplit Bernstein coefficient -2.6435e-02 [(1000, 585), (1000, 690), (1050, 690)]
+F4: boxes 5800, needed bisection 3025, failed 3023, least unsplit Bernstein coefficient -9.2998e-02 [(1000, -550, 0), (1000, -180, 720), (1000, -180, 745)]
+FAIL control=o
+rc=1

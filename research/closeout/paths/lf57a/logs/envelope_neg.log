@@ -1,0 +1,4 @@
+NEG C_d in place of C_(d+1) on the equality family: violated 300/300
+NEG tangent at v < cos(pi/j): not a valid upper bound in 300/300
+rc=PASS (all controls rejected)
+rc=0

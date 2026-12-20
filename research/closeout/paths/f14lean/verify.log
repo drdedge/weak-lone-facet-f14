@@ -1,0 +1,32 @@
+# 2026-12-19T09:16Z  Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+$ python3 -IBS verify.py --real
+PASS build F14.Basic      3.95s
+PASS build F14.Defs       0.87s
+PASS build F14.Cone       1.67s
+PASS build F14.Thin       2.10s
+PASS build F14.L4         1.05s
+PASS build F14.Chain      0.42s
+PASS build F14.Top        0.41s
+PASS build F14.Variant    0.35s
+PASS build F14.UpCert     0.59s
+PASS build F14.UpWitness14   4.89s
+PASS build F14.UpBridge   0.45s
+PASS build F14.Example    1.22s
+PASS build F14            0.32s
+PASS axioms: 110 theorems use only ['Classical.choice', 'Quot.sound', 'propext']
+PASS F14 Std layer (18.28s, 13 modules, one worker)
+PASS build real/F14Real (lake, Mathlib cache)  19.08s
+PASS axioms real: 5 theorems use only ['Classical.choice', 'Quot.sound', 'propext']
+PASS F14 over the reals
+exit 0
+$ python3 -IBS verify.py --tamper
+PASS tamper rejected: sorry in a proof: forbidden token 'sorry' in F14.Chain
+PASS tamper rejected: sorry in a proof, token scan off: F14.Chain: build failed or produced diagnostics
+PASS tamper rejected: new axiom used by a theorem, token scan off: F14.one_eq_two uses non-standard axioms ['F14.cheat']
+PASS tamper rejected: unused hypothesis: F14.Chain: build failed or produced diagnostics
+PASS tamper rejected: main theorem removed: axiom report failed (missing theorem?)
+PASS tamper rejected: maxHeartbeats 0: forbidden token 'set_option' in F14.Basic
+PASS F14 tamper tests
+exit 0
+$ python3 -IBS verify.py --bogus
+exit 2

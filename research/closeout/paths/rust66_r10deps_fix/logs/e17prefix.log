@@ -1,0 +1,6 @@
+rust66_r10deps_fix | mode=e17prefix | threads=4 | S=2^40 | BSCALE=2^48
+e17prefix_J3 | PASS | nodes 1063 | leaves 532 (rad 193 mom 339) | min_ratio(N/M*1e6) 8000095 | 2.595s
+e17prefix_J4 | PASS | nodes 1835 | leaves 918 (rad 312 mom 606) | min_ratio(N/M*1e6) 8000147 | 4.465s
+e17prefix_J3 | FAIL | nodes 132 | leaves 46 (rad 46 mom 0) | min_ratio(N/M*1e6) -1 | 0.212s
+e17prefix_ctl_cot | FAIL (expected) | closed=None
+OVERALL: PASS

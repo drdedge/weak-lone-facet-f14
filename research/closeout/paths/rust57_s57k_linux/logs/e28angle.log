@@ -1,0 +1,7 @@
+e28angle_t1_angle | PASS | nodes 8649 | rad 292 mom 4033 | min_N/M 8.00001268 | min_gap 1.556e-4 | 1.846s
+e28angle_t1_circle | PASS | nodes 7017 | rad 232 mom 3277 | min_N/M 8.00001635 | min_gap 2.008e-4 | 2.069s
+e28angle_t2_angle | PASS | nodes 2151 | rad 276 mom 800 | min_N/M 8.00044803 | min_gap 5.718e-3 | 8.544s
+e28angle_t2_circle | PASS | nodes 1727 | rad 214 mom 650 | min_N/M 8.00035594 | min_gap 4.462e-3 | 7.154s
+e28angle_t3_angle | PASS | nodes 1075 | rad 215 mom 323 | min_N/M 8.00011405 | min_gap 2.280e-3 | 0.417s
+e28angle_t3_circle | PASS | nodes 777 | rad 143 mom 246 | min_N/M 8.00063255 | min_gap 1.264e-2 | 0.218s
+rc=0

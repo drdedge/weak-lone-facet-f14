@@ -1,0 +1,6 @@
+e28angle_t1 | FAIL | scalar side conditions
+e28angle_t2_angle | FAIL | nodes 2127 | rad 328 mom 727 | min_N/M 8.00000054 | min_gap 1.080e-5 | 9.060s
+e28angle_t3 | FAIL | scalar side conditions
+e28angle_t1_pert_angle | PASS | nodes 8649 | rad 292 mom 4033 | min_N/M 8.00001268 | min_gap 1.556e-4 | 1.174s
+e28angle_t1_pert frozen cover | FAIL | step 2 theta [1263987400375,1266897240718] r [730144440319,733007751850] scale 1099511627776 N 107883394911884 M 13485402975469 9999*N 1078726065723928116 8*10001*M 1078940121261323752
+rc=0

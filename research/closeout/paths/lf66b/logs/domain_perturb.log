@@ -1,0 +1,6 @@
+Step 1, s <= .24: b-nodes 100 .. 1000 + 1000 .. 1400 ; s-bands 13 ; k-nodes [1000, 1018, 1255]
+Step 1, s in [.24,.708]: (B+, B-) in [.1,1.4]^2 covered by ['l23split', 'l24broad', 'l24broad', 'l26region', 'l26mixed'] : False (1200, 1400, 100, 1000)
+Step 3: pivot-3 b3 in (-.017, 1.30) inside the a27 grid [ -20 , 1300 ] (41 nodes), k-nodes [1000, 1255] ; s-axis [0,.24] U [.24,.50] U [.50,1]
+DOM66 (lonefacet_reproof): b in [100,1400] (covered: Step 1), k in [1,5/4] within [1,1.255), z in [0,1]: z <= .0576 records, .0576 <= z <= .501264 large-alignment logs, z >= 1/2 empty (l22right)
+FAILS [('step1 (B+,B-) cover', (1200, 1400, 100, 1000))]
+FAIL

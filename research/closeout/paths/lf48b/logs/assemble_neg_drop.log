@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "research/closeout/paths/lf48b/assemble48.py", line 265, in <module>
+    main()
+    ~~~~^^
+  File "research/closeout/paths/lf48b/assemble48.py", line 237, in main
+    short(z)
+    ~~~~~^^^
+  File "research/closeout/paths/lf48b/assemble48.py", line 107, in short
+    assert sum(add('A49.' + str(arm), w) for u, w in rows) == (210 if arm == 3 else 120 if l == 14 else 150)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+rc=1

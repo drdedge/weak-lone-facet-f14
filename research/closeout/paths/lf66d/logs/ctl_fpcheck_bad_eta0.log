@@ -1,0 +1,4 @@
+# replay: cd /tmp && python3 -IB $D/fpcheck.py 3000 1 --bad eta0   (D=research/closeout/paths/lf66d)
+fpcheck N 3000 seed 1 fp bad eta0 boxes 3000 with correction 1102 violations 280
+first violation ('inside first pole', 0.45630849728187745, 0.7235911035554385, 0.9995576097897266, True, (0.8662258144140651, 1.6894878590141427), (0.8766072403286695, 0.15013383016359322, -0.29249670686022095))
+rc=0

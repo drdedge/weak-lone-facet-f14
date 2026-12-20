@@ -1,0 +1,35 @@
+polyline: S7 chords == a39inverse A (5 lines), REVERSE chords == LAST (7 lines); envelopes = polylines
+prefix ('L3 L', 0.0, 'long2 support <', 0.9881197338001371)
+prefix ('L3 S', 0.0, 'long2 support <', 0.9713627958588159)
+prefix ('L3 L', 2.32, 'long2 support <', 0.41589303414411116)
+prefix ('L3 S', 2.32, 'long2 support <', 0.6638487466324455)
+prefix ('S2 vs 1.65 same side at t=0', 0.9742228667421395)
+prefix ('S2 vs 1.99 reverse at t=0', 0.9743798211011259)
+L2 P 1.99+.28t t=0               n=2 j=4 h=1.99000 p=0.13930 b=[0.08,1.334]  boxes      1  float max RHS 0.916824
+L2 Q 1.85+.50t t=0               n=2 j=4 h=1.85000 p=-0.12950 b=[0.1,0.8]  boxes      1  float max RHS 0.724327
+L2 W 2.16+.10t t=0               n=2 j=5 h=2.16000 p=-0.15120 b=[0.1,0.8]  boxes      1  float max RHS 0.992275
+L2 P 1.99+.28t t=58/25           n=2 j=4 h=2.63960 p=2.50477 b=[0.08,1.334]  boxes    318  float max RHS 0.991779
+L2 Q 1.85+.50t t=58/25           n=2 j=4 h=3.01000 p=2.10930 b=[0.1,0.8]  boxes     14  float max RHS 0.866937
+L2 W 2.16+.10t t=58/25           n=2 j=5 h=2.39200 p=2.15256 b=[0.1,0.8]  boxes   1158  float max RHS 0.989768
+L2 S7 node t=0                   n=2 j=6 h=1.95000 p=-0.13650 b=[0.1,0.8]  boxes      1  float max RHS 0.991147
+L2 S7 node t=7/5                 n=2 j=6 h=2.20200 p=1.24586 b=[0.1,0.8]  boxes     30  float max RHS 0.985848
+L2 S7 node t=17/10               n=2 j=6 h=2.14200 p=1.55006 b=[0.1,0.8]  boxes     86  float max RHS 0.985631
+L2 S7 node t=39/20               n=2 j=6 h=1.96200 p=1.81266 b=[0.1,0.8]  boxes    321  float max RHS 0.985497
+L2 S7 node t=21/10               n=2 j=6 h=1.60200 p=1.98786 b=[0.1,0.8]  boxes   1609  float max RHS 0.994759
+L2 S7 node t=107/50              n=2 j=6 h=1.26200 p=2.05166 b=[0.1,0.8]  boxes   2397  float max RHS 0.996776
+L3 L 1.65+.42t t=0               n=2 j=4 h=1.65000 p=0.11550 b=[0.08,1.334]  boxes      1  float max RHS 0.760181
+L3 S6 1.73+.21t t=0              n=3 j=4 h=1.73000 p=-0.12110 b=[-0.14,1.7]  boxes      1  float max RHS 0.976936
+L3 L 1.65+.42t t=58/25           n=2 j=4 h=2.62440 p=2.50371 b=[0.08,1.334]  boxes    244  float max RHS 0.986255
+L3 S6 1.73+.21t t=58/25          n=3 j=4 h=2.21720 p=2.16480 b=[-0.14,1.7]  boxes     99  float max RHS 0.968174
+L3 REVERSE node t=0              n=3 j=5 h=1.56000 p=-0.10920 b=[-0.14,1.7]  boxes      1  float max RHS 0.985492
+L3 REVERSE node t=2/5            n=3 j=5 h=1.71000 p=0.28030 b=[-0.14,1.7]  boxes      4  float max RHS 0.981779
+L3 REVERSE node t=4/5            n=3 j=5 h=1.81000 p=0.67330 b=[-0.14,1.7]  boxes     10  float max RHS 0.992216
+L3 REVERSE node t=6/5            n=3 j=5 h=1.83000 p=1.07190 b=[-0.14,1.7]  boxes     24  float max RHS 0.990811
+L3 REVERSE node t=8/5            n=3 j=5 h=1.79000 p=1.47470 b=[-0.14,1.7]  boxes     46  float max RHS 0.986717
+L3 REVERSE node t=19/10          n=3 j=5 h=1.74500 p=1.77785 b=[-0.14,1.7]  boxes    163  float max RHS 0.992552
+L3 REVERSE node t=21/10          n=3 j=5 h=1.66500 p=1.98345 b=[-0.14,1.7]  boxes   1454  float max RHS 0.997369
+L3 REVERSE node t=107/50         n=3 j=5 h=1.36500 p=2.04445 b=[-0.14,1.7]  boxes   4611  float max RHS 0.999099
+S3 reverse 1.99+.28t t=0         n=3 j=3 h=1.99000 p=0.13930 b=[-0.09,1.62]  boxes      1  float max RHS 0.798534
+S3 reverse 1.99+.28t t=58/25     n=3 j=3 h=2.63960 p=2.50477 b=[-0.09,1.62]  boxes      9  float max RHS 0.849742
+PASS v9 26 guard nodes 12605 boxes
+rc=0

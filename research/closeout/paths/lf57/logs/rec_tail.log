@@ -1,0 +1,14 @@
+tail (0, -2, 0) done 112.5
+tail (40, -2, 0) done 110.7
+tail (0, -2, 9) done 102.3
+tail (40, -2, 9) done 101.4
+tail (0, -2, 12) done 126.7
+tail (40, -2, 12) done 104.5
+tail (0, 15, 0) done 92.1
+tail (40, 15, 0) done 100.6
+tail (0, 15, 9) done 84.5
+tail (40, 15, 9) done 84.9
+tail (0, 15, 12) done 89.1
+tail (40, 15, 12) done 87.1
+tail (0, -1, 0) done 92.7
+tail (40, -1, 0) done 83.8

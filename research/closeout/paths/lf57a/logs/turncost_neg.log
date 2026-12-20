@@ -1,0 +1,5 @@
+NEG (H x 1.01 on the equality family): (4.18) violated in 100/100
+NEG (drop -1/2 z.H^-1 z in (4.20), large multipliers): violated in 90/200
+NEG (theta > pi/j, outside the hypothesis; p = 1): (4.18) violated in 400 of the planar chains tried
+rc=PASS (all controls rejected)
+rc=0

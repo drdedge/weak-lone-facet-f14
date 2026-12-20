@@ -1,0 +1,3 @@
+# replay: cd /tmp && python3 -IB $D/cov5.py l22_32 --b -1/2 --minw 1/1000 --max 600000   (D=research/closeout/paths/lf66d)
+cov5 l22_32 corr True absw True box [('-1', '1'), ('0', '1'), ('0', '9/10'), ('350877/500000', '1'), ('-1', '1')] max 600000
+rc=STOPPED: session close-out 20 Dec (handover to independent)

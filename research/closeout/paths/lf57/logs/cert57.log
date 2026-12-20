@@ -1,0 +1,7 @@
+B2x: a40t and a39d agree on id, bud, x, y, pole, early, base, fixed for 58 tables
+B2: second-pivot budgets of 58 tables pass; 29696 interpolated corner tests, 3417 capped subintervals; min slack (units 1e-7): 0.015
+S3c: scalar guards (s39negative.guards, s39bands.checkcap, s39univ.ref) pass
+S3a s39negative.json (rows YS and two reverse lines): 52 rows, 209 leaves, min gap 4.9205023614057786e-05
+S3a s39univ.json 48 rows, 271 leaves, min gap 2.7641943127321527e-06
+S3a s39bands.json 48 rows, 117 leaves, min gap 5.8910452308585155e-05
+S3b s39budget.json: 213 leaves (binary split tree, volume 38988000 = 38988000 ) min gap 1.1216567864417521e-05

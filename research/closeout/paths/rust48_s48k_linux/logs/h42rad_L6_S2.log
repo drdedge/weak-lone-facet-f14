@@ -1,0 +1,2 @@
+{"case":"h42rad_L6_S2","ok":true,"nodes":12965,"leaves":6483,"infeas":1505,"sec_leaves":4978,"vol_leaves":0,"tree_id":true,"min_margin":30738273,"detail":"L6xS2 vol=false","sec":2.075}
+exit_code=0 wall_s=2

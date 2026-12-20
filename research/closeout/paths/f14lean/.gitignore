@@ -1,0 +1,8 @@
+# Build outputs and the Mathlib cache link are never committed.
+.lake/
+real/.lake/
+*.olean
+*.ilean
+*.trace
+*.hash
+__pycache__/

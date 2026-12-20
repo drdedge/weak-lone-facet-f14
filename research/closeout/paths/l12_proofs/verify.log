@@ -1,0 +1,11 @@
+PASS [1] contraction (-K/3, -B/2) and section factor-8 identities
+PASS [2] slot identities (p_r, m'(r), cube zeta_i=1, minus-plus-minus, legacy slot)
+PASS [3] chain closed forms, Chebyshev U_k/T_k identities, and tangents (257 bins/deg, k=2..16)
+PASS [4] tridiagonal energy balls i=2..11, v in {10800,6900,15600} (exact M^-1 + Casorati)
+PASS [5] chart, g(2t0)>3g(t0)/2, sorted walk, tangent weights, and 5+6 error budgets
+PASS [6] sector cost, mixed partial >= 0, four-corner, fan det, shared slopes, floor cmp
+PASS [7] cuts, matches/admits, cannot_mark/possible, Claim 5.1, moving-root caps
+PASS [8] T2551/T2743/T2923 constants, slice joins, multiple sines, tree IDs
+PASS [9] census counts (4766/12486), dispatch, raw stream leaf counts, and recorded logs cross-checked
+PASS [10] all 12 negative / mutation controls caught (M1..M12)
+ALL L12b CHECKS PASSED (zero floats, 12/12 mutations caught, elapsed=11702 ms)

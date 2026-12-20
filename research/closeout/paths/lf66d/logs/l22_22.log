@@ -1,0 +1,4 @@
+# replay: cd /tmp && python3 -IB $D/cov5.py l22_22   (D=research/closeout/paths/lf66d)
+cov5 l22_22 corr True absw True box [('0', '9/10'), ('350877/500000', '1'), ('0', '9/10'), ('350877/500000', '1'), ('0', '1')] max 20000000
+cov5 l22_22 corr True PASS nodes 15295 leaves {'volume': 4925, 'plane_B': 971, 'plane_A': 877, 'rot_B': 382, 'rot_A': 493} sum 7648 corr-uses {'own': 6688} min gap 0.0009459755619900534 time 63.9
+rc=0

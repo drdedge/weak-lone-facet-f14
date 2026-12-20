@@ -1,0 +1,5 @@
+e28high_scos_angle | PASS | nodes 583 | rad 116 mom 176 | min_N/M 8.00005737 | min_gap 9.311e-4 | 3.028s
+e28high_scos_circle | PASS | nodes 595 | rad 123 mom 175 | min_N/M 8.00287643 | min_gap 3.393e-2 | 2.764s
+e28high_srat_angle | PASS | nodes 283 | rad 55 mom 87 | min_N/M 8.00070328 | min_gap 8.914e-3 | 0.272s
+e28high_srat_circle | PASS | nodes 293 | rad 55 mom 92 | min_N/M 8.00700364 | min_gap 7.321e-2 | 0.098s
+rc=0

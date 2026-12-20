@@ -1,0 +1,16 @@
+rust66_s66p_tail cmd=c27up_g0a_tri2 threads=12
+  [c27up_g0a_tri2] started 235 shards on 12 threads (max_nodes=8000000000)
+  [c27up_g0a_tri2] 5.1s | nodes 42474 | leaves 21185 | q~87 | 8409 n/s
+  [c27up_g0a_tri2] 10.1s | nodes 86762 | leaves 43352 | q~12 | 8620 n/s
+  [c27up_g0a_tri2] 15.1s | nodes 134634 | leaves 67287 | q~25 | 8923 n/s
+  [c27up_g0a_tri2] 20.1s | nodes 174570 | leaves 87220 | q~85 | 8682 n/s
+  [c27up_g0a_tri2] 25.1s | nodes 212458 | leaves 106187 | q~44 | 8458 n/s
+  [c27up_g0a_tri2] 30.2s | nodes 250346 | leaves 125104 | q~97 | 8303 n/s
+  [c27up_g0a_tri2] 35.2s | nodes 282602 | leaves 141240 | q~80 | 8038 n/s
+  [c27up_g0a_tri2] 40.2s | nodes 312042 | leaves 155950 | q~97 | 7761 n/s
+  [c27up_g0a_tri2] 45.2s | nodes 341994 | leaves 170937 | q~88 | 7561 n/s
+  [c27up_g0a_tri2] 50.2s | nodes 371434 | leaves 185660 | q~78 | 7393 n/s
+  [c27up_g0a_tri2] 55.3s | nodes 399850 | leaves 199853 | q~96 | 7235 n/s
+  [c27up_g0a_tri2] 60.3s | nodes 429802 | leaves 214834 | q~83 | 7128 n/s
+  [c27up_g0a_tri2] 65.4s | nodes 462058 | leaves 230959 | q~85 | 7069 n/s
+  [c27up_g0a_tri2] 70.4s | nodes 488426 | leaves 244154 | q~82 | 6940 n/s

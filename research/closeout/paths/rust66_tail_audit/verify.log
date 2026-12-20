@@ -1,0 +1,5 @@
+[PASS] 1/4 U256 & signed outward rounding checks
+[PASS] 2/4 tpk5 Fifth tables, G_k, exact 3D chains, linearization checks
+[PASS] 3/4 Box enclosures, closed-endpoint gamma tilings, c26up_g0 hole coords
+[PASS] 4/4 Linux log verdicts, tree invariants, cross-OS bit-for-bit vs GCP
+ALL CHECKS PASSED (zero floats used)

@@ -1,0 +1,4 @@
+# replay: cd /tmp && python3 -IB $D/fpcheck.py 3000 1 --bad ynum   (D=research/closeout/paths/lf66d)
+fpcheck N 3000 seed 1 fp bad ynum boxes 3000 with correction 1102 violations 214
+first violation ('inside first pole', 0.42357294725198574, 0.8443565382766219, 1.0, False, (1.0, 1.2378213546944608), (0.39501444280746956, 0.4885516521828115, 0.014395596076682067))
+rc=0

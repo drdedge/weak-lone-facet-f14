@@ -1,0 +1,2 @@
+# not run here: cd /tmp && python3 -IB $D/cov6.py both9   (D=research/closeout/paths/lf66d)
+rc=SKIPPED: covered by  abbd86de

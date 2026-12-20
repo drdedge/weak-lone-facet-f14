@@ -1,0 +1,9 @@
+CTL z41prefix_short_080 (expected FAIL, got FAIL [OK])
+CTL info z41short_drop_phi ok=false nodes=201
+CTL z41meridian_d2_010_015 (expected FAIL, got FAIL [OK])
+CTL h42radius_u2_060 (expected FAIL, got FAIL [OK])
+CTL z41ko_L2S2_s020_025 (expected FAIL, got FAIL [OK])
+unresolved b=[-13743895348,3435973836] a=[872737354546,887855639428] z=[5497558139,10995116278] scale=1099511627776
+CTL h42chord_budget_50 (expected FAIL, got FAIL [OK])
+CONTROLS SUMMARY all_ok=true
+exit_code=0 wall_s=6

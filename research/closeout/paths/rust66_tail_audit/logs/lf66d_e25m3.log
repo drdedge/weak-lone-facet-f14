@@ -1,0 +1,2 @@
+cov3 e25m3 corr True absw True box [('-1', '1'), ('350877/500000', '4/5'), ('-1', '1'), ('350877/500000', '1'), ('-1', '1')] max 20000000
+cov3 e25m3 corr True PASS nodes 23331 leaves {'turn_other': 706, 'turn_marked': 48, 'plane_other': 6838, 'plane_marked': 3832, 'axial': 242} sum 11666 corr-uses {'own': 114926, 'oth': 6048} min gap 0.0006992055341470405 time 81.8

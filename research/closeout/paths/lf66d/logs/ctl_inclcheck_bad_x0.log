@@ -1,0 +1,4 @@
+# replay: cd /tmp && python3 -IB $D/inclcheck.py 4000 1 --bad x0   (D=research/closeout/paths/lf66d)
+inclcheck N 4000 seed 1 B 6499/5000 A 61/100 bad x0 with triangle 1032 violations 5172
+first violation (0.5491906159479275, 0.8176957541848034, -0.578340165564891, 0.42, (0.6716319769758858, 1.0046595503166986), (0.8477143382737421, 0.21902379821474674, 0.5327622162339773))
+rc=0

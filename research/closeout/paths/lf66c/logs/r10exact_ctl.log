@@ -1,0 +1,19 @@
+PASS c26four numerator (1+13/sqrt269)37/(2 sqrt(269*26)) < .397  [value <= 0.396550]
+PASS c26four 4(.83)^3-3(.83) < -1/sqrt26  (so C3(tau) > .83^3)
+PASS c26four ratio .397/.83^3 < 40/57
+PASS c26four paper constants sqrt269 > 16.4, sqrt26 > 5.099
+PASS c27four (x,y,z)=(1.3,-.064,.8551): T3(z) < y/h
+PASS c27four (x,y,z)=(1.3,-.064,.8551): (1+x/g)(1+xy) < 1.6 g h z^3
+PASS c27four z >= 1/2 (T3 increasing on [1/2,1])
+PASS c27four (x,y,z)=(1.4,-.010,.86317): T3(z) < y/h
+FAIL c27four (x,y,z)=(1.4,-.010,.86317): (1+x/g)(1+xy) < 1.6 g h z^3
+PASS c27four z >= 1/2 (T3 increasing on [1/2,1])
+PASS e23bound 40/57 > .701754
+PASS e23bound early ball: (1+u)/(2u) at u=.93 equals 193/186
+PASS e23bound turn rule sqrt(1-.93^2) <= .3676
+PASS c17baseline 833334/10^6 > 5/6
+PASS a27 second cosine for b2 in [.10,1.4]: [0.099504, 0.813733] inside our [.09,.82]
+PASS a27 third cosine for b3 in [-.02,1.30]: [-0.019996, 0.792624] inside our [-.021,.80]
+PASS a27 ball factor (1+sqrt74/7)/2 <= 1.12
+r10exact control SOME FAIL
+rc=0

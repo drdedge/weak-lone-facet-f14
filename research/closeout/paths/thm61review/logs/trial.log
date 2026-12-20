@@ -1,0 +1,20 @@
+cmd: research/closeout/paths/thm61review/rv_trial.py 5 60
+PASS  T1 (6.10) by definition == (6.11); max rel. diff 6.66e-31
+PASS  T2 cell/edge form == (6.11); max rel. diff 6.0e-41; min jump 0.0077366
+PASS  T3 ordering lemma: min over permutations of L(sorted) - Lambda(perm) = 0.0
+PASS  T4a monotone order: lowering f never raised L (60 cases)
+      (reversed band order, g = min(f, extra row): Lambda rose in 0 of 56 cases)
+      d Lambda / d eps for g = f - eps*tent(width 1/10), monotone order: -6.0804788
+      d Lambda / d eps for g = f - eps*tent(width 1/100), monotone order: -4.5879976
+      d Lambda / d eps for g = f - eps*tent(width 1/1000), monotone order: -4.4387495
+      d Lambda / d eps for g = f - eps*tent(width 1/10), reversed order: 1.2981668
+      d Lambda / d eps for g = f - eps*tent(width 1/100), reversed order: 3.3290896
+      d Lambda / d eps for g = f - eps*tent(width 1/1000), reversed order: 3.5321819
+PASS  T4b fibre-monotone order: a pointwise lower bound lowers L (all widths)
+PASS  T4b NON-monotone order: a pointwise lower bound g <= f RAISES Lambda (thin tents) -- the caution after Prop. 5.2 is needed
+      exact int 24 t f = -17/2 ; vertex-nodal rule = -12 ; midpoint-evaluated rule = -8
+PASS  T5 vertex-nodal rule <= exact integral < midpoint-evaluated rule
+PASS  T5 Simpson with f at the midpoint overestimates a concave tent: 2/3 > 1/2 >= 0
+PASS  T6 path identity (Lemma 6.2 step 3), exact, 300 random step paths
+ALL PASS
+rc=0

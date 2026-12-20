@@ -1,0 +1,7 @@
+R1 scale nodes 9 min slack 4.46425935239681e-09
+R2 first-pole row: endpoints t = 0, 2.32 checked
+R4 third-pole chords: intervals 1456 min Bernstein coeff None
+R5 fifth-pole non-reference at y >= .645: leaf intervals 9
+Rcap reference height 1.08 at t = 1.20: endpoint tests 16 min gap -0.11699655247904568
+FAILS 1474 [('R2', Fraction(0, 1)), ('R2', Fraction(58, 25)), ('R4', 0, 0, 1000), ('R4', 0, 0, 1050), ('R4', 0, 0, 1100), ('R4', 0, 0, 1150), ('R4', 0, 0, 1200), ('R4', 0, 0, 1250)]
+FAIL

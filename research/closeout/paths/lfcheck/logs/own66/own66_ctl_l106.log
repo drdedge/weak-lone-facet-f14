@@ -1,0 +1,93 @@
+====================================================================================================
+kkt57 6+6 I   M = 7.8637927  N = 53.5824732
+  arm L: m 3.9129352 >= M_arm 3.9318964 False;  b-bound 26.8514403 <= N_arm 26.7285635 False
+  arm S: m 3.9129352 >= M_arm 3.9318964 False;  b-bound 26.8514403 <= N_arm 26.7285635 False
+  sums: m 7.8258705 >= M False;  b 53.7028806 <= N False
+  lambda -0.000000 arm L: x4 = 0.27410, y5 = 0.80189 (grid); pole 6 on this end, slope -1.698303; pole-6 rows: chords 5,6
+  lambda -0.000000 arm S: x4 = 0.27410, y5 = 0.80189 (grid); pole 6 on this end, slope -1.698303; pole-6 rows: chords 5,6
+    targets: N+ 63.3121893  L+(plan 1) in [60.705412453, 60.705412453]   N- 63.3121893  L-(plan 1) in [60.705412453, 60.705412453]
+    score with the body's exact values and the archive's trials: +0.193013
+    cross-check sign +1: archive quadrature of plan 1 on the true rows 60.651496000 <= L_exact 60.705412453 True (gap 5.392e-02; 0 near-parallel rows left out)
+    cross-check sign -1: archive quadrature of plan 1 on the true rows 60.651496000 <= L_exact 60.705412453 True (gap 5.392e-02; 0 near-parallel rows left out)
+    L [swap, j=1, pole-5 bit 1, chords 5,6] + S [id, j=1, pole-5 bit 1, chords 5,6]: n+ 65.157511 l+ 66.240428 n- 65.157511 l- 66.240428 | slack -2.915e-02 -9.118e-02 -2.915e-02 -9.118e-02 | INVALID | record score -0.324657
+    own-entry pairs: 0 PASS, 1 INVALID of 1; tightest relative slack -9.1178e-02
+  lambda +0.000000 arm L: x4 = 0.27410, y5 = 0.80189 (grid); pole 6 on this end, slope -1.698303; pole-6 rows: chords 5,6
+  lambda +0.000000 arm S: x4 = 0.27410, y5 = 0.80189 (grid); pole 6 on this end, slope -1.698303; pole-6 rows: chords 5,6
+    targets: N+ 63.3121893  L+(plan 1) in [60.705412453, 60.705412453]   N- 63.3121893  L-(plan 1) in [60.705412453, 60.705412453]
+    score with the body's exact values and the archive's trials: +0.193013
+    cross-check sign +1: archive quadrature of plan 1 on the true rows 60.651496000 <= L_exact 60.705412453 True (gap 5.392e-02; 0 near-parallel rows left out)
+    cross-check sign -1: archive quadrature of plan 1 on the true rows 60.651496000 <= L_exact 60.705412453 True (gap 5.392e-02; 0 near-parallel rows left out)
+    L [swap, j=1, pole-5 bit 1, chords 5,6] + S [id, j=1, pole-5 bit 1, chords 5,6]: n+ 65.157511 l+ 66.240428 n- 65.157511 l- 66.240428 | slack -2.915e-02 -9.118e-02 -2.915e-02 -9.118e-02 | INVALID | record score -0.324657
+    own-entry pairs: 0 PASS, 1 INVALID of 1; tightest relative slack -9.1178e-02
+  VERDICT record INVALID on this body: m FAIL, b FAIL, own entries (n, l) FAIL
+  (9 s)
+====================================================================================================
+kkt57 6+6 II   M = 7.8559883  N = 53.0125699
+  arm L: m 3.8920595 >= M_arm 3.9189626 False;  b-bound 26.7013702 <= N_arm 26.2863204 False
+  arm S: m 3.9111292 >= M_arm 3.9370257 False;  b-bound 26.8526254 <= N_arm 26.6039921 False
+  sums: m 7.8031887 >= M False;  b 53.5539955 <= N False
+  lambda -0.002923 arm L: x4 = 0.26222, y5 = 0.78594 (grid); pole 6 on this end, slope -1.607250; pole-6 rows: chords 4,5
+  lambda -0.002923 arm S: x4 = 0.27801, y5 = 0.80860 (grid); pole 6 on this end, slope -1.712400; pole-6 rows: chords 5,6
+    targets: N+ 62.6599425  L+(plan 1) in [60.038021812, 60.038021812]   N- 64.2314239  L-(plan 1) in [60.664396478, 60.664396478]
+    score with the body's exact values and the archive's trials: +0.217503
+    cross-check sign +1: archive quadrature of plan 1 on the true rows 59.988332500 <= L_exact 60.038021812 True (gap 4.969e-02; 0 near-parallel rows left out)
+    cross-check sign -1: archive quadrature of plan 1 on the true rows 60.635082200 <= L_exact 60.664396478 True (gap 2.931e-02; 0 near-parallel rows left out)
+    L [id, j=1, pole-5 bit 1, chords 4,5] + S [swap, j=1, pole-5 bit 1, chords 5,6]: n+ 65.172167 l+ 66.047885 n- 64.901566 l- 66.154922 | slack -4.009e-02 -1.001e-01 -1.043e-02 -9.051e-02 | INVALID | record score -0.329798
+    own-entry pairs: 0 PASS, 1 INVALID of 1; tightest relative slack -1.0010e-01
+  lambda -0.002923 arm L: x4 = 0.26222, y5 = 0.78594 (grid); pole 6 on this end, slope -1.607250; pole-6 rows: chords 4,5
+  lambda -0.002923 arm S: x4 = 0.27801, y5 = 0.80860 (grid); pole 6 on this end, slope -1.712400; pole-6 rows: chords 5,6
+    targets: N+ 62.6599425  L+(plan 1) in [60.038021812, 60.038021812]   N- 64.2314239  L-(plan 1) in [60.664396478, 60.664396478]
+    score with the body's exact values and the archive's trials: +0.217503
+    cross-check sign +1: archive quadrature of plan 1 on the true rows 59.988332500 <= L_exact 60.038021812 True (gap 4.969e-02; 0 near-parallel rows left out)
+    cross-check sign -1: archive quadrature of plan 1 on the true rows 60.635082200 <= L_exact 60.664396478 True (gap 2.931e-02; 0 near-parallel rows left out)
+    L [id, j=1, pole-5 bit 1, chords 4,5] + S [swap, j=1, pole-5 bit 1, chords 5,6]: n+ 65.172167 l+ 66.047885 n- 64.901566 l- 66.154922 | slack -4.009e-02 -1.001e-01 -1.043e-02 -9.051e-02 | INVALID | record score -0.329798
+    own-entry pairs: 0 PASS, 1 INVALID of 1; tightest relative slack -1.0010e-01
+  VERDICT record INVALID on this body: m FAIL, b FAIL, own entries (n, l) FAIL
+  (5 s)
+====================================================================================================
+Bprime 6+6 I   M = 7.9172079  N = 56.9441322
+  arm L: m 3.9940376 >= M_arm 3.9586039 True;  b-bound 27.3773587 <= N_arm 28.4716657 True
+  arm S: m 3.9940376 >= M_arm 3.9586039 True;  b-bound 27.3773587 <= N_arm 28.4716657 True
+  sums: m 7.9880751 >= M True;  b 54.7547174 <= N True
+  lambda -0.000000 arm L: x4 = 0.27410, y5 = 0.80189 (grid); pole 6 on this end, slope -1.698303; pole-6 rows: chords 5,6
+  lambda -0.000000 arm S: x4 = 0.27410, y5 = 0.80189 (grid); pole 6 on this end, slope -1.698303; pole-6 rows: chords 5,6
+    targets: N+ 67.1349580  L+(plan 1) in [64.394517063, 64.394517063]   N- 67.1349580  L-(plan 1) in [64.394517063, 64.394517063]
+    score with the body's exact values and the archive's trials: -0.123236
+    cross-check sign +1: archive quadrature of plan 1 on the true rows 64.325134000 <= L_exact 64.394517063 True (gap 6.938e-02; 0 near-parallel rows left out)
+    cross-check sign -1: archive quadrature of plan 1 on the true rows 64.325134000 <= L_exact 64.394517063 True (gap 6.938e-02; 0 near-parallel rows left out)
+    L [swap, j=1, pole-5 bit 1, chords 5,6] + S [id, j=1, pole-5 bit 1, chords 5,6]: n+ 66.584495 l+ 67.657305 n- 66.584495 l- 67.657305 | slack +8.199e-03 -5.067e-02 +8.199e-03 -5.067e-02 | INVALID | record score -0.328883
+    own-entry pairs: 0 PASS, 1 INVALID of 1; tightest relative slack -5.0669e-02
+  lambda +0.000000 arm L: x4 = 0.27410, y5 = 0.80189 (grid); pole 6 on this end, slope -1.698303; pole-6 rows: chords 5,6
+  lambda +0.000000 arm S: x4 = 0.27410, y5 = 0.80189 (grid); pole 6 on this end, slope -1.698303; pole-6 rows: chords 5,6
+    targets: N+ 67.1349580  L+(plan 1) in [64.394517063, 64.394517063]   N- 67.1349580  L-(plan 1) in [64.394517063, 64.394517063]
+    score with the body's exact values and the archive's trials: -0.123236
+    cross-check sign +1: archive quadrature of plan 1 on the true rows 64.325134000 <= L_exact 64.394517063 True (gap 6.938e-02; 0 near-parallel rows left out)
+    cross-check sign -1: archive quadrature of plan 1 on the true rows 64.325134000 <= L_exact 64.394517063 True (gap 6.938e-02; 0 near-parallel rows left out)
+    L [swap, j=1, pole-5 bit 1, chords 5,6] + S [id, j=1, pole-5 bit 1, chords 5,6]: n+ 66.584495 l+ 67.657305 n- 66.584495 l- 67.657305 | slack +8.199e-03 -5.067e-02 +8.199e-03 -5.067e-02 | INVALID | record score -0.328883
+    own-entry pairs: 0 PASS, 1 INVALID of 1; tightest relative slack -5.0669e-02
+  VERDICT record INVALID on this body: m ok, b ok, own entries (n, l) FAIL
+  (0 s)
+====================================================================================================
+Bprime 6+6 II   M = 7.9167461  N = 56.8184378
+  arm L: m 3.9839973 >= M_arm 3.9494218 True;  b-bound 27.2981612 <= N_arm 28.2243030 True
+  arm S: m 4.0035784 >= M_arm 3.9673243 True;  b-bound 27.4515129 <= N_arm 28.5938354 True
+  sums: m 7.9875757 >= M True;  b 54.7496741 <= N True
+  lambda -0.002991 arm L: x4 = 0.26222, y5 = 0.78594 (grid); pole 6 on this end, slope -1.607250; pole-6 rows: chords 4,5
+  lambda -0.002991 arm S: x4 = 0.27801, y5 = 0.80860 (grid); pole 6 on this end, slope -1.712400; pole-6 rows: chords 5,6
+    targets: N+ 66.9772051  L+(plan 1) in [64.206498053, 64.206498053]   N- 68.6944549  L-(plan 1) in [65.002659027, 65.002659027]
+    score with the body's exact values and the archive's trials: -0.147680
+    cross-check sign +1: archive quadrature of plan 1 on the true rows 64.135898500 <= L_exact 64.206498053 True (gap 7.060e-02; 0 near-parallel rows left out)
+    cross-check sign -1: archive quadrature of plan 1 on the true rows 64.975233700 <= L_exact 65.002659027 True (gap 2.743e-02; 0 near-parallel rows left out)
+    L [id, j=1, pole-5 bit 1, chords 4,5] + S [swap, j=1, pole-5 bit 1, chords 5,6]: n+ 66.793180 l+ 67.657995 n- 66.494027 l- 67.743898 | slack +2.748e-03 -5.376e-02 +3.203e-02 -4.217e-02 | INVALID | record score -0.333421
+    own-entry pairs: 0 PASS, 1 INVALID of 1; tightest relative slack -5.3756e-02
+  lambda -0.002991 arm L: x4 = 0.26222, y5 = 0.78594 (grid); pole 6 on this end, slope -1.607250; pole-6 rows: chords 4,5
+  lambda -0.002991 arm S: x4 = 0.27801, y5 = 0.80860 (grid); pole 6 on this end, slope -1.712400; pole-6 rows: chords 5,6
+    targets: N+ 66.9772051  L+(plan 1) in [64.206498053, 64.206498053]   N- 68.6944549  L-(plan 1) in [65.002659027, 65.002659027]
+    score with the body's exact values and the archive's trials: -0.147680
+    cross-check sign +1: archive quadrature of plan 1 on the true rows 64.135898500 <= L_exact 64.206498053 True (gap 7.060e-02; 0 near-parallel rows left out)
+    cross-check sign -1: archive quadrature of plan 1 on the true rows 64.975233700 <= L_exact 65.002659027 True (gap 2.743e-02; 0 near-parallel rows left out)
+    L [id, j=1, pole-5 bit 1, chords 4,5] + S [swap, j=1, pole-5 bit 1, chords 5,6]: n+ 66.793180 l+ 67.657995 n- 66.494027 l- 67.743898 | slack +2.748e-03 -5.376e-02 +3.203e-02 -4.217e-02 | INVALID | record score -0.333421
+    own-entry pairs: 0 PASS, 1 INVALID of 1; tightest relative slack -5.3756e-02
+  VERDICT record INVALID on this body: m ok, b ok, own entries (n, l) FAIL
+  (0 s)
+wrote own66_ctl_l106.json; total 14 s

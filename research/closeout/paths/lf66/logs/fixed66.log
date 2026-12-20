@@ -1,0 +1,7 @@
+R1 scale nodes 19 min slack 1.1765459848928829e-07
+R2 first-pole row 1.99+.70t: endpoints checked
+R3 opposite row 2.04-.10t: tests 72 min slack 0.0014625595888108234
+R4 third-pole chords: leaves 3276 subdivisions 0 min Bernstein coeff 9.444547450936569e-05
+R5 fifth-pole non-reference at y>=.52: b=.10,1 tested
+FAILS 0 []
+PASS

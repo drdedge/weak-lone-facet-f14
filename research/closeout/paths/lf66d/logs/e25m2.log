@@ -1,0 +1,18 @@
+# replay: cd /tmp && python3 -IB $D/cov3.py e25m2   (D=research/closeout/paths/lf66d)
+cov3 e25m2 corr True absw True box [('-1', '1'), ('350877/500000', '4/5'), ('1/10', '93/100'), ('4/5', '1'), ('-1', '1')] max 20000000
+  progress 200000 15 272 s
+  progress 400000 13 540 s
+  progress 800000 17 1081 s
+  progress 900000 19 1218 s
+  progress 1000000 15 1362 s
+  progress 1100000 15 1496 s
+  progress 1200000 19 1630 s
+  progress 1400000 17 1906 s
+  progress 1700000 17 2317 s
+  progress 2100000 17 2869 s
+  progress 2300000 17 3147 s
+  progress 2600000 13 3564 s
+  progress 2700000 15 3690 s
+  progress 3000000 11 4128 s
+cov3 e25m2 corr True PASS nodes 3350359 leaves {'turn_marked': 112, 'plane_marked': 110096, 'plane_other': 1564972} sum 1675180 corr-uses {'own': 34412774, 'oth': 18854335} min gap 1.01509976957459e-06 time 4602.4
+rc=0

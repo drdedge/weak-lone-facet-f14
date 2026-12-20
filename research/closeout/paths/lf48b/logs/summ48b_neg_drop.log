@@ -1,0 +1,16 @@
+{"files": 67, "replayed": 67, "missing": [], "not_equal": [], "stages": 270, "corners": 327600, "exact_nonneg": 0, "worst_exact": -591485, "worst_exact_float": -5.379524736781605e-07, "worst_at": ["h44outside_40_3.json", 0, {"exact": -591485, "exact_float": -5.379524736781605e-07, "at": [-1, 7, 9, 1], "loc": [2357, 10, 37, 6, 3, 4]}]}
+Traceback (most recent call last):
+  File "research/closeout/paths/lf48b/summ48b.py", line 165, in <module>
+    main()
+    ~~~~^^
+  File "research/closeout/paths/lf48b/summ48b.py", line 151, in main
+    hside(z, arm)
+    ~~~~~^^^^^^^^
+  File "research/closeout/paths/lf48b/summ48b.py", line 94, in hside
+    hrow(z, 'H32.mid', [(f'h44sweep_{z}_{l}_{r}.json', False) for l, r in [(0, 12), (12, 16)]], e, 210)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "research/closeout/paths/lf48b/summ48b.py", line 88, in hrow
+    assert set(pending) == expected and not any(pending.values()), (z, lab, expected - set(pending))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (0, 'H32.mid', {(0, 12, 22, 25)})
+rc=1

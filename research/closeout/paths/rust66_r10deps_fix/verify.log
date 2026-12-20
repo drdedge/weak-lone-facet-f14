@@ -1,0 +1,40 @@
+[OK] Fix 1a (l22quarter td^2 factor): exact t_den_lo verified; buggy td*m_lo is 100x too large.
+[OK] Fix 1b (l22quarter signed own_py): mulu rounds toward +inf for py < 0; muld is unsound.
+[OK] Fix 1c (l22quarter arc.c1 < 0): m_hi strictly lower-bounds 1 - t*c1/m; m_lo overestimates.
+[OK] Fix 2a/2b (e17prefix cot_max & sin(t_j)): fixed refuses witness box; buggy falsely closes.
+[OK] Fix 2c (e17prefix alpha): alpha_lo < 0.55 < alpha_hi & 3*C_3(pi-alpha_lo-delta) < cos(delta).
+[OK] Fix 3 (c18proof & inclined_plane_test div_ceil(..., 2)): exact ceiling verified vs truncating / 2.
+[OK] Fix 4 (Stage 2 turn_exceeds, cos_delta_hi, cos_sum_lo, c17 cut at u=0.85): exact verified.
+[OK] internal negative control rejected as expected: l22_missing_td
+[OK] internal negative control rejected as expected: l22_muld_neg_py
+[OK] internal negative control rejected as expected: l22_c1_neg_m_lo
+[OK] internal negative control rejected as expected: e17_cot_buggy_smin
+[OK] internal negative control rejected as expected: e17_st0_neg_ray
+[OK] internal negative control rejected as expected: c18_trunc_div2
+[OK] internal negative control rejected as expected: l22_cos_sum_s_lo
+[OK] internal negative control rejected as expected: l22_omit_zero_guard
+[OK] internal negative control rejected as expected: l22_32step_slack
+[OK] log verified: c18proof_ctl.log
+[OK] log verified: c18proof_m10_s0_768.log
+[OK] log verified: c18proof_m10_s768_896.log
+[OK] log verified: c18proof_m10_s896_1024.log
+[OK] log verified: c18proof_m11_s0_512.log
+[OK] log verified: c18proof_m11_s512_768.log
+[OK] log verified: c18proof_m11_s768_896.log
+[OK] log verified: c18proof_m11_s896_1024.log
+[OK] log verified: c18proof_m12.log
+[OK] log verified: c18proof_m9.log
+[OK] log verified: e17prefix.log
+[OK] log verified: l22quarter_22.log
+[OK] log verified: l22quarter_32_s0_896.log
+[OK] sub-shard log verified (16/16 subs, nodes=703637, leaves=351819): l22quarter_32_s1011_1012.log
+[OK] partial log verified (63/64 shards ok=true): l22quarter_32_s896_960.log
+[OK] sub-shard log verified (16/16 subs, nodes=841605, leaves=420803): l22quarter_32_s951_952.log
+[OK] partial log verified (63/64 shards ok=true): l22quarter_32_s960_1024.log
+[OK] log verified: l22quarter_33.log
+[OK] log verified: l22quarter_ctl.log
+[OK] log verified: selftest.log
+[OK] l22quarter_32 full 0..1024 shard coverage verified (1024/1024 PASS).
+[OK] c18proof_m10_32 full 0..1024 shard union: nodes=3497135, leaves=1748568 (nodes+1 == 2*leaves).
+[OK] c18proof_m11_23 full 0..1024 shard union: nodes=4295021, leaves=2147511 (nodes+1 == 2*leaves).
+ALL_VERIFY_FIXES_CHECKS: PASS

@@ -1,0 +1,11 @@
+records 741
+n reproduced 741
+Pareto count reproduced 741
+g reproduced 741
+sc reproduced 741
+worst entry reproduced 741
+exact-score argmax = archive argmax 741
+Phi_hi < 0 741 of 741
+largest exact upper bound Phi_hi -0.0002572829645269986 at (230, 100, 1255) stored g+sc -2568
+largest stored g+sc -2568 at (230, 100, 1255) Phi_hi -0.0002572829645269986
+Phi_hi - (g+sc)/1e7: min -6.672e-07 max -1.087e-07 (exact bound is below the integer one)

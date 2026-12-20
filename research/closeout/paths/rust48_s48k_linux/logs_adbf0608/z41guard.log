@@ -1,0 +1,10 @@
+ko_control tie true
+ko_control p_zero true
+ko_control u_zero true
+ko_control signed_eps true
+ko_control cube_unit true
+ko_control star true
+ko_control missing_mode true
+ko_control missing_extension true
+ko_control ledger_gap true
+{"case":"z41guard","ok":true,"detail":"S3@-0.10:PASS,S3@-0.076:PASS,L3@-0.313:PASS,H_bounds:PASS"}

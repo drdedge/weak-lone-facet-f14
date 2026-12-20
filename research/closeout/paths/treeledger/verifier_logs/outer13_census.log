@@ -1,0 +1,6 @@
+Closed angle intervals [11, 17, 37, 84, 21, 19, 10] 199
+Traceback (most recent call last):
+  File "research/monostable-9-through-13/f11-discovery/outer13/census.py", line 69, in <module>
+    list(census(*sys.argv[1:]))
+         ~~~~~~^^^^^^^^^^^^^^^
+TypeError: census() missing 2 required positional arguments: 'frontier' and 'geometry'

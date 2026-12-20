@@ -1,0 +1,9 @@
+  progress 150000 9 206 s
+  progress 250000 9 317 s
+  progress 350000 13 434 s
+  progress 400000 11 488 s
+  progress 450000 9 529 s
+  progress 600000 9 668 s
+  progress 750000 11 814 s
+c17base mode 0 cap 416667/500000 N 24 ext 40 main PASS nodes 756203 leaves {'axial': 10758, 'plane_p': 281330, 'plane_q': 86014} sum 378102 min gap 5.061456249677576e-06 time 818.9
+rc=0

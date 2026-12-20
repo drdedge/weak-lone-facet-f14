@@ -1,0 +1,23 @@
+# /tmp$ OMP_NUM_THREADS=1 python3 -IB <thm61>/t61_planar.py 1 3000 8
+random polygons: 3000 (polygon, slope) cases, exact; violations: 0
+  min VL2    = 0.000000e+00   (rand0)
+  min VR     = 0.000000e+00   (rand0)
+  min l63    = 7.206539e-05   (rand450)
+  min pk     = 0.000000e+00   (rand0)
+  min qA     = 0.000000e+00   (rand0)
+  min vc     = 0.000000e+00   (rand3)
+  min vcU    = 0.000000e+00   (rand3)
+triangles through a vertex direction (A = 2 exactly):
+   A = 2  S+ + S- + G(A) = 0  (G = 0)
+   A = 6/5  S+ + S- + G(A) = 52441/24300  (G = 52441/24300)
+   A = 13/7  S+ + S- + G(A) = 17236827/946054564  (G = 17236827/946054564)
+adversarial (1+1)-ES on vertices, minimising the relative slack (S+ + S- + G(A))/G(A) within each A band
+(0 = the bound G is attained, < 0 = violation); exact re-check of the best polygon:
+   A in [0.50, 1.00]: min relative slack 0.891331: S+ + S- + G(A) = 6.047402e+00 at A = 0.999146, G(A) = 6.784687e+00, 4 vertices; other margins min 0.000e+00; exact sign OK
+   A in [1.00, 1.40]: min relative slack 0.640420: S+ + S- + G(A) = 4.606647e-01 at A = 1.399460, G(A) = 7.193169e-01, 4 vertices; other margins min 0.000e+00; exact sign OK
+   A in [1.40, 1.70]: min relative slack 0.350539: S+ + S- + G(A) = 3.544913e-02 at A = 1.699716, G(A) = 1.011276e-01, 4 vertices; other margins min 0.000e+00; exact sign OK
+   A in [1.70, 1.90]: min relative slack 0.239656: S+ + S- + G(A) = 2.104706e-03 at A = 1.898158, G(A) = 8.782202e-03, 4 vertices; other margins min 0.000e+00; exact sign OK
+   A in [1.90, 1.98]: min relative slack 0.036551: S+ + S- + G(A) = 1.548904e-05 at A = 1.976545, G(A) = 4.237640e-04, 4 vertices; other margins min 0.000e+00; exact sign OK
+   A in [1.98, 2.00]: min relative slack 0.405009: S+ + S- + G(A) = 1.903592e-05 at A = 1.992119, G(A) = 4.700124e-05, 4 vertices; other margins min 0.000e+00; exact sign OK
+TOTAL violations: 0
+rc=0

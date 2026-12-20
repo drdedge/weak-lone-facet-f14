@@ -1,0 +1,2 @@
+# not run here: cd /tmp && python3 -IB $D/cov6.py ang3 --set 3 0 9/10 --minw 1/1000 --max 600000   (D=research/closeout/paths/lf66d)
+rc=SKIPPED: cov6 not used for credit (c17 covers by )

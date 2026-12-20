@@ -1,0 +1,5 @@
+rust66_s66u_fix (ArmTree pairing) | mode=ctl-fail-exit | threads=4 | S=2^40
+ctl_fail_exit | FAIL | cells 4/8 | nodes 50011 | moment 24975 | infeas 0 | min_ratio 1000001349 | csum 7b60707655c76fe6 | 115.360s
+  unresolved: s=[0.05000,0.05039] Bp=[1.20000,1.20078] Bm=[1.20000,1.20078] Q=[1.50000,1.95800] R=[1.00000,1.55000]
+OVERALL: FAIL
+ctl-fail-exit rc=1

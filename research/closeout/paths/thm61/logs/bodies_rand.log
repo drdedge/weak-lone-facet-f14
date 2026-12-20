@@ -1,0 +1,40 @@
+# /tmp$ OMP_NUM_THREADS=1 <venv-python> -IB <thm61>/t61_bodies.py rand 11 12 <thm61>/logs/bodies_rand.jsonl
+rand 0 0 9 band=1.084e-01 ctl_refonly_pos=-7.635e-01 ctl_unassigned_all=-5.794e-02 kap=1.085e-01 l62=6.764e-03 l63=1.086e+01 ord=0.000e+00 phi=1.781e+01 pos=9.563e-02 pre=7.826e-03 vc=2.303e-01 vcU=7.471e-01
+rand 0 1 9 band=9.070e-03 ctl_refonly_pos=1.037e+00 ctl_unassigned_all=-2.356e-01 l62=3.216e-03 l63=2.939e+01 ord=0.000e+00 phi=3.727e+01 pos=1.243e+00 pre=5.305e-03 vc=1.647e+00 vcU=1.669e+01
+rand 1 0 10 band=2.018e-01 ctl_refonly_pos=-1.093e+00 ctl_unassigned_all=-3.342e-02 l62=2.755e-01 l63=4.266e+00 ord=0.000e+00 phi=8.943e+00 pos=5.830e-01 pre=1.907e-01 vc=3.408e+00 vcU=5.643e+00
+rand 1 1 10 band=1.696e-01 ctl_refonly_pos=1.302e+00 ctl_unassigned_all=3.987e-02 l62=1.538e-01 l63=6.843e+00 ord=0.000e+00 phi=1.273e+01 pos=1.302e+00 pre=1.311e-01 vc=1.897e+00 vcU=1.684e+01
+rand 2 0 9 band=3.275e-02 ctl_refonly_pos=1.550e+00 ctl_unassigned_all=3.275e-02 l62=4.725e-02 l63=3.674e+00 ord=0.000e+00 phi=1.041e+01 pos=2.057e+00 pre=3.275e-02 vc=2.611e+00 vcU=8.933e+00
+rand 2 1 9 band=1.773e-01 ctl_refonly_pos=9.919e-02 ctl_unassigned_all=8.180e-04 l62=1.997e-01 l63=4.797e+00 ord=0.000e+00 phi=9.659e+00 pos=1.529e+00 pre=1.334e-01 vc=4.682e+00 vcU=9.142e+00
+rand 3 0 12 band=2.699e-01 ctl_refonly_pos=7.536e-01 ctl_unassigned_all=1.757e-01 kap=2.649e-01 l62=5.228e-01 l63=3.974e+00 ord=0.000e+00 phi=1.040e+01 pos=1.268e+00 pre=2.677e-01 vc=7.948e+00 vcU=8.494e+00
+rand 3 1 12 band=1.187e-01 ctl_refonly_pos=1.169e+00 ctl_unassigned_all=7.392e-02 l62=1.434e-01 l63=6.452e+00 ord=0.000e+00 phi=1.335e+01 pos=2.577e+00 pre=1.091e-01 vc=2.989e+00 vcU=1.698e+01
+rand 4 0 5 band=1.398e-01 ctl_refonly_pos=5.382e-01 ctl_unassigned_all=2.677e-02 l62=2.347e-01 l63=1.365e+01 ord=0.000e+00 phi=1.954e+01 pos=5.382e-01 pre=1.306e-01 vc=9.674e+00 vcU=1.562e+01
+rand 4 1 5 band=1.475e-01 ctl_refonly_pos=-1.584e+00 ctl_unassigned_all=-1.354e-01 l62=1.495e-01 l63=5.422e+00 ord=0.000e+00 phi=9.265e+00 pos=3.476e-01 pre=1.182e-01 vc=1.858e+00 vcU=2.795e+00
+rand 5 0 7 band=3.967e-02 ctl_refonly_pos=-7.504e-01 ctl_unassigned_all=-1.249e-02 l62=1.384e-01 l63=8.136e-02 ord=0.000e+00 phi=1.576e+00 pos=3.214e-01 pre=3.848e-02 vc=3.292e+00 vcU=1.598e+00
+rand 5 1 7 band=6.053e-02 ctl_refonly_pos=-2.013e+00 ctl_unassigned_all=-2.548e-01 l62=5.708e-03 l63=3.084e+01 ord=0.000e+00 phi=3.741e+01 pos=5.855e-01 pre=6.938e-03 vc=8.185e-01 vcU=5.441e+00
+rand 6 0 7 band=5.789e-01 ctl_refonly_pos=1.778e+00 ctl_unassigned_all=5.310e-01 kap=5.749e-01 l62=4.495e-01 l63=2.028e+02 ord=0.000e+00 phi=2.116e+02 pos=1.879e+00 pre=5.657e-01 vc=5.265e+00 vcU=3.180e+01
+rand 6 1 7 band=3.678e-01 ctl_refonly_pos=-2.807e-01 ctl_unassigned_all=7.870e-02 l62=6.059e-01 l63=5.552e+00 ord=0.000e+00 phi=1.037e+01 pos=1.106e+00 pre=3.529e-01 vc=6.753e+00 vcU=1.051e+01
+rand 7 0 5 band=5.627e-04 ctl_refonly_pos=3.556e-01 ctl_unassigned_all=5.627e-04 l62=4.568e-04 l63=1.286e+01 ord=0.000e+00 phi=2.182e+01 pos=3.556e-01 pre=5.627e-04 vc=1.078e+00 vcU=2.518e+00
+rand 7 1 5 band=5.627e-04 ctl_refonly_pos=2.181e-01 ctl_unassigned_all=5.627e-04 l62=3.710e-04 l63=2.373e+01 ord=0.000e+00 phi=3.328e+01 pos=2.181e-01 pre=5.627e-04 vc=6.676e-01 vcU=1.675e+00
+rand 8 0 9 band=3.279e-01 ctl_refonly_pos=-4.972e-02 ctl_unassigned_all=1.365e-01 l62=1.001e+00 l63=8.378e-01 ord=0.000e+00 phi=5.434e+00 pos=8.978e-01 pre=3.216e-01 vc=7.587e+00 vcU=4.367e+00
+rand 8 1 9 band=4.141e-02 ctl_refonly_pos=-1.406e+00 ctl_unassigned_all=-1.540e-01 l62=3.940e-02 l63=6.644e+00 ord=0.000e+00 phi=1.160e+01 pos=5.634e-01 pre=3.581e-02 vc=1.003e+00 vcU=4.621e+00
+rand 9 0 6 band=2.002e-01 ctl_refonly_pos=3.820e+00 ctl_unassigned_all=2.002e-01 kap=2.002e-01 l62=1.398e-01 l63=3.745e+01 ord=0.000e+00 phi=4.826e+01 pos=3.820e+00 pre=2.002e-01 vc=2.117e+00 vcU=1.533e+01
+rand 9 1 6 band=7.121e-04 ctl_refonly_pos=5.123e-01 ctl_unassigned_all=-7.209e-02 l62=6.091e-04 l63=5.987e+00 ord=0.000e+00 phi=1.232e+01 pos=1.789e+00 pre=5.747e-04 vc=2.442e+00 vcU=1.208e+01
+rand 10 0 7 band=8.990e-04 ctl_refonly_pos=-1.641e-01 ctl_unassigned_all=-1.550e-01 l62=3.976e-04 l63=1.990e+01 ord=0.000e+00 phi=2.724e+01 pos=1.602e+00 pre=5.689e-04 vc=4.369e+00 vcU=1.485e+01
+rand 10 1 7 band=1.245e-01 ctl_refonly_pos=1.317e+00 ctl_unassigned_all=-4.965e-02 l62=8.652e-02 l63=1.559e+01 ord=0.000e+00 phi=2.385e+01 pos=2.265e+00 pre=1.040e-01 vc=4.928e+00 vcU=1.358e+01
+rand 11 0 9 band=1.298e-01 ctl_refonly_pos=-2.799e-01 ctl_unassigned_all=8.566e-02 l62=2.652e-01 l63=6.828e+00 ord=0.000e+00 phi=1.317e+01 pos=8.753e-01 pre=1.136e-01 vc=9.788e+00 vcU=9.844e+00
+rand 11 1 9 band=3.768e-01 ctl_refonly_pos=-1.223e+00 ctl_unassigned_all=1.704e-01 l62=5.367e-01 l63=4.485e+00 ord=0.000e+00 phi=9.691e+00 pos=6.321e-01 pre=2.779e-01 vc=5.841e+00 vcU=4.110e+00
+=== rand seed 11: 24 body/frame evaluations; global minima of the margins ===
+  band                   +5.627418e-04  (rand7/5)
+  ctl_refonly_pos        -2.013345e+00  (rand5/7)
+  ctl_unassigned_all     -2.547955e-01  (rand5/7)
+  kap                    +1.085399e-01  (rand0/9)
+  l62                    +3.710229e-04  (rand7/5)
+  l63                    +8.136070e-02  (rand5/7)
+  ord                    +0.000000e+00  (rand0/9)
+  phi                    +1.575796e+00  (rand5/7)
+  pos                    +9.562945e-02  (rand0/9)
+  pre                    +5.627418e-04  (rand7/5)
+  vc                     +2.303387e-01  (rand0/9)
+  vcU                    +7.471247e-01  (rand0/9)
+violations (excluding negative controls): 0
+rc=0

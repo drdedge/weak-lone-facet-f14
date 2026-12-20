@@ -1,0 +1,4 @@
+# replay: cd /tmp && python3 -IB $D/pdcheck.py 3000 1 --bad ynum   (D=research/closeout/paths/lf66d)
+pdcheck N 3000 seed 1 B 6/5 bad ynum with correction 1317 violations 498
+first violation ('inside predecessor', 0.46084898516574857, 0.9697035325781153, 1.0, False, (1.0, 0.2627215950142272), (0.8151685104728018, 0.6730281637566268, -0.08120685102680925))
+rc=0

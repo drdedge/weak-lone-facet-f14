@@ -1,0 +1,6 @@
+# T0: SHA-256 of the five Zenodo files (10.5281/zenodo.25196536), Get-FileHash, 19 Dec 2026
+3f05bd7127051be6aa9c1994a5cf7d6fcaea78d6b9667b1cd42ccada2ea9002d  Lone_Facet_Theorem.pdf  318884 bytes  MATCH
+fe3381ae1d89cef7634a21a9ae4ae8374b80d54fe7b1e143184f2c0a29953bcd  Lone_Facet_sources.zip  2582483 bytes  MATCH
+1896f8d1297a7f9015bc83645c7ec4a53804e984c1e7ac671449244955dd063d  proof-data.zip  7349729735 bytes  MATCH
+c32756c2b4fcdf32acc7bab5f343713d796bd46062cd7fa091e8e35040eef868  proof-extra.zip  400034279 bytes  MATCH
+7312a6f9da14bf8ef9066838517e5b211db5c0c57b8c2a1e2eadf95ff1af7f20  README.txt  2444 bytes  MATCH

@@ -1,0 +1,17 @@
+argument_group	n_trees	tie_status	n_reproduced_indep	n_in_4090
+G0 height<=3 chain cap	1001	{'YES': 1001}	1001	0
+G1 span13 (heights 4,6)	5327	{'UNKNOWN': 5327}	5327	1395
+G1 span13 (heights 4,6) via one root-side copy	2	{'UNKNOWN': 2}	2	2
+G10 whole-tree #192	20	{'UNKNOWN': 20}	0	20
+G11 2+10 / 3+9 (ours #192 vs preprint arm)	2	{'UNKNOWN': 2}	0	2
+G2 focus/pair (heights 5,6)	3460	{'UNKNOWN': 3460}	3460	0
+G3 walk/switch (heights 7,8)	2230	{'UNKNOWN': 2230}	2230	2230
+G3 walk/switch (heights 7,8) via one root-side copy	52	{'UNKNOWN': 52}	52	52
+G4 deep/stem (height 9)	231	{'UNKNOWN': 231}	231	231
+G4 deep/stem (height 9) via one root-side copy	8	{'UNKNOWN': 8}	8	8
+G5 twig (height 10)	37	{'UNKNOWN': 37}	37	37
+G6 axis13 (height<=11)	19	{'UNKNOWN': 19}	0	19
+G7 stage 171 (#171 clean, 47)	47	{'UNKNOWN': 47}	0	47
+G8 stage 177 (#177/#189, 29)	29	{'UNKNOWN': 29}	0	29
+G8b stage 185 (#185, 18)	18	{'UNKNOWN': 18}	0	18
+G9 live arm (ours open)	3	{'UNKNOWN': 3}	0	0

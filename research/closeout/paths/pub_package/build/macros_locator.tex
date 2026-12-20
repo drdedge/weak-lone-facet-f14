@@ -1,0 +1,223 @@
+% macros_locator.tex
+% Compile-time validated cross-document locators and claim-ledger references.
+% Any undefined \locator{prefix}{key} or \claimref{ID} raises \PackageError
+% at TeX compile time (no fragile xr .aux dependencies).
+
+\makeatletter
+
+\newcommand{\deflocator}[4]{%
+  \expandafter\ifx\csname pub@loc@#1@#2\endcsname\relax
+    \expandafter\gdef\csname pub@loc@#1@#2\endcsname{#3~#4}%
+  \else
+    \PackageError{pub_locator}{Duplicate locator '#1:#2'}{Choose a unique prefix/key pair.}%
+  \fi
+}
+
+\newcommand{\locator}[2]{%
+  \expandafter\ifx\csname pub@loc@#1@#2\endcsname\relax
+    \PackageError{pub_locator}{Undefined locator '#1:#2'}{Define '#1:#2' via \string\deflocator\space in macros_locator.tex.}%
+  \else
+    \csname pub@loc@#1@#2\endcsname
+  \fi
+}
+
+\newcommand{\defclaim}[2]{%
+  \expandafter\ifx\csname pub@claim@#1\endcsname\relax
+    \expandafter\gdef\csname pub@claim@#1\endcsname{#2}%
+  \else
+    \PackageError{pub_locator}{Duplicate claim ID '#1'}{Claim IDs must be unique in macros_locator.tex.}%
+  \fi
+}
+
+\newcommand{\claimref}[1]{%
+  \expandafter\ifx\csname pub@claim@#1\endcsname\relax
+    \PackageError{pub_locator}{Undefined claim ID '#1'}{Define '#1' via \string\defclaim\space in macros_locator.tex.}%
+  \else
+    \textup{[\texttt{#1}; \csname pub@claim@#1\endcsname]}%
+  \fi
+}
+
+\newcommand{\closeoutpending}[2]{%
+  \noindent\textbf{Lean~4 formalization scope (#1).} #2%
+}
+
+\makeatother
+
+% ---------------------------------------------------------------------------
+% External and internal locators (\deflocator{prefix}{key}{type}{number})
+% ---------------------------------------------------------------------------
+
+% Paper A (export/papers/thirteen-faces/paper.tex)
+\deflocator{pa}{main}{Theorem}{1}
+\deflocator{pa}{vertices}{Corollary}{2}
+\deflocator{pa}{block}{Lemma}{3}
+\deflocator{pa}{pad}{Lemma}{4}
+\deflocator{pa}{contract}{Lemma}{5}
+\deflocator{pa}{fibre}{Lemma}{6}
+\deflocator{pa}{slots}{Proposition}{7}
+\deflocator{pa}{section}{Lemma}{8}
+\deflocator{pa}{tests}{Corollary}{9}
+\deflocator{pa}{chain}{Lemma}{10}
+\deflocator{pa}{sector}{Lemma}{11}
+\deflocator{pa}{witness}{Theorem}{12}
+\deflocator{pa}{cond}{Proposition}{13}
+
+% Lone Facet preprint (K. Jiang, Zenodo DOI 10.5281/zenodo.25196536)
+\deflocator{lf}{lem21}{Lemma}{2.1}
+\deflocator{lf}{thm31}{Theorem}{3.1}
+\deflocator{lf}{prop33}{Proposition}{3.3}
+\deflocator{lf}{lem43}{Lemma}{4.3}
+\deflocator{lf}{lem46}{Lemma}{4.6}
+\deflocator{lf}{lem52}{Lemma}{5.2}
+\deflocator{lf}{thm61}{Theorem}{6.1}
+\deflocator{lf}{lem62}{Lemma}{6.2}
+\deflocator{lf}{lem63}{Lemma}{6.3}
+\deflocator{lf}{lem64}{Lemma}{6.4}
+\deflocator{lf}{lem102}{Lemma}{10.2}
+\deflocator{lf}{sec6}{Section}{6}
+\deflocator{lf}{sec83}{Section}{8.3}
+\deflocator{lf}{tab4}{Table}{4}
+
+% Weak-tie / frame-limit extensions (this package & closeout modules)
+\deflocator{wt}{lemZ}{Lemma}{Z}
+\deflocator{wt}{lemW}{Lemma}{W}
+\deflocator{wt}{lemA}{Lemma}{A}
+\deflocator{wt}{thm61p}{Theorem}{6.1$'$}
+\deflocator{wt}{prop53}{Proposition}{5.3}
+
+% Internal manuscript sections
+\deflocator{sec}{intro}{Section}{1}
+\deflocator{sec}{framework}{Section}{2}
+\deflocator{sec}{upper}{Section}{3}
+\deflocator{sec}{lower}{Section}{4}
+\deflocator{sec}{verify}{Section}{5}
+
+% ---------------------------------------------------------------------------
+% Claims Ledger Registry (matches CLAIMS_LEDGER.md at NB 84: E 42, P 50, A 8)
+% Labels: E = exact replay, P = proof checked, A = assumed/open/decision,
+%         Comp = composite assembly row.
+% ---------------------------------------------------------------------------
+
+% 0. Top level
+\defclaim{T0}{Comp}
+\defclaim{LB}{Comp}
+\defclaim{N13}{Comp}
+\defclaim{UB}{Comp}
+
+% 1. Conventions and verifier criterion
+\defclaim{G1}{A}
+\defclaim{G2}{E}
+\defclaim{G3}{E}
+\defclaim{G4}{P}
+
+% 2. F <= 12 (L12)
+\defclaim{L12a}{E}
+\defclaim{L12b}{P}
+\defclaim{L12c}{P}
+\defclaim{L12d}{P}
+\defclaim{L12e}{E}
+
+% 3. Census (13 nodes)
+\defclaim{C1}{E}
+\defclaim{C2}{E}
+\defclaim{C3}{E}
+\defclaim{C4}{P+E}
+\defclaim{C5}{P}
+\defclaim{C6}{E}
+\defclaim{C7}{E}
+\defclaim{C8}{E}
+
+% 4. T5888 (2+10) and T6597 (3+9)
+\defclaim{T1}{E}
+\defclaim{T2}{P}
+\defclaim{T3}{E}
+\defclaim{T4}{P}
+\defclaim{T5}{P}
+\defclaim{T6}{P}
+\defclaim{T7}{E}
+\defclaim{T8}{P}
+
+% 5. Lone Facet theorem and nonstrict13 (T7077, T7509, T7719)
+\defclaim{J1}{A}
+\defclaim{J2}{P}
+\defclaim{J3}{E}
+\defclaim{J4}{E}
+\defclaim{J5}{E}
+\defclaim{J6}{P}
+\defclaim{J7}{P}
+\defclaim{J8}{E}
+\defclaim{J9}{P}
+\defclaim{J10}{E}
+\defclaim{J11}{P}
+\defclaim{J12}{P}
+\defclaim{J13}{P}
+\defclaim{J14}{P}
+\defclaim{J15}{P}
+\defclaim{J16}{P}
+\defclaim{J17}{A}
+
+% 6. 6+6 (T7719)
+\defclaim{S66a}{E}
+\defclaim{S66b}{E}
+\defclaim{S66c}{E}
+\defclaim{S66d}{E}
+\defclaim{S66e}{E}
+\defclaim{S66f}{P}
+\defclaim{S66g}{P}
+\defclaim{S66h}{P}
+\defclaim{S66i}{P}
+\defclaim{S66j}{P}
+\defclaim{S66k}{P}
+\defclaim{S66l}{P+E}
+\defclaim{S66m}{P}
+\defclaim{S66m2}{P+E}
+\defclaim{S66n}{P}
+\defclaim{S66o}{P}
+\defclaim{S66p}{E}
+\defclaim{S66p2}{E}
+\defclaim{S66q}{P}
+\defclaim{S66r}{P}
+\defclaim{S66s}{P}
+\defclaim{S66t}{P}
+\defclaim{S66u}{E}
+\defclaim{S66v}{P}
+\defclaim{S66w}{E}
+
+% 7. 5+7 (T7509)
+\defclaim{S57a}{E}
+\defclaim{S57b}{E}
+\defclaim{S57c}{E}
+\defclaim{S57d}{P}
+\defclaim{S57e}{P}
+\defclaim{S57f}{P+E}
+\defclaim{S57g}{E}
+\defclaim{S57h}{P}
+\defclaim{S57i}{A}
+\defclaim{S57j}{P+E}
+\defclaim{S57k}{E}
+
+% 8. 4+8 (T7077)
+\defclaim{S48a}{E}
+\defclaim{S48b}{P}
+\defclaim{S48c}{E}
+\defclaim{S48d}{E}
+\defclaim{S48e}{E}
+\defclaim{S48f}{P}
+\defclaim{S48g}{P+E}
+\defclaim{S48h}{E}
+\defclaim{S48i}{E}
+\defclaim{S48j}{E}
+\defclaim{S48k}{E}
+\defclaim{S48l}{P+E}
+
+% 9. Upper bound and Lean
+\defclaim{U1}{E}
+\defclaim{U2}{E}
+\defclaim{U3}{P}
+\defclaim{U4}{A}
+\defclaim{X1}{P}
+\defclaim{X2}{P}
+\defclaim{X3}{A}
+\defclaim{X4}{A}
+\defclaim{X5}{P}
+\defclaim{R1}{A}

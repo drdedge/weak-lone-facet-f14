@@ -1,0 +1,31 @@
+Q1 triangle rule exact (affine g): PASS 2000/2000
+Q2 edge rule exact (affine g): PASS 2000/2000
+Q3 axis rule exact (affine g): PASS 2000/2000
+Q4 vertex rule <= exact for concave f: PASS 400/400, min(exact - rule) = 0.000e+00
+N1 wrong triangle weight (sum t + 2 t_i) exact: FAIL (as required) 0/2000 exact
+   thm61 example: exact -17/2, vertex rule -12, midpoint rule -8
+Q4b thm61 example: vertex rule <= exact: PASS 
+N2 midpoint-evaluated rule <= exact: FAIL (as required) midpoint -8 vs exact -17/2
+Q5 w48 cell/edge identity a44 sign 0 n 6: PASS cells 8 nodes 511 min jump 0.04693
+N3 identity without roof term a44 sign 0: FAIL (as required) 
+N4 identity with wrong jump end a44 sign 0: FAIL (as required) 
+Q6 axial table a44 sign 0 g=1: PASS [36.5127989714, 36.5127989795] contains 36.5127989754
+Q6 axial table a44 sign 0 g=t: PASS [57.2314524392, 57.2314524472] contains 57.2314524432
+Q5 w48 cell/edge identity a44 sign 1 n 6: PASS cells 10 nodes 691 min jump 5.201e-05
+N3 identity without roof term a44 sign 1: FAIL (as required) 
+N4 identity with wrong jump end a44 sign 1: FAIL (as required) 
+Q6 axial table a44 sign 1 g=1: PASS [49.9486720000, 49.9486720081] contains 49.9486720000
+Q6 axial table a44 sign 1 g=t: PASS [86.9106892764, 86.9106892840] contains 86.9106892800
+Q5 w48 cell/edge identity wall sign 1 n 4: PASS cells 10 nodes 529 min jump 6.871e-05
+N3 identity without roof term wall sign 1: FAIL (as required) 
+N4 identity with wrong jump end wall sign 1: FAIL (as required) 
+Q6 axial table wall sign 1 g=1: PASS [33.4617079956, 33.4617080037] contains 33.4617080000
+Q6 axial table wall sign 1 g=t: PASS [50.9454504264, 50.9454504344] contains 50.9454504300
+Q5 w48 cell/edge identity a49 sign 1 n 5: PASS cells 9 nodes 501 min jump 0.0004472
+N3 identity without roof term a49 sign 1: FAIL (as required) 
+N4 identity with wrong jump end a49 sign 1: FAIL (as required) 
+Q6 axial table a49 sign 1 g=1: PASS [33.4617079956, 33.4617080037] contains 33.4617080000
+Q6 axial table a49 sign 1 g=t: PASS [50.9454504264, 50.9454504344] contains 50.9454504300
+SUMMARY: checks 17 pass / 0 fail; controls 10 fail as required / 0 did not fail
+ALL OK
+rc=0

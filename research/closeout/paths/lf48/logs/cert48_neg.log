@@ -1,0 +1,5 @@
+G1 a43guard FAIL Fail((7, Fraction(203, 100), Fraction(423, 625), Fraction(63505423, 104857600), Fraction(25402201, 41943040)))
+G2 a49joint walls FAIL Fail((7, Fraction(429, 200), Fraction(19497, 20000), Fraction(2093123, 5242880), Fraction(4186249, 10485760)))
+G3 a49other FAIL Fail((7, Fraction(203, 100), Fraction(309, 250), Fraction(92434489, 104857600), Fraction(184868987, 209715200)))
+G4 a50guard FAIL Fail(('a50 front', Fraction(0, 1), Fraction(203, 100), 1))
+neg {'G1 a43guard': 'FAIL Fail((7, Fraction(203, 100), Fraction(423, 625), Fraction(63505423, 104857600), Fraction(25402201, 41943040)))', 'G2 a49joint walls': 'FAIL Fail((7, Fraction(429, 200), Fraction(19497, 20000), Fraction(2093123, 5242880), Fraction(4186249, 10485760)))', 'G3 a49other': 'FAIL Fail((7, Fraction(203, 100), Fraction(309, 250), Fraction(92434489, 104857600), Fraction(184868987, 209715200)))', 'G4 a50guard': "FAIL Fail(('a50 front', Fraction(0, 1), Fraction(203, 100), 1))"}

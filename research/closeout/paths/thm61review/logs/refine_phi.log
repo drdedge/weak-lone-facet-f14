@@ -1,0 +1,6 @@
+cmd: research/closeout/paths/thm61review/rv_refine.py 3 700
+start: phi=0.0092434707 A=1.9901083
+it    2  phi=0.0063838452  A=1.99550093  pos=0.0024295  l62=0.00012839  l63=1.4439e-5
+final pts=[(-48, -290, 192), (144, -144, 18), (544, 0, 368), (-288, 111, 80)] frame=((16, 64, 32), (33, -32, -80), (-50, -48, 48)) (lattice scale 1/16)
+smallest phi: 0.006383845188 ; negative margins: 0
+rc=0

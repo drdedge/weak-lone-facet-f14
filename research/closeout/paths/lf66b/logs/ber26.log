@@ -1,0 +1,17 @@
+node tables 0.4 s
+band 0 50 comparisons 154440 failed so far 0 0.8 s
+band 50 80 comparisons 154440 failed so far 0 1.2 s
+band 80 105 comparisons 154440 failed so far 0 1.5 s
+band 105 125 comparisons 154440 failed so far 0 1.8 s
+band 125 145 comparisons 154440 failed so far 0 2.1 s
+band 145 160 comparisons 154440 failed so far 0 2.4 s
+band 160 175 comparisons 154440 failed so far 0 2.7 s
+band 175 190 comparisons 154440 failed so far 0 3.2 s
+band 190 200 comparisons 154440 failed so far 0 3.5 s
+band 200 210 comparisons 154440 failed so far 0 3.8 s
+band 210 220 comparisons 154440 failed so far 0 4.0 s
+band 220 230 comparisons 154440 failed so far 0 4.3 s
+band 230 240 comparisons 154440 failed so far 0 4.6 s
+total comparisons 2007720 failed 0 []
+PASS
+exit 0

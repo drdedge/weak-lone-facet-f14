@@ -1,0 +1,3 @@
+ctl-fail-exit | INTENTIONAL_FAIL (expect rc=1)
+rc=1
+exit_code=1

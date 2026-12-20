@@ -1,0 +1,176 @@
+rust66_s66p_tail cmd=controls threads=4
+  [ctl_c26up_g0_W0.70] started 1 shards on 4 threads (max_nodes=200000)
+  [ctl_c26up_g0_W0.70] 5.0s | nodes 38400 | leaves 19177 | q~31 | 7640 n/s
+  [ctl_c26up_g0_W0.70] 10.0s | nodes 77824 | leaves 38879 | q~32 | 7761 n/s
+  [ctl_c26up_g0_W0.70] 15.1s | nodes 103936 | leaves 51930 | q~34 | 6891 n/s
+  [ctl_c26up_g0_W0.70] 20.1s | nodes 129792 | leaves 64861 | q~32 | 6443 n/s
+  [ctl_c26up_g0_W0.70] 25.2s | nodes 156672 | leaves 78302 | q~34 | 6227 n/s
+  [ctl_c26up_g0_W0.70] 30.2s | nodes 188928 | leaves 94428 | q~33 | 6256 n/s
+ctl_c26up_g0_W0.70 | FAIL | shards 1 | nodes 200466 | leaves 100200 {prefix_A: 63, radius_A: 733, prefix_B: 19, radius_B: 8531, axial: 139, volume: 796, inclined: 31106, plane_A: 25052, plane_B: 33761} | corr (own:1772003 oth:1319540 iA:338791 iB:253335 f5:0 t2:0) | min_gap 8.039069e-7 | csum 084eaaab057a37c9 | 31.868s
+  fail_reason: max_nodes
+  unresolved box: [(0.0546875, 0.0625), (0.6171875, 0.62109375), (0.3046875, 0.3125), (0.7109375, 0.71875), (-0.96875, -0.9375)]
+  [ctl_c26up_g0_nocorr] started 1 shards on 4 threads (max_nodes=200000)
+ctl_c26up_g0_nocorr | FAIL | shards 1 | nodes 16919 | leaves 8373 {prefix_A: 78, radius_A: 242, prefix_B: 22, radius_B: 715, axial: 280, volume: 40, inclined: 383, plane_A: 2525, plane_B: 4088} | corr (own:0 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 3.960849e-9 | csum c4ec2802123abaa1 | 2.049s
+  fail_reason: min_width
+  unresolved box: [(0.0, 5.960464477539063e-8), (0.5424804091453552, 0.54248046875), (0.125, 0.12500005960464478), (0.6248993277549744, 0.6248993873596191), (-0.9999982714653015, -0.9999982118606567)]
+  [ctl_c27up_g0a_W0.70] started 1 shards on 4 threads (max_nodes=200000)
+  [ctl_c27up_g0a_W0.70] 5.0s | nodes 46336 | leaves 23146 | q~33 | 9239 n/s
+  [ctl_c27up_g0a_W0.70] 10.0s | nodes 79616 | leaves 39780 | q~33 | 7947 n/s
+  [ctl_c27up_g0a_W0.70] 15.0s | nodes 109568 | leaves 54761 | q~33 | 7282 n/s
+  [ctl_c27up_g0a_W0.70] 20.1s | nodes 155392 | leaves 77667 | q~33 | 7712 n/s
+  [ctl_c27up_g0a_W0.70] 25.2s | nodes 189440 | leaves 94691 | q~32 | 7527 n/s
+ctl_c27up_g0a_W0.70 | FAIL | shards 1 | nodes 200751 | leaves 100348 {prefix_A: 15, radius_A: 2240, inclined: 3, plane_A: 96951, plane_B: 1139} | corr (own:1647900 oth:1635482 iA:390014 iB:362525 f5:0 t2:0) | min_gap 1.829230e-7 | csum f5242844cff376b4 | 27.021s
+  fail_reason: max_nodes
+  unresolved box: [(0.123046875, 0.125), (0.697265625, 0.6982421875), (0.39531249999999574, 0.39765624999999716), (0.985937499999995, 0.9874999999999972), (-0.995000000000001, -0.9899999999999984)]
+  [ctl_c27up_g0b_nocorr] started 1 shards on 4 threads (max_nodes=200000)
+  [ctl_c27up_g0b_nocorr] 5.2s | nodes 5376 | leaves 2659 | q~34 | 1029 n/s
+  [ctl_c27up_g0b_nocorr] 10.8s | nodes 11008 | leaves 5478 | q~33 | 1021 n/s
+  [ctl_c27up_g0b_nocorr] 16.8s | nodes 16384 | leaves 8166 | q~34 | 974 n/s
+  [ctl_c27up_g0b_nocorr] 22.0s | nodes 21504 | leaves 10725 | q~33 | 976 n/s
+  [ctl_c27up_g0b_nocorr] 27.1s | nodes 26368 | leaves 13154 | q~33 | 972 n/s
+  [ctl_c27up_g0b_nocorr] 32.2s | nodes 29696 | leaves 14816 | q~35 | 922 n/s
+  [ctl_c27up_g0b_nocorr] 37.4s | nodes 33280 | leaves 16610 | q~34 | 890 n/s
+  [ctl_c27up_g0b_nocorr] 42.4s | nodes 36864 | leaves 18403 | q~32 | 869 n/s
+  [ctl_c27up_g0b_nocorr] 47.5s | nodes 41216 | leaves 20576 | q~32 | 869 n/s
+  [ctl_c27up_g0b_nocorr] 52.6s | nodes 44800 | leaves 22369 | q~32 | 852 n/s
+  [ctl_c27up_g0b_nocorr] 57.8s | nodes 48384 | leaves 24160 | q~32 | 837 n/s
+  [ctl_c27up_g0b_nocorr] 63.2s | nodes 51712 | leaves 25822 | q~35 | 819 n/s
+  [ctl_c27up_g0b_nocorr] 68.4s | nodes 55040 | leaves 27484 | q~34 | 805 n/s
+  [ctl_c27up_g0b_nocorr] 73.6s | nodes 58880 | leaves 29407 | q~34 | 800 n/s
+  [ctl_c27up_g0b_nocorr] 79.1s | nodes 62976 | leaves 31456 | q~34 | 796 n/s
+  [ctl_c27up_g0b_nocorr] 84.4s | nodes 67072 | leaves 33502 | q~36 | 795 n/s
+  [ctl_c27up_g0b_nocorr] 90.0s | nodes 70144 | leaves 35040 | q~35 | 779 n/s
+  [ctl_c27up_g0b_nocorr] 95.2s | nodes 73472 | leaves 36705 | q~33 | 772 n/s
+  [ctl_c27up_g0b_nocorr] 100.4s | nodes 76800 | leaves 38369 | q~33 | 765 n/s
+  [ctl_c27up_g0b_nocorr] 105.5s | nodes 80128 | leaves 40032 | q~32 | 759 n/s
+  [ctl_c27up_g0b_nocorr] 111.0s | nodes 83712 | leaves 41821 | q~32 | 754 n/s
+  [ctl_c27up_g0b_nocorr] 116.1s | nodes 87808 | leaves 43871 | q~32 | 756 n/s
+  [ctl_c27up_g0b_nocorr] 121.4s | nodes 91648 | leaves 45788 | q~32 | 755 n/s
+  [ctl_c27up_g0b_nocorr] 126.5s | nodes 94720 | leaves 47326 | q~32 | 749 n/s
+  [ctl_c27up_g0b_nocorr] 131.9s | nodes 98304 | leaves 49121 | q~32 | 745 n/s
+  [ctl_c27up_g0b_nocorr] 136.9s | nodes 102144 | leaves 51037 | q~32 | 746 n/s
+  [ctl_c27up_g0b_nocorr] 142.2s | nodes 106240 | leaves 53085 | q~32 | 747 n/s
+  [ctl_c27up_g0b_nocorr] 147.7s | nodes 110592 | leaves 55260 | q~33 | 749 n/s
+  [ctl_c27up_g0b_nocorr] 152.7s | nodes 114688 | leaves 57307 | q~32 | 751 n/s
+  [ctl_c27up_g0b_nocorr] 157.8s | nodes 119040 | leaves 59483 | q~39 | 754 n/s
+  [ctl_c27up_g0b_nocorr] 163.4s | nodes 123648 | leaves 61788 | q~39 | 757 n/s
+  [ctl_c27up_g0b_nocorr] 168.7s | nodes 128256 | leaves 64090 | q~39 | 760 n/s
+  [ctl_c27up_g0b_nocorr] 174.2s | nodes 132608 | leaves 66268 | q~39 | 761 n/s
+  [ctl_c27up_g0b_nocorr] 179.6s | nodes 137216 | leaves 68568 | q~39 | 764 n/s
+  [ctl_c27up_g0b_nocorr] 184.8s | nodes 141824 | leaves 70871 | q~39 | 768 n/s
+  [ctl_c27up_g0b_nocorr] 189.8s | nodes 146176 | leaves 73052 | q~39 | 770 n/s
+  [ctl_c27up_g0b_nocorr] 194.9s | nodes 150272 | leaves 75097 | q~39 | 771 n/s
+  [ctl_c27up_g0b_nocorr] 200.0s | nodes 154624 | leaves 77277 | q~39 | 773 n/s
+  [ctl_c27up_g0b_nocorr] 205.4s | nodes 158720 | leaves 79326 | q~39 | 773 n/s
+  [ctl_c27up_g0b_nocorr] 210.6s | nodes 163328 | leaves 81626 | q~39 | 776 n/s
+  [ctl_c27up_g0b_nocorr] 215.7s | nodes 167936 | leaves 83927 | q~38 | 778 n/s
+  [ctl_c27up_g0b_nocorr] 220.7s | nodes 172544 | leaves 86231 | q~38 | 782 n/s
+  [ctl_c27up_g0b_nocorr] 225.8s | nodes 175616 | leaves 87769 | q~38 | 778 n/s
+  [ctl_c27up_g0b_nocorr] 231.8s | nodes 178688 | leaves 89302 | q~38 | 771 n/s
+  [ctl_c27up_g0b_nocorr] 237.5s | nodes 182016 | leaves 90968 | q~38 | 766 n/s
+  [ctl_c27up_g0b_nocorr] 242.5s | nodes 185856 | leaves 92888 | q~38 | 766 n/s
+  [ctl_c27up_g0b_nocorr] 247.8s | nodes 189184 | leaves 94553 | q~38 | 764 n/s
+  [ctl_c27up_g0b_nocorr] 252.8s | nodes 192512 | leaves 96213 | q~38 | 762 n/s
+  [ctl_c27up_g0b_nocorr] 258.1s | nodes 196096 | leaves 98007 | q~38 | 760 n/s
+  [ctl_c27up_g0b_nocorr] 263.7s | nodes 199680 | leaves 99799 | q~38 | 757 n/s
+ctl_c27up_g0b_nocorr | FAIL | shards 1 | nodes 200563 | leaves 100241 {prefix_A: 8, radius_A: 17044, volume: 62, inclined: 22643, plane_B: 60484} | corr (own:0 oth:0 iA:0 iB:0 f5:22491 t2:0) | min_gap 1.939710e-6 | csum 48c2580eed9291f1 | 264.349s
+  fail_reason: max_nodes
+  unresolved box: [(-0.050537109375, -0.05029296875), (0.53076171875, 0.531005859375), (0.1213055664062459, 0.12147465820311965), (0.9990234374999964, 0.9992187499999972), (-0.9785937500000017, -0.9778906250000041)]
+  [ctl_c27up_g0b_W0.75] started 1 shards on 4 threads (max_nodes=200000)
+  [ctl_c27up_g0b_W0.75] 5.0s | nodes 16896 | leaves 8433 | q~22 | 3379 n/s
+  [ctl_c27up_g0b_W0.75] 10.3s | nodes 33792 | leaves 16877 | q~33 | 3265 n/s
+  [ctl_c27up_g0b_W0.75] 15.5s | nodes 38912 | leaves 19429 | q~33 | 2518 n/s
+  [ctl_c27up_g0b_W0.75] 20.5s | nodes 43520 | leaves 21735 | q~33 | 2127 n/s
+  [ctl_c27up_g0b_W0.75] 26.0s | nodes 47872 | leaves 23914 | q~33 | 1843 n/s
+  [ctl_c27up_g0b_W0.75] 31.1s | nodes 52224 | leaves 26089 | q~32 | 1677 n/s
+  [ctl_c27up_g0b_W0.75] 36.5s | nodes 57344 | leaves 28650 | q~27 | 1573 n/s
+  [ctl_c27up_g0b_W0.75] 41.7s | nodes 62976 | leaves 31472 | q~22 | 1509 n/s
+  [ctl_c27up_g0b_W0.75] 47.1s | nodes 68096 | leaves 34026 | q~32 | 1444 n/s
+  [ctl_c27up_g0b_W0.75] 52.2s | nodes 72704 | leaves 36333 | q~27 | 1392 n/s
+  [ctl_c27up_g0b_W0.75] 57.3s | nodes 77824 | leaves 38898 | q~15 | 1359 n/s
+  [ctl_c27up_g0b_W0.75] 62.3s | nodes 86016 | leaves 42990 | q~19 | 1380 n/s
+  [ctl_c27up_g0b_W0.75] 67.4s | nodes 95232 | leaves 47594 | q~33 | 1413 n/s
+  [ctl_c27up_g0b_W0.75] 72.5s | nodes 102144 | leaves 51047 | q~33 | 1408 n/s
+  [ctl_c27up_g0b_W0.75] 77.6s | nodes 107520 | leaves 53734 | q~33 | 1385 n/s
+  [ctl_c27up_g0b_W0.75] 83.1s | nodes 112640 | leaves 56297 | q~28 | 1355 n/s
+  [ctl_c27up_g0b_W0.75] 88.5s | nodes 115968 | leaves 57959 | q~33 | 1311 n/s
+  [ctl_c27up_g0b_W0.75] 93.6s | nodes 120064 | leaves 60008 | q~32 | 1283 n/s
+  [ctl_c27up_g0b_W0.75] 98.9s | nodes 124160 | leaves 62059 | q~24 | 1255 n/s
+  [ctl_c27up_g0b_W0.75] 104.0s | nodes 128256 | leaves 64107 | q~31 | 1233 n/s
+  [ctl_c27up_g0b_W0.75] 109.3s | nodes 133632 | leaves 66790 | q~32 | 1223 n/s
+  [ctl_c27up_g0b_W0.75] 114.7s | nodes 139008 | leaves 69478 | q~33 | 1212 n/s
+  [ctl_c27up_g0b_W0.75] 119.8s | nodes 144128 | leaves 72037 | q~32 | 1203 n/s
+  [ctl_c27up_g0b_W0.75] 124.9s | nodes 148224 | leaves 74084 | q~32 | 1187 n/s
+  [ctl_c27up_g0b_W0.75] 130.1s | nodes 152832 | leaves 76390 | q~32 | 1174 n/s
+  [ctl_c27up_g0b_W0.75] 135.2s | nodes 156672 | leaves 78312 | q~33 | 1159 n/s
+  [ctl_c27up_g0b_W0.75] 141.3s | nodes 160512 | leaves 80230 | q~32 | 1136 n/s
+  [ctl_c27up_g0b_W0.75] 146.3s | nodes 163072 | leaves 81509 | q~32 | 1114 n/s
+  [ctl_c27up_g0b_W0.75] 151.4s | nodes 165632 | leaves 82789 | q~33 | 1094 n/s
+  [ctl_c27up_g0b_W0.75] 156.9s | nodes 168448 | leaves 84197 | q~32 | 1073 n/s
+  [ctl_c27up_g0b_W0.75] 162.0s | nodes 171264 | leaves 85604 | q~32 | 1057 n/s
+  [ctl_c27up_g0b_W0.75] 167.2s | nodes 173824 | leaves 86888 | q~32 | 1039 n/s
+  [ctl_c27up_g0b_W0.75] 172.7s | nodes 176640 | leaves 88292 | q~33 | 1023 n/s
+  [ctl_c27up_g0b_W0.75] 177.8s | nodes 180224 | leaves 90086 | q~33 | 1014 n/s
+  [ctl_c27up_g0b_W0.75] 183.0s | nodes 184064 | leaves 92003 | q~32 | 1006 n/s
+  [ctl_c27up_g0b_W0.75] 188.1s | nodes 187392 | leaves 93670 | q~34 | 996 n/s
+  [ctl_c27up_g0b_W0.75] 193.9s | nodes 191488 | leaves 95719 | q~32 | 988 n/s
+  [ctl_c27up_g0b_W0.75] 199.3s | nodes 195584 | leaves 97763 | q~34 | 981 n/s
+  [ctl_c27up_g0b_W0.75] 204.7s | nodes 199424 | leaves 99684 | q~32 | 974 n/s
+ctl_c27up_g0b_W0.75 | FAIL | shards 1 | nodes 200611 | leaves 100278 {prefix_A: 18, radius_A: 4501, volume: 3837, inclined: 31058, plane_A: 56920, plane_B: 3944} | corr (own:1508778 oth:1201287 iA:0 iB:0 f5:30288 t2:0) | min_gap 2.240428e-6 | csum a869b0c6e81cc080 | 205.624s
+  fail_reason: max_nodes
+  unresolved box: [(0.1171875, 0.12109375), (0.6796875, 0.681640625), (0.41992187499999645, 0.422460937499995), (0.9921874999999964, 0.9937499999999986), (-0.8449999999999989, -0.8337499999999984)]
+  [ctl_l22_32_nocorr] started 1 shards on 4 threads (max_nodes=200000)
+  [ctl_l22_32_nocorr] 5.0s | nodes 19456 | leaves 9709 | q~24 | 3880 n/s
+  [ctl_l22_32_nocorr] 10.1s | nodes 39936 | leaves 19945 | q~32 | 3957 n/s
+  [ctl_l22_32_nocorr] 15.2s | nodes 60416 | leaves 30185 | q~31 | 3983 n/s
+  [ctl_l22_32_nocorr] 20.2s | nodes 79104 | leaves 39527 | q~32 | 3922 n/s
+  [ctl_l22_32_nocorr] 25.2s | nodes 98816 | leaves 49390 | q~31 | 3921 n/s
+  [ctl_l22_32_nocorr] 30.4s | nodes 120576 | leaves 60259 | q~32 | 3968 n/s
+  [ctl_l22_32_nocorr] 35.4s | nodes 134656 | leaves 67298 | q~32 | 3799 n/s
+  [ctl_l22_32_nocorr] 40.6s | nodes 145664 | leaves 72797 | q~32 | 3591 n/s
+  [ctl_l22_32_nocorr] 45.8s | nodes 157184 | leaves 78559 | q~32 | 3429 n/s
+  [ctl_l22_32_nocorr] 51.1s | nodes 168960 | leaves 84446 | q~32 | 3309 n/s
+  [ctl_l22_32_nocorr] 56.1s | nodes 180224 | leaves 90075 | q~32 | 3214 n/s
+  [ctl_l22_32_nocorr] 61.1s | nodes 191744 | leaves 95837 | q~32 | 3138 n/s
+ctl_l22_32_nocorr | FAIL | shards 1 | nodes 200589 | leaves 100254 {prefix_A: 108, azimuth: 26378, volume: 17061, inclined: 6845, plane_A: 7648, plane_B: 41421, rot_A: 42, rot_B: 751} | corr (own:0 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 8.027746e-8 | csum 8e52c757e0ff593c | 64.988s
+  fail_reason: max_nodes
+  unresolved box: [(0.5849609375, 0.5859375), (0.66796875, 0.6689453125), (0.29091796874999076, 0.2917968749999922), (0.9976699531249977, 0.9988349765624989), (-0.875, -0.87109375)]
+  [ctl_l22_33_nocorr] started 1 shards on 4 threads (max_nodes=200000)
+  [ctl_l22_33_nocorr] 5.2s | nodes 16128 | leaves 8042 | q~33 | 3102 n/s
+  [ctl_l22_33_nocorr] 10.3s | nodes 28416 | leaves 14182 | q~32 | 2771 n/s
+  [ctl_l22_33_nocorr] 15.4s | nodes 40704 | leaves 20318 | q~34 | 2640 n/s
+  [ctl_l22_33_nocorr] 20.6s | nodes 52736 | leaves 26331 | q~34 | 2559 n/s
+  [ctl_l22_33_nocorr] 25.7s | nodes 64000 | leaves 31969 | q~34 | 2491 n/s
+  [ctl_l22_33_nocorr] 30.9s | nodes 75264 | leaves 37599 | q~35 | 2438 n/s
+  [ctl_l22_33_nocorr] 36.1s | nodes 87040 | leaves 43485 | q~33 | 2411 n/s
+  [ctl_l22_33_nocorr] 41.2s | nodes 98816 | leaves 49373 | q~37 | 2396 n/s
+  [ctl_l22_33_nocorr] 46.3s | nodes 110080 | leaves 55003 | q~35 | 2376 n/s
+  [ctl_l22_33_nocorr] 51.4s | nodes 121344 | leaves 60629 | q~35 | 2360 n/s
+  [ctl_l22_33_nocorr] 56.5s | nodes 132352 | leaves 66129 | q~35 | 2344 n/s
+  [ctl_l22_33_nocorr] 61.5s | nodes 143872 | leaves 71893 | q~35 | 2338 n/s
+  [ctl_l22_33_nocorr] 66.6s | nodes 155136 | leaves 77517 | q~35 | 2331 n/s
+  [ctl_l22_33_nocorr] 71.6s | nodes 166400 | leaves 83148 | q~35 | 2325 n/s
+  [ctl_l22_33_nocorr] 76.8s | nodes 177408 | leaves 88652 | q~35 | 2311 n/s
+  [ctl_l22_33_nocorr] 81.8s | nodes 188416 | leaves 94158 | q~33 | 2302 n/s
+  [ctl_l22_33_nocorr] 87.0s | nodes 199424 | leaves 99655 | q~33 | 2293 n/s
+ctl_l22_33_nocorr | FAIL | shards 1 | nodes 200385 | leaves 100133 {order: 901, prefix_A: 268, prefix_B: 33, azimuth: 35369, axial: 786, volume: 8172, inclined: 20017, plane_A: 10014, plane_B: 24462, rot_A: 37, rot_B: 74} | corr (own:0 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 1.149556e-7 | csum d17f3ffc08e1d4e7 | 87.208s
+  fail_reason: max_nodes
+  unresolved box: [(0.34478759765625, 0.344818115234375), (0.670074462890625, 0.67010498046875), (0.4375, 0.437530517578125), (0.687469482421875, 0.6875), (-0.90673828125, -0.9066162109375)]
+  [ctl_c27up_g0b_nofifth] started 1 shards on 4 threads (max_nodes=200000)
+  [ctl_c27up_g0b_nofifth] 5.0s | nodes 15360 | leaves 7663 | q~27 | 3068 n/s
+  [ctl_c27up_g0b_nofifth] 10.0s | nodes 31232 | leaves 15600 | q~23 | 3118 n/s
+  [ctl_c27up_g0b_nofifth] 15.0s | nodes 47360 | leaves 23655 | q~31 | 3150 n/s
+  [ctl_c27up_g0b_nofifth] 20.1s | nodes 63488 | leaves 31727 | q~31 | 3160 n/s
+  [ctl_c27up_g0b_nofifth] 25.2s | nodes 79872 | leaves 39910 | q~32 | 3171 n/s
+  [ctl_c27up_g0b_nofifth] 30.2s | nodes 96256 | leaves 48103 | q~34 | 3185 n/s
+  [ctl_c27up_g0b_nofifth] 35.3s | nodes 112896 | leaves 56427 | q~31 | 3200 n/s
+  [ctl_c27up_g0b_nofifth] 40.3s | nodes 129280 | leaves 64616 | q~33 | 3206 n/s
+  [ctl_c27up_g0b_nofifth] 45.5s | nodes 145920 | leaves 72936 | q~36 | 3210 n/s
+  [ctl_c27up_g0b_nofifth] 50.6s | nodes 162048 | leaves 80995 | q~33 | 3203 n/s
+  [ctl_c27up_g0b_nofifth] 55.6s | nodes 178432 | leaves 89187 | q~32 | 3207 n/s
+  [ctl_c27up_g0b_nofifth] 60.8s | nodes 195328 | leaves 97636 | q~32 | 3214 n/s
+ctl_c27up_g0b_nofifth | FAIL | shards 1 | nodes 200316 | leaves 100134 {prefix_A: 17, radius_A: 1687, volume: 7196, inclined: 34544, plane_A: 53335, plane_B: 3355} | corr (own:1539011 oth:1321564 iA:340584 iB:327193 f5:0 t2:0) | min_gap 1.361547e-5 | csum bb35b1749eee4811 | 62.132s
+  fail_reason: max_nodes
+  unresolved box: [(0.21484375, 0.21875), (0.68359375, 0.6875), (0.42465624999999463, 0.4300671874999935), (0.9968749999999993, 1.0), (-0.8562499999999993, -0.8449999999999989)]
+controls overall: PASS
+exit_code=0

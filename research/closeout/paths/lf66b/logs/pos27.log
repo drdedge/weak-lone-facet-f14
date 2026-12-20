@@ -1,0 +1,2 @@
+b-intervals 40 leaves/splits {'direct': 19, 'cut': 33, 'ksplit': 12, 'bsplit': 0} failed 0 []
+PASS

@@ -1,0 +1,16 @@
+C4 Census Analytic Audit — Exact Rational/Integer Verification Suite
+Python: 3.12.16 (flags: -IBS enforced externally, __debug__=True)
+Arithmetic: pure int / fractions.Fraction (zero floats in deciding checks)
+
+PASS [0] shared primitives (triangle.py, pair.py, F_4 tangent)
+PASS [1] stem10 (6 negative controls caught)
+PASS [2] deep13 (6 negative controls caught)
+PASS [3] axis13 (10 negative controls caught)
+PASS [4] span13 (6 negative controls caught)
+
+SUMMARY
+  stem10 : WEAK-OK (P+E)  (6 negative controls caught)
+  deep13 : WEAK-OK (P+E)  (6 negative controls caught)
+  axis13 : WEAK-OK (P+E)  (10 negative controls caught)
+  span13 : WEAK-OK (P+E)  (6 negative controls caught)
+TOTAL: ALL 4 C4 SUBSYSTEMS PASS, 28/28 negative controls caught, elapsed 12.86s

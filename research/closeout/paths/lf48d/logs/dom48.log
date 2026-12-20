@@ -1,0 +1,51 @@
+PASS pi enclosure  [3.141592654, 3.141592654]
+PASS D1 r2>=1/3 and r2<=(1+d2)/2 give d2 >= -1/3 > -.334
+PASS D2 B(u) formula >= y C_6(yu) on a 41-point y grid, attained within 1e-2, 7 values of u  0.00017742140515494034
+PASS D2 C_7(-1) = cos^7(pi/7) (consistency of the two branches at u=-cos(pi/7))
+PASS D3 cos d=99/101: C_4(-cos d) < cos d/3  ([0.302227107, 0.302227107], [0.326732673, 0.326732673])
+PASS D3 cos d=99/101: .616 cos^9((pi+d)/9) < cos d/3  [0.326476616, 0.326476616]
+PASS D3 cos d=99/101: .616 C_7(-cos d) < cos d/3  [0.325637708, 0.325637708]
+PASS D3 cos d=99/101: cos^n((pi+d)/n) increasing for n=3..9
+PASS D3 d=.2: C_4(-cos d) < cos d/3  ([0.302408386, 0.302408386], [0.326688859, 0.326688859])
+PASS D3 d=.2: .616 cos^9((pi+d)/9) < cos d/3  [0.326392400, 0.326392400]
+PASS D3 d=.2: .616 C_7(-cos d) < cos d/3  [0.325734163, 0.325734163]
+PASS D3 d=.2: cos^n((pi+d)/n) increasing for n=3..9
+PASS D3 neg: with scale .70 instead of .616 the second bound is NOT below cos d/3  [0.370996155, 0.370996155]
+PASS D4 arccos(.8) <= 3*1.4/5  [0.643501109, 0.643501109]
+PASS D5 (3/2) C_2(2/3) <= 5/4  [1.250000000, 1.250000000]
+PASS D5 (3/2) C_3(2/3) <= 267/200  [1.331076550, 1.331076550]
+PASS D5 (3/2) C_4(2/3) <= 687/500  [1.372153197, 1.372153197]
+PASS D5 neg: (3/2) C_4(2/3) > 1.372 (a radius 1.372 would be too small)  [1.372153197, 1.372153197]
+PASS D6 C_3(-.8) < 1/3  [0.304662230, 0.304662230]
+PASS D7 .316^2 <= .10, .300^2 <= .09, .282^2 < .08
+PASS D8 L4 temp pivot, cos a=2/3, cot -.20: th >= i a/(i-1)
+PASS D8 L4 temp pivot, cos a=2/3, cot -.20: bound [0.797855769, 0.797855769] < 0.8
+PASS D8 S3 temp pivot, cos a=.8, cos -.20: th >= i a/(i-1)
+PASS D8 S3 temp pivot, cos a=.8, cos -.20: bound [0.672169565, 0.672169565] < 0.78
+PASS D9 S3, cos a=.8, cot -.076: th >= i a/(i-1)
+PASS D9 S3, cos a=.8, cot -.076: bound [0.779346110, 0.779346110] < 0.78
+PASS D9 L3, cos a=2/3, cot -.313: th >= i a/(i-1)
+PASS D9 L3, cos a=2/3, cot -.313: bound [0.799784387, 0.799784387] < 0.8
+PASS D8 L4 range: cos at cot -.20 >= -.197  [-0.196116135, -0.196116135]
+PASS D9 L3: cos at cot -.313 > -.300  [-0.298709681, -0.298709681]
+PASS D9 neg: at cot -.050 the S3 bound is NOT < .78 (the cut -.076 is not slack-free)  [0.798114977, 0.798114977]
+PASS D10 L2 lower: cot at d=.10 >= .10
+PASS D10 L2 upper: cot at d=2/3 <= .895
+PASS D10 S2 upper: cot at d=.8 = 4/3 <= 1.334
+PASS D10 S2 lower: d>0 => cot>0
+PASS D10 S3 lower: cot -.076 (D9) >= -.076
+PASS D10 S3 upper: d_3^S < .8 => cot < 4/3 <= 1.334
+PASS D10 L3,S2 lower: cot at d=-.05 >= -.051
+PASS D10 L3,S2 upper: cot at d=.74 <= 1.101
+PASS D10 L3,S3 lower: d>=0 => cot>=0
+PASS D10 L3,S3 upper: cot at d=2/3 <= .90
+PASS D10 cot(arccos .74) value  [1.100196912, 1.100196912]
+PASS D11 1/.78 = 50/39 < 1.285 and 1/.8 = 1.25 <= 1.285
+PASS D12 cot(3a/2) = 9/13 exactly for cos a = 4/5, and .692 < 9/13
+PASS D12 C_2(.8)cos(th-a) = (.54+.72b)/g on all cells; kmin larger at the left end
+D12 start nodes (right end r: node index, K[node], kmin(r)): {0: (14, 1165, [1.202813061, 1.202813061]), 100: (13, 1125, [1.127314991, 1.127314991]), 200: (11, 1070, [1.076160308, 1.076160308]), 300: (9, 1035, [1.042191150, 1.042191150]), 400: (7, 1018, [1.020560419, 1.020560419]), 500: (4, 1006, [1.007853428, 1.007853428]), 600: (1, 1001, [1.001604654, 1.001604654])}
+PASS D12 every start node K[first] <= kmin(r)
+PASS D12 archive rule gives the same start nodes  {0: 14, 100: 13, 200: 11, 300: 9, 400: 7, 500: 4, 600: 1}
+PASS D12 neg: using the left end .5 for the cell [.5,.6] gives a later start node (would drop lengths)  (4, 1)
+SUMMARY 48 checks 0 failed
+EXIT 0

@@ -1,0 +1,172 @@
+version: 1
+project: LeanGeom
+toolchain: leanprover/lean4:v4.36.0
+permitted_axioms: [propext, Classical.choice, Quot.sound]
+claims:
+  - id: U1
+    title: Exact 14-facet witness geometry and stability residuals
+    status: kernel_checked
+    lean_module: LeanGeom/FanPartition.lean
+    line_range: 972-1326
+    theorems: [LeanGeom.cert_toSet_eq_union, LeanGeom.cert_polyVol_eq, LeanGeom.cert_centroid_eq, LeanGeom.cert_irredundant, LeanGeom.polytopeOfCert_numFacets, LeanGeom.polytopeOfCert_mono]
+    notes: Radial gauge + fan-cone partition + 3-D Fubini simplex integration from UP.Cert.
+
+  - id: U2
+    title: Unconditional 14-facet monostable polytope existence from UP.Witness14.cert
+    status: kernel_checked
+    lean_module: LeanGeom/CertBridge.lean
+    line_range: 15-26
+    theorems: [LeanGeom.certBridge_concrete, LeanGeom.exists_monostable_14]
+    notes: Discharges UP unconditionally against Paper A rational certificate UP.Witness14.cert.
+
+  - id: U3
+    title: Certificate-to-concrete-polytope bridge and frozen spec equivalence
+    status: kernel_checked
+    lean_module: LeanGeom/SpecBridge.lean
+    line_range: 59-107
+    theorems: [LeanGeom.exists_monostable_14_frozen, LeanGeom.spec_numFacets_eq, LeanGeom.spec_mono_iff, LeanGeom.specFMin_iff_f14]
+    notes: Closes the previously informal U3 bridge (F1-F5) directly against LeanGeom.Spec.
+
+  - id: X1
+    title: Concrete top-level F_min = 14 theorem (route RES)
+    status: conditional_in_lean
+    lean_module: LeanGeom/TopConcrete.lean
+    line_range: 63-103
+    theorems: [LeanGeom.fmin_eq_14_concrete, LeanGeom.fmin_eq_14_body_concrete, LeanGeom.fmin_eq_14_body_frozen]
+    notes: UP, BR, and BodyNonthin->Nonthin discharged; parameterized over hLow, hCEN, hBodyNT/hNT, hRES.
+
+  - id: X2
+    title: Concrete top-level F_min = 14 theorem (route nonstrict13 / no13)
+    status: conditional_in_lean
+    lean_module: LeanGeom/TopConcrete.lean
+    line_range: 43-62
+    theorems: [LeanGeom.setting_concrete, LeanGeom.fmin_eq_14_of_x13_concrete, LeanGeom.fmin_eq_14_of_no13_frozen, LeanGeom.fmin_eq_14_of_x13_frozen]
+    notes: Preprint/no-13 route over concrete Polytope and frozen Spec.Polytope3.
+
+  - id: X3
+    title: Weak-blocker tree BR bridge and BodyNonthin-to-Nonthin eigenpair reduction
+    status: kernel_checked
+    lean_module: LeanGeom/BRBridge.lean
+    line_range: 49-558
+    theorems: [LeanGeom.parent_acyclic, LeanGeom.br_of_mono, LeanGeom.exists_posDef_sqrt, LeanGeom.nonthin_of_body_nonthin, LeanGeom.br_of_mono_frozen, LeanGeom.nonthin_of_body_nonthin_frozen]
+    notes: Discharges BR and NONTHIN-eigenpair bridge; hCEN and BodyNonthin remain explicit hypotheses.
+
+  - id: X4
+    title: Exclusion of F != 13 (F <= 12 and 13-facet B&B / census)
+    status: rust_or_python_outside_lean
+    lean_module: null
+    line_range: null
+    theorems: []
+    notes: F <= 12 and F = 13 exclusions are NOT formalized in Lean; hLow, hCEN, hX13, hRES enter as parameters.
+
+  - id: X5
+    title: Frozen Mathlib-only specification and kernel-checked rational interval helper
+    status: kernel_checked
+    lean_module: LeanGeom/IntervalCert.lean
+    line_range: 390-582
+    theorems: [LeanGeom.nonthin_sq_eq, LeanGeom.wall_cutoff_lt_235741, LeanGeom.secG_3_2_enclosure, LeanGeom.secG_interval_3_2_to_7_4, LeanGeom.secG3_interval_27_8_to_343_64, LeanGeom.lemma_W_wall_iv_bound, LeanGeom.lemma_W_concrete_bound_sample]
+    notes: LeanGeom.Spec imports only Mathlib; IntervalCert provides Q/Iv kernel-checked bounds.
+
+  - id: J6
+    title: Two-sided section test score convexity, monotonicity, and Lemma 6.4
+    status: kernel_checked
+    lean_module: LeanGeom/Sec6Algebra.lean
+    line_range: 124-540
+    theorems: [LeanGeom.secF_mono, LeanGeom.secF_convexOn, LeanGeom.secG_antitoneOn, LeanGeom.secG_convexOn, LeanGeom.secG3_antitoneOn, LeanGeom.secG3_convexOn, LeanGeom.score5_homog, LeanGeom.score5_mono, LeanGeom.secG_convexOn_frozen]
+    notes: Analytic core of section-6 score and Lemma 6.4; full Ball-body geometric Theorem 6.1 and trial inequality remain paper_only.
+
+  - id: J10
+    title: Lemma W weak-blocker chain cap and wall-time bound
+    status: kernel_checked
+    lean_module: LeanGeom/Sec6Algebra.lean
+    line_range: 731-1110
+    theorems: [LeanGeom.weak_blocker_cos_step, LeanGeom.r3Angle_triangle, LeanGeom.log_cos_concaveOn, LeanGeom.prod_cos_le_cos_sum_div_pow, LeanGeom.chain_cap_cos_pow, LeanGeom.lemma_W_wall_bound, LeanGeom.lemma_W_wall_bound_frozen]
+    notes: Proves chain cosine-power cap and wall bound; numerical interval sweep over 25 intervals stays outside Lean.
+
+  - id: S66q
+    title: R11 16-assignment arm-combination Jensen and cancelling transfers
+    status: kernel_checked
+    lean_module: LeanGeom/Sec6Algebra.lean
+    line_range: 542-685
+    theorems: [LeanGeom.score5_r11_jensen, LeanGeom.score5_r11_neg, LeanGeom.r11_all_16_assignments, LeanGeom.r11_transfer_eq_own_minus_other]
+    notes: Exhaustive 16-assignment finite check via kernel decide plus Jensen arm combination.
+
+  - id: S66v
+    title: Strict wall-time cutoff separation (2.32 < 2.35741) and weak-tie soundness
+    status: kernel_checked
+    lean_module: LeanGeom/IntervalCert.lean
+    line_range: 397-401
+    theorems: [LeanGeom.wall_cutoff_lt_235741, LeanGeom.blocker_strict_lt_one_iff]
+    notes: Exact cutoff inequality kernel-checked in Q/Iv; full 6+6 box searches (S66u/R10) are outside Lean.
+
+  - id: L12a
+    title: Exhaustive finite reader over 4,766 rooted trees on 12 labels
+    status: rust_or_python_outside_lean
+    lean_module: null
+    line_range: null
+    theorems: []
+    notes: Exact Python/Rust calculation outside Lean; enters Lean as explicit hypothesis hLow.
+
+  - id: L12b
+    title: Analytic lemmas of the F <= 12 exclusion
+    status: paper_only
+    lean_module: null
+    line_range: null
+    theorems: []
+    notes: Paper-level analytic lemmas (padding, contraction, slot prop, tridiagonal bounds) outside Lean.
+
+  - id: L12c
+    title: Section ratio bound <= 8 via Ball (1988)
+    status: paper_only
+    lean_module: null
+    line_range: null
+    theorems: []
+    notes: Cited geometric inequality outside Lean.
+
+  - id: C1_C3
+    title: 13-node tree enumeration (12,486 trees) and census stage readers
+    status: rust_or_python_outside_lean
+    lean_module: null
+    line_range: null
+    theorems: []
+    notes: Census enumeration and stage exclusions (12,483 trees) run outside Lean; enters via hCEN.
+
+  - id: C4
+    title: Census analytic geometric exclusions (stem10, deep13, axis13, span13)
+    status: paper_only
+    lean_module: null
+    line_range: null
+    theorems: []
+    notes: Credited geometric lemmas inside the census stage readers; outside Lean.
+
+  - id: H6_TIE
+    title: Weak-blocker ratio <= 1 boundary-tie hazard counterexample
+    status: kernel_checked
+    lean_module: LeanGeom/MonoUnstableTransfer.lean
+    line_range: 115-135
+    theorems: [LeanGeom.blocker_strict_lt_one_iff, LeanGeom.h6_weak_tie_hazard, LeanGeom.h6_weak_tie_hazard_frozen]
+    notes: Rational witness ((1,0,0), (1,1,0)) showing ratio <= 1 falsely prunes valid weak blockers.
+
+  - id: REG_TET
+    title: Regular-tetrahedron multi-equilibrium control and vertex instability test
+    status: kernel_checked
+    lean_module: LeanGeom/MonoUnstableTransfer.lean
+    line_range: 40-473
+    theorems: [LeanGeom.unstableVertex_iff_finset, LeanGeom.regTet_centroid_eq_zero, LeanGeom.regTet_all_facets_stable_and_all_vertices_unstable, LeanGeom.regTet_all_facets_stable_and_all_vertices_unstable_frozen]
+    notes: Centred regular tetrahedron has 4 stable facets and 4 unstable vertices on the same Polytope type.
+
+  - id: ADM13_WEAK_CORE
+    title: Named Adm13 live two-arm predicate, frame-only closed limits (Lemma Z / Thm 6.1'), Lemma A, and height-<=3 chain caps
+    status: kernel_checked
+    lean_module: LeanGeom/WeakCenterpiece.lean
+    line_range: 39-520
+    theorems: [LeanGeom.adm13_isCentredRows, LeanGeom.fmin_eq_14_of_adm13, LeanGeom.zero_row_wall_time_diverge, LeanGeom.score5_limit_contradiction, LeanGeom.height_le_3_chain_cap_lt_one_third, LeanGeom.weak_blocker_chain_norm_lt, LeanGeom.lemma_A_affine_no_y_bonus]
+    notes: Closes hAdmRows for named Adm13 and formalizes the closed-limit contradiction step without perturbing K; 13-node enumeration/exclusion remains outside Lean (X4).
+
+  - id: L12D_HLOW_BRIDGE
+    title: Weak-blocker padding to 12 labels (L12d), polar contraction duality, and hLow tree-exclusion reduction
+    status: kernel_checked
+    lean_module: LeanGeom/LowerBound12.lean
+    line_range: 33-336
+    theorems: [LeanGeom.pad_weak_blocker_tree, LeanGeom.exists_valid_tree12_of_mono_le_12, LeanGeom.polar_contraction_iff, LeanGeom.polar_contraction_dual_support, LeanGeom.hLow_of_tree12_excluded, LeanGeom.fmin_ge_13_of_tree12_excluded, LeanGeom.fmin_eq_14_of_tree12_and_x13, LeanGeom.section_ratio_eight_contradiction, LeanGeom.chain_depth_cos_bound]
+    notes: Avoids strict-only Lemma 10.2 truncation; finite 4,766-tree check remains outside Lean.

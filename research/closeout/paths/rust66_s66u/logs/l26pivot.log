@@ -1,0 +1,5 @@
+rust66_s66u (ArmTree pairing) | mode=l26pivot | threads=24 | S=2^40
+l26pivot_23 | PASS | cells 1536/1536 | nodes 12395029 | moment 6196763 | infeas 752 | min_ratio 1000000002 | csum c3938c3f58274963 | 37.288s
+l26pivot_32 | PASS | cells 1536/1536 | nodes 47897889 | moment 23948209 | infeas 736 | min_ratio 1000000001 | csum 162291021ef753bc | 125.505s
+l26pivot_33 | PASS | cells 1536/1536 | nodes 1922837 | moment 960531 | infeas 888 | min_ratio 1000000008 | csum ffea36a96591057b | 9.259s
+OVERALL: PASS

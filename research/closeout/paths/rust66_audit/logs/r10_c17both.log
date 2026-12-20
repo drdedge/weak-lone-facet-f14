@@ -1,0 +1,8 @@
+rust66_r10deps | mode=c17both | threads=4 | S=2^40 | BSCALE=2^48
+c17both_m6_LM | PASS | nodes 37679 | leaves 18840 ([0, 625, 8286, 9929, 0, 0]) | min_gap 6.413303e-5 | csum 67c569f9688f45a1 | 7.552s
+c17both_m7_ML | PASS | nodes 45391 | leaves 22696 ([0, 391, 16827, 5478, 0, 0]) | min_gap 7.532848e-5 | csum 1038f583343bc00b | 7.082s
+c17both_m8_HL | PASS | nodes 474349 | leaves 237175 ([420, 117013, 118247, 1495, 0, 0]) | min_gap 2.860809e-3 | csum 675b7ddb0111109a | 18.794s
+c17both_m9_LH | PASS | nodes 9429 | leaves 4715 ([279, 703, 2844, 889, 0, 0]) | min_gap 7.113185e-4 | csum 1f503c70b3e85816 | 1.415s
+c17both_ctl | FAIL | nodes 50001 | leaves 24992 ([0, 46, 24098, 848, 0, 0]) | min_gap 3.441706e-6 | csum 20cb9a9e4928f379 | 12.273s
+  unresolved: [(0.10693359375, 0.107177734375), (0.20334472656249503, 0.20374999999999588), (0.998291015625, 0.99853515625), (0.87451171875, 0.875), (-0.88671875, -0.8828125)]
+OVERALL: PASS

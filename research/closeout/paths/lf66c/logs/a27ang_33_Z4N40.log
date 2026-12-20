@@ -1,0 +1,2 @@
+case 33 Z 4 N 40 gamma_lo -1/2 main PASS nodes 3671 leaves {'volume': 964, 'plane_A': 579, 'plane_B': 293} sum 1836 min plane gap 0.017747170675647794 time 15.6
+rc=0

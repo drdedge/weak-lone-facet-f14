@@ -1,0 +1,4 @@
+# replay: cd /tmp && python3 -IB $D/fpcheck.py 3000 1 --fp2 --bad x00   (D=research/closeout/paths/lf66d)
+fpcheck N 3000 seed 1 fp2 bad x00 boxes 3000 with correction 2166 violations 17840
+first violation ('inside first pole', 0.412363461430442, 0.9642236293279258, 1.0, False, (0.0, 1.6120485569547067), (0.7283746521976547, 0.41954719493493875, 0.1466202036865531))
+rc=0

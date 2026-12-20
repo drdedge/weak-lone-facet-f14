@@ -1,0 +1,43 @@
+# /tmp$ OMP_NUM_THREADS=1 <venv-python> -IB <thm61>/t61_bodies.py zero 15 1 <thm61>/logs/bodies_zero.jsonl
+cube zero rows [0, 1, 4, 5] eps=1e-1 l62=7.438971e-01 l63=6.750000e+00 phi=1.024348e+01 pos=1.774542e-04 pre=1.123755e-01 vc=8.012087e+00 vcU=8.012080e+00
+cube zero rows [0, 1, 4, 5] eps=1e-2 l62=6.500218e-01 l63=6.750000e+00 phi=1.005010e+01 pos=1.777745e-06 pre=6.949857e-02 vc=8.000121e+00 vcU=8.000121e+00
+cube zero rows [0, 1, 4, 5] eps=1e-3 l62=7.888304e-01 l63=6.750000e+00 phi=1.032766e+01 pos=1.777777e-08 pre=1.852729e-01 vc=8.000001e+00 vcU=8.000001e+00
+cube zero rows [0, 1, 4, 5] eps=1e-4 l62=6.386034e-01 l63=6.750000e+00 phi=1.002721e+01 pos=1.777778e-10 pre=5.632254e-02 vc=8.000000e+00 vcU=8.000000e+00
+cube zero rows [0, 1, 4, 5] eps=1e-5 l62=6.403999e-01 l63=6.750000e+00 phi=1.003080e+01 pos=1.777778e-12 pre=5.412419e-02 vc=8.000000e+00 vcU=8.000000e+00
+cube zero rows [0, 1, 4, 5] eps=1e-6 l62=6.421124e-01 l63=6.750000e+00 phi=1.003422e+01 pos=1.777778e-14 pre=5.312784e-02 vc=8.000000e+00 vcU=8.000000e+00
+cube zero rows [0, 1, 4, 5] eps=1e-7 l62=6.415252e-01 l63=6.750000e+00 phi=1.003305e+01 pos=1.777778e-16 pre=5.179820e-02 vc=8.000000e+00 vcU=8.000000e+00
+cube zero rows [0, 1, 4, 5] eps=1e-8 l62=6.413641e-01 l63=6.750000e+00 phi=1.003273e+01 pos=1.777778e-18 pre=5.351671e-02 vc=8.000000e+00 vcU=8.000000e+00
+triprism zero rows [2, 3, 4] eps=1e-1 l62=2.683065e-02 l63=1.025574e-06 phi=6.417771e-02 pos=5.257693e-03 pre=6.677977e-03 vc=1.047545e-02 vcU=3.156460e-02
+triprism zero rows [2, 3, 4] eps=1e-2 l62=9.671059e-02 l63=1.156352e-10 phi=1.935329e-01 pos=5.587571e-05 pre=2.417179e-02 vc=1.117469e-04 vcU=3.352563e-04
+triprism zero rows [2, 3, 4] eps=1e-3 l62=9.971091e-01 l63=1.170314e-14 phi=1.994219e+00 pos=5.621251e-07 pre=2.481972e-01 vc=3.372751e-06 vcU=3.372751e-06
+triprism zero rows [2, 3, 4] eps=1e-4 l62=1.016185e+00 l63=1.171719e-18 phi=2.032369e+00 pos=5.624625e-09 pre=2.539762e-01 vc=1.124925e-08 vcU=3.374775e-08
+triprism zero rows [2, 3, 4] eps=1e-5 l62=1.199793e+00 l63=1.171859e-22 phi=2.399586e+00 pos=5.624963e-11 pre=2.998377e-01 vc=1.124992e-10 vcU=3.374978e-10
+triprism zero rows [2, 3, 4] eps=1e-6 l62=9.768618e-01 l63=1.171873e-26 phi=1.953724e+00 pos=5.624996e-13 pre=2.439348e-01 vc=1.124999e-12 vcU=3.374998e-12
+triprism zero rows [2, 3, 4] eps=1e-7 l62=1.248813e+00 l63=1.171875e-30 phi=2.497626e+00 pos=5.625000e-15 pre=3.122030e-01 vc=1.125000e-14 vcU=3.375000e-14
+triprism zero rows [2, 3, 4] eps=1e-8 l62=9.238876e-01 l63=1.171875e-34 phi=1.847775e+00 pos=5.625000e-17 pre=2.305050e-01 vc=1.125000e-16 vcU=3.375000e-16
+wedge zero rows [0, 3, 4] eps=1e-1 l62=3.617735e-01 l63=1.409236e+01 phi=1.804425e+01 pos=4.802413e-01 pre=1.050416e-01 vc=1.282791e+01 vcU=1.282791e+01
+wedge zero rows [0, 3, 4] eps=1e-2 l62=2.367141e-01 l63=1.409914e+01 phi=1.779897e+01 pos=4.801587e-01 pre=5.846160e-02 vc=1.283184e+01 vcU=1.283184e+01
+wedge zero rows [0, 3, 4] eps=1e-3 l62=1.674189e-01 l63=1.409920e+01 phi=1.766042e+01 pos=4.801579e-01 pre=1.810930e-02 vc=1.283188e+01 vcU=1.283188e+01
+wedge zero rows [0, 3, 4] eps=1e-4 l62=2.073074e-01 l63=1.409920e+01 phi=1.774020e+01 pos=4.801579e-01 pre=4.236037e-02 vc=1.283188e+01 vcU=1.283188e+01
+wedge zero rows [0, 3, 4] eps=1e-5 l62=2.057989e-01 l63=1.409920e+01 phi=1.773718e+01 pos=4.801579e-01 pre=4.091763e-02 vc=1.283188e+01 vcU=1.283188e+01
+wedge zero rows [0, 3, 4] eps=1e-6 l62=2.062116e-01 l63=1.409920e+01 phi=1.773801e+01 pos=4.801579e-01 pre=4.119560e-02 vc=1.283188e+01 vcU=1.283188e+01
+wedge zero rows [0, 3, 4] eps=1e-7 l62=2.128028e-01 l63=1.409920e+01 phi=1.775119e+01 pos=4.801579e-01 pre=4.496984e-02 vc=1.283188e+01 vcU=1.283188e+01
+wedge zero rows [0, 3, 4] eps=1e-8 l62=2.128029e-01 l63=1.409920e+01 phi=1.775119e+01 pos=4.801579e-01 pre=4.496988e-02 vc=1.283188e+01 vcU=1.283188e+01
+frustum zero rows [0, 1, 2, 3] eps=1e-1 l62=2.042440e-02 l63=6.294064e+00 phi=1.147944e+01 pos=4.049905e-02 pre=4.341935e-03 vc=1.369930e+00 vcU=1.109025e+01
+frustum zero rows [0, 1, 2, 3] eps=1e-2 l62=2.356173e-01 l63=6.224298e+00 phi=1.172430e+01 pos=2.175281e-02 pre=2.240421e-01 vc=1.369839e+00 vcU=1.094294e+01
+frustum zero rows [0, 1, 2, 3] eps=1e-3 l62=2.588705e-01 l63=6.223603e+00 phi=1.171769e+01 pos=2.156460e-02 pre=2.446291e-01 vc=1.369838e+00 vcU=1.094146e+01
+frustum zero rows [0, 1, 2, 3] eps=1e-4 l62=3.459700e-01 l63=6.223596e+00 phi=1.172026e+01 pos=2.156272e-02 pre=3.297008e-01 vc=1.369838e+00 vcU=1.094145e+01
+frustum zero rows [0, 1, 2, 3] eps=1e-5 l62=2.204400e-01 l63=6.223596e+00 phi=1.159615e+01 pos=2.156270e-02 pre=1.992495e-01 vc=1.369838e+00 vcU=1.094145e+01
+frustum zero rows [0, 1, 2, 3] eps=1e-6 l62=3.007653e-01 l63=6.223596e+00 phi=1.167477e+01 pos=2.156270e-02 pre=2.835670e-01 vc=1.369838e+00 vcU=1.094145e+01
+frustum zero rows [0, 1, 2, 3] eps=1e-7 l62=2.790774e-01 l63=6.223596e+00 phi=1.165325e+01 pos=2.156270e-02 pre=2.598145e-01 vc=1.369838e+00 vcU=1.094145e+01
+frustum zero rows [0, 1, 2, 3] eps=1e-8 l62=2.471023e-01 l63=6.223596e+00 phi=1.162094e+01 pos=2.156270e-02 pre=2.250179e-01 vc=1.369838e+00 vcU=1.094145e+01
+=== zero seed 15: 32 body/frame evaluations; global minima of the margins ===
+  l62                    +2.042440e-02  (frustum eps=1e-1)
+  l63                    +1.171875e-34  (triprism eps=1e-8)
+  phi                    +6.417771e-02  (triprism eps=1e-1)
+  pos                    +1.777778e-18  (cube eps=1e-8)
+  pre                    +4.341935e-03  (frustum eps=1e-1)
+  vc                     +1.125000e-16  (triprism eps=1e-8)
+  vcU                    +3.375000e-16  (triprism eps=1e-8)
+violations (excluding negative controls): 0
+rc=0

@@ -1,0 +1,15 @@
+rust66_s66p_tail cmd=c26up_g0_hole_probe threads=4
+  [hole_cov4_baseline] started 1 shards on 4 threads (max_nodes=100000)
+hole_cov4_baseline | FAIL | shards 1 | nodes 1 | leaves 0 {} | corr (own:14 oth:14 iA:2 iB:2 f5:0 t2:0) | min_gap None | csum 71d99b3fbda921e0 | 0.009s
+  fail_reason: min_width
+  unresolved box: [(0.2499949336051941, 0.24999499320983887), (0.7372199296951294, 0.7372199892997742), (0.43843066692352295, 0.4384307265281677), (0.8081081509590149, 0.8081082105636597), (-0.9743042588233948, -0.97430419921875)]
+  [hole_cov4b_f5_1_4_2_96_9alphas] started 1 shards on 4 threads (max_nodes=100000)
+hole_cov4b_f5_1_4_2_96_9alphas | PASS | shards 1 | nodes 1 | leaves 1 {inclined: 1} | corr (own:0 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 2.354523e0 | csum 7e887e6a3af88c43 | 0.011s
+  [hole_cov4b_f5_1_4_2_96_2alphas] started 1 shards on 4 threads (max_nodes=100000)
+hole_cov4b_f5_1_4_2_96_2alphas | PASS | shards 1 | nodes 1 | leaves 1 {inclined: 1} | corr (own:0 oth:0 iA:0 iB:0 f5:1 t2:0) | min_gap 2.759990e-1 | csum 7e887e6a3af88c43 | 0.004s
+  [hole_cov4b_f5_1_4_3_96_9alphas_diag] started 1 shards on 4 threads (max_nodes=100000)
+hole_cov4b_f5_1_4_3_96_9alphas_diag | PASS | shards 1 | nodes 1 | leaves 1 {inclined: 1} | corr (own:0 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 2.354523e0 | csum 7e887e6a3af88c43 | 0.004s
+  [hole_cov4b_wide_1e5_f5_1_4_2_96_9alphas] started 1 shards on 4 threads (max_nodes=500000)
+hole_cov4b_wide_1e5_f5_1_4_2_96_9alphas | PASS | shards 1 | nodes 1 | leaves 1 {inclined: 1} | corr (own:0 oth:0 iA:0 iB:0 f5:0 t2:0) | min_gap 2.344305e0 | csum 7e887e6a3af88c43 | 0.004s
+hole_probe exact_f2=true wide_1e5=true
+exit_code=0
