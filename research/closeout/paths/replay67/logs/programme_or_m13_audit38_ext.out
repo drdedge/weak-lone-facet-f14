@@ -1,0 +1,7 @@
+short quota 729688944836 without terminal sharing 3886
+variant 2 crossing 5 tags + conditioned subboxes [15, 0, 0, 29, 0]
+variant 2 crossing 4 tags + conditioned subboxes [43, 0, 0, 205, 0]
+variant 2 crossing 3 tags + conditioned subboxes [78, 251, 1885, 78, 19371]
+variant 2 crossing 2 tags + conditioned subboxes [65, 231, 544, 172, 3538]
+variant 9 crossing 3 tags + conditioned subboxes [74, 305, 1374, 78, 11585]
+variant 9 crossing 2 tags + conditioned subboxes [63, 285, 368, 166, 2186]

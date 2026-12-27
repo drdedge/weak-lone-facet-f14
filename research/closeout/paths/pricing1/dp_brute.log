@@ -1,0 +1,5 @@
+walk.rs: 300 instances, 930 positive radius points, DP >= brute everywhere, max brute/DP = 1.000000
+tilted.rs: 300 instances, 906 positive radius points, DP >= brute everywhere, max brute/DP = 1.000000
+walk.rs: 300 instances, 988 positive radius points, DP >= brute everywhere, max brute/DP = 1.000000
+tilted.rs: 300 instances, 947 positive radius points, DP >= brute everywhere, max brute/DP = 1.000000
+rc=0

@@ -1,0 +1,27 @@
+9_2000003_1 leaves 23
+9_2000013_2 leaves 28
+9_200004_1 leaves 61
+9_2000103_2 leaves 30
+9_200014_2 leaves 65
+9_20005_1 leaves 206
+9_2001003_2 leaves 36
+9_200104_2 leaves 74
+9_20015_2 leaves 177
+9_2010003_2 leaves 29
+9_201004_2 leaves 69
+9_20105_2 leaves 179
+9_207_1 leaves 273
+9_2116_2 leaves 3796
+5455 depth 1 9_207_1 9_2116_2 9_20005_1 9_200004_1 9_2000003_1
+5717 depth 2 9_207_1 9_2116_2 9_20105_2 9_201004_2 9_2010003_2
+5821 depth 3 9_207_1 9_2116_2 9_20015_2 9_200104_2 9_2001003_2
+5860 depth 4 9_207_1 9_2116_2 9_20005_1 9_200014_2 9_2000103_2
+5877 depth 5 9_207_1 9_2116_2 9_20005_1 9_200004_1 9_2000013_2
+both readers 4483 new leaves 563 baseline leaves IDs [5455, 5717, 5821, 5860, 5877]
+halfturn14 stable [0]
+wafer14 stable [0, 13]
+reshetov_14 stable [10]
+17 control bodies passed
+halfturn14 stable [0]
+reshetov_14 stable [10]
+17 controls passed

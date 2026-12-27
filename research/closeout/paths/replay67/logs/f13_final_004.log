@@ -1,0 +1,26 @@
+scope F12 2923 and F13 2923, 7653, 7481
+arm lengths 6 5 verified {'central': 2865, 'fan': 15161, 'support': 1482, 'infeasible': 70} total 19578
+229 initial
+upper 6250 4415
+azimuth 0 500 fan 40 19 arm leaves 414 451
+azimuth 500 900 fan 40 53 arm leaves 466 481
+azimuth 900 1250 fan 40 82 arm leaves 466 451
+azimuth 1250 1600 fan 40 109 arm leaves 471 423
+azimuth 1600 1750 fan 44 129 arm leaves 1069 1812
+azimuth 1750 1900 fan 40 140 arm leaves 891 1269
+azimuth 1900 2050 fan 38 151 arm leaves 717 788
+azimuth 2050 2200 fan 36 163 arm leaves 802 478
+azimuth 2200 2300 fan 32 173 arm leaves 607 414
+azimuth 2300 2500 fan 32 184 arm leaves 831 413
+azimuth 2500 2700 fan 32 200 arm leaves 555 346
+azimuth 2700 2900 fan 30 215 arm leaves 528 270
+azimuth 2900 3200 fan 30 240 arm leaves 481 308
+azimuth 3200 3500 fan 30 270 arm leaves 341 289
+azimuth 3500 4000 fan 28 300 arm leaves 678 282
+azimuth 4000 4500 fan 26 350 arm leaves 563 237
+azimuth 4500 5000 fan 26 400 arm leaves 521 197
+azimuth 5000 5500 fan 26 450 arm leaves 456 202
+azimuth 5500 6000 fan 26 500 arm leaves 330 311
+azimuth 6000 6250 fan 23 500 arm leaves 235 268
+ring leaves 21112
+open domain q < 1600, both inclination indices in (5750,11500), both delta indices < 3100

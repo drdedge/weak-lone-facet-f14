@@ -1,0 +1,195 @@
+stage	reader_id	command	cwd	exit	seconds	receipt_compare	committed_transcript	min_margin	note
+177	P01	replay.py primary	monostable-9-through-13/programme	0	417.8	byte-identical	logs/primary.txt	5+6 central: min scaled margin 7584894407 / 64e9 (printed)	CPython 3.12.3 -IBS, threads=1
+177	P02	replay.py audit	monostable-9-through-13/programme	0	854.6	byte-identical	logs/audit.txt	second reader: min surplus 118534423046 (printed, "PASS slices 10 minimum")	CPython 3.12.3 -IBS, threads=1
+177	P03	split38/verify_extensions.py	monostable-9-through-13/programme	0	81.6	byte-identical	split38/extension-replay.log	harness: min D2 surplus 13503 units (rel 1.5e-8); min shared() S2 5642 units (rel 1.4e-8)	CPython 3.12.3 -IBS, threads=1
+177	P04	audit38/audit.py extensions	monostable-9-through-13/programme	0	233.4	byte-identical	audit38/extensions.log	not printed (integer strict comparison)	CPython 3.12.3 -IBS, threads=1
+177	P05	audit38/audit.py main	monostable-9-through-13/programme	0	79.7	byte-identical	audit38/main.log	not printed (integer strict comparison)	CPython 3.12.3 -IBS, threads=1
+177	P06	audit38/audit.py templates	monostable-9-through-13/programme	0	0.5	byte-identical	audit38/templates.log	structural (no margin)	CPython 3.12.3 -IBS, threads=1
+177	P07	rotation/check38_scope.py	monostable-9-through-13/programme	0	0.06	byte-identical	rotation/check38_scope.txt	structural (no margin)	CPython 3.12.3 -IBS, threads=1
+177	P08	rotation/check38_replay.py	monostable-9-through-13/programme	0	515.0	identical except the printed ns timings	rotation/check38_replay.txt	drives P03/P04/P05 and mutation controls	CPython 3.12.3 -IBS, threads=1
+177	P09	rotation/interface47.py	monostable-9-through-13/programme	0	0.06	byte-identical	rotation/interface47.log	structural (no margin)	CPython 3.12.3 -IBS, threads=1
+177	P10	audit38/audit47.py	monostable-9-through-13/programme	0	65.0	byte-identical	audit38/audit47.log	harness could not reach its comparison (require(balance>0) idiom); strict `> 0` on integers	CPython 3.12.3 -IBS, threads=1
+177	P11	audit38/check56.py	monostable-9-through-13/programme	0	2.1	byte-identical	audit38/check56.log	structural (no margin)	CPython 3.12.3 -IBS, threads=1
+177	P12	other/verify.py	monostable-9-through-13/programme	0	151.4	byte-identical	other/verify.txt	harness: min D1 56510113 units (rel 1.0e-4); min S2 51923 (rel 3.2e-7)	CPython 3.12.3 -IBS, threads=1
+177	P13	other/check_angles.py	monostable-9-through-13/programme	0	31.0	byte-identical	other/angles_checked.txt	harness: min D1 56090929 (rel 8.4e-5); min S2 2439603 (rel 1.7e-5)	CPython 3.12.3 -IBS, threads=1
+177	P14	other/check_shift.py	monostable-9-through-13/programme	0	17.9	byte-identical	other/shift_checked.txt	harness: min D1 1103216 units (rel 2.0e-6)	CPython 3.12.3 -IBS, threads=1
+177	P15	rotation/check9.py	monostable-9-through-13/programme	0	0.18	byte-identical	rotation/check9-scope.txt	structural (rational bound 1331/4096 < 1/3)	CPython 3.12.3 -IBS, threads=1
+177	P16	twins/verify.py	monostable-9-through-13/programme	0	130.6	byte-identical	twins/verify.log	harness: min D1 61538 (rel 2.6e-7); min S1 82721; min S2 1011 units (rel 7.0e-9)	CPython 3.12.3 -IBS, threads=1
+177	P17	twins/audit.py	monostable-9-through-13/programme	0	880.0	byte-identical	twins/audit.log	not printed (integer strict comparison)	CPython 3.12.3 -IBS, threads=1
+177	P18	ledger.py + audit_ledger.py	monostable-9-through-13/programme	0	1.7	self-check passed	ledger.json (self-check)	bookkeeping only	CPython 3.12.3 -IBS, threads=1
+177	P19	dp-audit/replay.py 5	monostable-9-through-13/programme	0	32.2	byte-identical	dp-audit/replay.log	not printed	CPython 3.12.3 -IBS, threads=1
+177	P20	rounding.py	monostable-9-through-13/programme	0	38.8	byte-identical	logs/rounding.txt	all 122,880 tangent bins	CPython 3.12.3 -IBS, threads=1
+185	M01	siblings/verify.py	monostable-9-through-13/minimum13	0	360 (group tip1)	byte-identical (replay.sh diff -u)	siblings/verify.log	see tie_status_update.tsv	bash replay.sh tip1
+185	M02	siblings/independent.py 2 4 5 short 3	monostable-9-through-13/minimum13	0	159 (group tip2)	byte-identical (replay.sh diff -u)	siblings/independent.log	see tie_status_update.tsv	bash replay.sh tip2
+185	M03	transfer/early_replay.py	monostable-9-through-13/minimum13	0	177 (group pivots)	byte-identical (replay.sh diff -u)	transfer/early_replay.log	see tie_status_update.tsv	bash replay.sh pivots
+185	M04	transfer/verify.py + audit.py + mutations.py	monostable-9-through-13/minimum13	0	177 (group pivots)	byte-identical (replay.sh diff -u)	transfer/{verify,audit,mutations}.log	see tie_status_update.tsv	bash replay.sh pivots
+185	M05	transfer/verify4399.py + audit4399.py + mutation4399.py	monostable-9-through-13/minimum13	0	177 (group pivots)	byte-identical (replay.sh diff -u)	transfer/{verify4399,audit4399,mutation4399}.log	see tie_status_update.tsv	bash replay.sh pivots
+185	M06	transfer/three/check.py	monostable-9-through-13/minimum13	0	177 (group pivots)	byte-identical (replay.sh diff -u)	transfer/three/check.log	see tie_status_update.tsv	bash replay.sh pivots
+185	M07	transfer/three/check4443.py	monostable-9-through-13/minimum13	0	177 (group pivots)	byte-identical (replay.sh diff -u)	transfer/three/check4443.log	see tie_status_update.tsv	bash replay.sh pivots
+185	M08	transfer/three/tall.py + read_low.py + audit_low.py + test_low.py	monostable-9-through-13/minimum13	0	177 (group pivots)	byte-identical (replay.sh diff -u)	transfer/three/{tall,read_low,audit_low,test_low}.log	see tie_status_update.tsv	bash replay.sh pivots
+185	M09	transfer/more/check_high.py + check_low.py 542 32 33	monostable-9-through-13/minimum13	0	177 (group pivots)	byte-identical (replay.sh diff -u)	transfer/more/{check_high,check_low}.log	see tie_status_update.tsv	bash replay.sh pivots
+185	M10	transfer/more/reuse.py	monostable-9-through-13/minimum13	0	177 (group pivots)	byte-identical (replay.sh diff -u)	transfer/more/reuse.log	see tie_status_update.tsv	bash replay.sh pivots
+185	M11	transfer/rotate/{ends,check 2,one primary 3,one audit 3,mutation 2,mutation 3}	monostable-9-through-13/minimum13	0	123 (group rotate)	byte-identical (replay.sh diff -u)	transfer/rotate/*.log	see tie_status_update.tsv	bash replay.sh rotate
+185	M12	siblings/scope.py + mutations.py + height10/{replay,check,mutations}.py	monostable-9-through-13/minimum13	0	226 (group paths)	byte-identical (replay.sh diff -u)	siblings/{scope,mutations}.log, siblings/height10/*.log	see tie_status_update.tsv	bash replay.sh paths
+185	M13	siblings/next10/{replay,independent,mutations}.py	monostable-9-through-13/minimum13	0	226 (group paths)	byte-identical (replay.sh diff -u)	siblings/next10/*.log	see tie_status_update.tsv	bash replay.sh paths
+192	J000	low.py 65l 56l	f13_final/forks	0	53.0	byte-identical	forks/low.log	n/p	note tags FIVE,T7718,T7508
+192	J001	low_audit.py	f13_final/.	0	61.0	byte-identical	low_audit.txt	n/p	note tags FIVE,T7718,T7508
+192	J002	fringe.py pen	f13_final/forks	0	123.0	exit 0 only (no byte transcript committed)		n/p	note tags FIVE,T7718,T7508
+192	J003	audit_fringe.py pen	f13_final/paths	0	148.8	byte-identical	paths/audit_fringe.log	n/p	note tags FIVE,T7718,T7508
+192	J004	central/verify.py	f13_final/PIN	0	238.6	byte-identical	pins/185 programme/central/replay.log	n/p	note tags FIVE
+192	J005	central/audit.py	f13_final/PIN	0	496.9	byte-identical	pins/185 programme/central/audit.log	n/p	note tags FIVE
+192	J006	controls.py	f13_final/forks	0	11.1	byte-identical	forks/controls.log	n/p	note tags FIVE
+192	J007	controls.py	f13_final/paths	0	1.3	byte-identical	paths/controls.log	n/p	note tags FIVE
+192	J008	walk.py 6 3 0 20 224 92 50 0	f13_final/forks	0	175.8	byte-identical	forks/test56.log,forks/test56-long.log	550287027	note tags FIVE
+192	J009	walk.py 6 4 0 20 224 92 50 0	f13_final/forks	0	197.0	byte-identical	forks/test56.log,forks/test56-long.log	550287027	note tags FIVE
+192	J010	walk.py 5 3 0 20 224 92 50 0	f13_final/forks	0	172.3	byte-identical	forks/test56-short.log	2939265953	note tags FIVE
+192	J011	audit_fork.py 0 20 6 3	f13_final/paths	0	166.4	byte-identical	paths/audit_long.log,paths/audit_fork.log	n/p	note tags FIVE
+192	J012	audit_fork.py 0 20 6 4	f13_final/paths	0	172.2	byte-identical	paths/audit_long.log,paths/audit_fork.log	n/p	note tags FIVE
+192	J013	audit_fork.py 0 20 5 3	f13_final/paths	0	198.3	byte-identical	paths/audit_short.log	n/p	note tags FIVE
+192	J014	fringe.py any	f13_final/forks	0	118.5	byte-identical	forks/any.log	n/p	note tags T7718,T7508
+192	J015	audit_fringe.py full	f13_final/paths	0	149.4	byte-identical	paths/audit_full.log	n/p	note tags T7718,T7508
+192	J016	ring.py 56	f13_final/.	0	464.8	every line verbatim in committed transcripts		n/p	note tags T7718,T7508
+192	J017	audit_ring.py	f13_final/lifting	0	617.7	byte-identical	lifting/audit_ring.txt	n/p	note tags T7718
+192	J018	ring_audit.py	f13_final/sections	0	0.3	byte-identical	sections/ring_audit.txt	n/p	note tags T7718
+192	J019	receipts.py 5 --replay	f13_final/.	0	1256.5	self-asserting: receipts.py --replay regenerates each menu and asserts equality with the committed file		1120615173	note tags T7718
+192	J020	receipts.py 5 --replay	f13_final/paths	0	1617.4	byte-identical	paths/receipts_5.log	45970687172	note tags T7718
+192	J021	short.py 0 0 1 2 3 4 5 6 7 8 9 10 11 12 17 18 19	f13_final/.	0	67.6	every line verbatim in committed transcripts		n/p	note tags T7508
+192	J022	short.py 565000 13	f13_final/.	0	6.5	byte-identical	short13.txt	n/p	note tags T7508
+192	J023	short.py 566000 14 15 16	f13_final/.	0	18.3	byte-identical	shortmid.txt	n/p	note tags T7508
+192	J024	joint.py	f13_final/.	0	245.1	exit 0 only (no byte transcript committed)		n/p	note tags T7508
+192	J025	strong.py	f13_final/lifting	0	468.4	every line verbatim in committed transcripts		n/p	note tags T7508
+192	J026	ordinary.py	f13_final/lifting	0	306.1	byte-identical	lifting/ordinary.txt	n/p	note tags T7508
+192	J027	review7508.py	f13_final/construct	0	2.2	byte-identical	construct/review7508-direct.log	n/p	note tags T7508
+192	J028	receipts.py 6 --replay	f13_final/.	0	818.3	self-asserting: receipts.py --replay regenerates each menu and asserts equality with the committed file; log identical on two runs		1174675739	note tags T7508
+192	J029	receipts.py 6 --replay	f13_final/paths	0	934.4	byte-identical	paths/receipts_6.log	8643897192	note tags T7508
+192	J030	replay7075.py	f13_final/turns	0	1171.7	identical modulo timings	turns/full7075.txt (modulo timings)	n/p	note tags T7075
+192	J031	exterior.py short	f13_final/turns	0	68.9	byte-identical	turns/short.txt	n/p	note tags T7076
+192	J032	exterior_audit.py high	f13_final/turns	0	500.0	every line verbatim in committed transcripts		n/p	note tags T7076
+192	J033	small_terminal.py 7076 all	f13_final/turns	0	820.0	byte-identical	turns/small7076.txt	n/p	note tags T7076
+192	J034	replay7076.py	f13_final/turns	0	221.1	identical modulo timings	turns/full7076.txt (modulo timings)	n/p	note tags T7076
+192	J035	expanded.py 7 2 0 19 192 68 100 1	f13_final/forks	0	112.8	byte-identical	forks/wide7l.log	n/p	note tags T7076
+192	J036	expanded.py 7 2 0 14 192 68 100 0	f13_final/forks	0	97.8	byte-identical	forks/q7h.log	n/p	note tags T7076
+192	J037	expanded.py 7 1 28 36 240 92 50 0	f13_final/forks	0	82.8	byte-identical	forks/q7-extra.log	n/p	note tags T7076
+192	J038	audit_47.py 7 2 1 0 19 1	f13_final/paths	0	123.9	byte-identical	forks/audit7l.log	n/p	note tags T7076
+192	J039	audit_47.py 7 2 2 0 14 1	f13_final/paths	0	100.7	byte-identical	forks/audit7h.log	n/p	note tags T7076
+192	J040	audit_47.py 7 1 2 28 36 3	f13_final/paths	0	127.1	byte-identical	forks/audit7h-end.log	n/p	note tags T7076
+192	J041	quota.py low	f13_final/forks	0	20.0	byte-identical	forks/quota-low.log	n/p	note tags T7461
+192	J042	quota.py short 2 0 550 15872 16384 0 32768 0	f13_final/forks	0	101.6	byte-identical	forks/short-top.log	n/p	note tags T7461
+192	J043	quota.py short 2 0 556 15872 16384 0 32768 1	f13_final/forks	0	47.6	byte-identical	forks/quota-short0.log	n/p	note tags T7461
+192	J044	quota.py short 2 1 554 12600 15872 0 14500 0	f13_final/forks	0	362.1	byte-identical	forks/short-mid.log	n/p	note tags T7461
+192	J045	quota.py short 3 1 591 12600 15872 14500 32768 0	f13_final/forks	0	0.2	byte-identical	forks/short-side.log	n/p	note tags T7461
+192	J046	quota.py short 3 1 591 0 12600 0 32768 0	f13_final/forks	0	136.7	byte-identical	forks/short-bottom.log	n/p	note tags T7461
+192	J047	quota.py long 2 0 550 1	f13_final/forks	0	26.0	byte-identical	forks/quota-long0.log	n/p	note tags T7461
+192	J048	high47.py 2 1 554 28	f13_final/forks	0	829.6	byte-identical	forks/long-check1.log	n/p	note tags T7461
+192	J049	quota.py long 3 1 591 0	f13_final/forks	0	4.7	byte-identical	forks/quota-three.log	n/p	note tags T7461
+192	J050	small_terminal.py 7461 all	f13_final/turns	0	167.2	byte-identical	turns/small7461.txt	n/p	note tags T7461
+192	J051	low7461.py 550 554 591	f13_final/turns	0	27.5	byte-identical	construct/low7461-revised.log	n/p	note tags T7461
+192	J052	quota_audit.py	f13_final/paths	0	580.6	every line verbatim in committed transcripts		n/p	note tags T7461
+192	J053	check7461.py outer	f13_final/construct	0	8.6	byte-identical	construct/high7461-outer.log	n/p	note tags T7461
+192	J054	check7461.py 1	f13_final/construct	0	626.3	byte-identical	construct/high7461-d1.log	n/p	note tags T7461
+192	J055	check7461.py three	f13_final/construct	0	3.9	byte-identical	construct/high7461-three.log	n/p	note tags T7461
+192	J056	inherited.py	f13_final/forks	0	30.7	byte-identical	forks/inherited.log	n/p	note tags T7461
+192	J057	signed.py 705	f13_final/.	0	407.9	exit 0 only (no byte transcript committed)		15	note tags CROSSING
+192	J058	signed.py 840	f13_final/.	0	311.8	exit 0 only (no byte transcript committed)		30	note tags CROSSING
+192	J059	signed.py 675	f13_final/.	0	358.2	exit 0 only (no byte transcript committed)		364	note tags CROSSING
+192	J060	signed.py 720	f13_final/.	0	253.9	exit 0 only (no byte transcript committed)		18	note tags CROSSING
+192	J061	signed.py 4	f13_final/.	0	80.0	exit 0 only (no byte transcript committed)		1841	note tags CROSSING
+192	J062	signed.py high	f13_final/.	0	342.8	exit 0 only (no byte transcript committed)		555	note tags CROSSING
+192	J063	signed.py 5	f13_final/.	0	123.4	exit 0 only (no byte transcript committed)		143762	note tags CROSSING
+192	J064	signed.py 735	f13_final/.	0	147.6	exit 0 only (no byte transcript committed)		625	note tags CROSSING
+192	J065	signed.py 780	f13_final/.	0	78.3	exit 0 only (no byte transcript committed)		839	note tags CROSSING
+192	J066	signed.py 810	f13_final/.	0	129.3	exit 0 only (no byte transcript committed)		887	note tags CROSSING
+192	J067	signed.py 750	f13_final/.	0	191.2	exit 0 only (no byte transcript committed)		1453	note tags CROSSING
+192	J068	signed.py 690	f13_final/.	0	191.4	exit 0 only (no byte transcript committed)		828	note tags CROSSING
+192	J069	signed.py 676	f13_final/.	0	5.6	exit 0 only (no byte transcript committed)		345975	note tags CROSSING
+192	J070	signed.py 630	f13_final/.	0	6.6	exit 0 only (no byte transcript committed)		174951	note tags CROSSING
+192	J071	signed.py low	f13_final/.	0	133.1	exit 0 only (no byte transcript committed)		1558	note tags CROSSING
+192	J072	signed.py wide	f13_final/.	0	60.5	exit 0 only (no byte transcript committed)		341096	note tags CROSSING
+192	J073	signed.py lower	f13_final/.	0	127.5	exit 0 only (no byte transcript committed)		5276	note tags CROSSING
+192	J074	signed.py upper	f13_final/.	0	123.7	exit 0 only (no byte transcript committed)		3345	note tags CROSSING
+192	J075	signed.py hard	f13_final/.	0	52.8	exit 0 only (no byte transcript committed)		129035	note tags CROSSING
+192	J076	signed.py stem 2 4	f13_final/.	0	156.0	byte-identical	stem24.txt	1841	note tags CROSSING,STEM
+192	J077	signed.py stem 2 5	f13_final/.	0	203.0	byte-identical	stem25.txt	5482	note tags CROSSING,STEM
+192	J078	late.py 650	f13_final/construct	0	6.8	byte-identical	construct/late.log	n/p	note tags CROSSING
+192	J079	stem.py 2	f13_final/construct	0	115.2	byte-identical	construct/stem2c.log	n/p	note tags CROSSING,STEM
+192	J080	physical_control.py	f13_final/paths	0	8.7	byte-identical	paths/physical_control.log,forks/paths-control.log	n/p	note tags CROSSING
+192	J081	chart.py low	f13_final/paths	0	78.5	byte-identical	paths/chart_low.log,forks/paths-low.log	2474	note tags CROSSING
+192	J082	chart.py high	f13_final/paths	0	93.1	byte-identical	paths/chart_high.log,forks/paths-high.log	1032	note tags CROSSING
+192	J083	chart.py wide	f13_final/paths	0	48.4	byte-identical	paths/chart_wide.log,forks/paths-wide.log	332290	note tags CROSSING
+192	J084	cover.py	f13_final/paths	0	82.9	byte-identical	forks/paths-reference.log	252	note tags CROSSING
+192	J085	scan.py	f13_final/paths	0	395.0	identical modulo trailing timings	scan.log (run with -BS as paths/README.md says; -IBS cannot import cover)	n/p	note tags CROSSING
+192	J086	narrow.py	f13_final/paths	0	41.0	identical modulo trailing timings	narrow.log (run with -BS as paths/README.md says; -IBS cannot import cover)	n/p	note tags CROSSING
+192	J087	prices_anchor.py 705 720	f13_final/paths	0	24.0	byte-identical	paths/anchor705.log	177	note tags CROSSING
+192	J088	prices_anchor.py 690 705 194 146 574 730	f13_final/paths	0	9.7	byte-identical	paths/upper690.log	715	note tags CROSSING
+192	J089	prices_anchor.py 675 690 236 182 560 730 1000 776	f13_final/paths	0	19.3	byte-identical	paths/best675.log	198	note tags CROSSING
+192	J090	prices_anchor.py 675 705 145 96 574 700 730 720	f13_final/paths	0	2.8	byte-identical	paths/lower675.log	342510	note tags CROSSING
+192	J091	pair_anchor.py 630 675 158 120 555 700 730 718	f13_final/paths	0	3.7	byte-identical	paths/lower630.log	171958	note tags CROSSING
+192	J092	reach.py 4	f13_final/paths	0	232.2	byte-identical	paths/reach4.log	16	note tags CROSSING,STEM
+192	J093	reach.py 5	f13_final/paths	0	53.6	byte-identical	paths/reach5.log	31224	note tags CROSSING,STEM
+192	J094	late_direct.py	f13_final/forks	0	22.8	byte-identical	forks/late-cover.log	1870066869	note tags CROSSING
+192	J095	audit_47.py 7 2 1	f13_final/paths	0	79.3	byte-identical	paths/split_7-1.log,forks/all7l-audit.log	n/p	note tags CROSSING
+192	J096	audit_47.py 7 2 2	f13_final/paths	0	87.4	byte-identical	paths/split_7-2.log,forks/all7h-audit.log	n/p	note tags CROSSING
+192	J097	audit_47.py 4 1 1	f13_final/paths	0	54.3	byte-identical	paths/split_4-1.log,forks/all4l-audit.log	n/p	note tags CROSSING
+192	J098	audit_47.py 4 1 2	f13_final/paths	0	60.3	byte-identical	paths/split_4-2.log,forks/all4h-audit.log	n/p	note tags CROSSING
+192	J099	switch3.py lower	f13_final/paths	0	70.0	byte-identical	paths/switch3_lower.log	1461	note tags CROSSING(T11362)
+192	J100	switch3.py upper	f13_final/paths	0	40.1	byte-identical	paths/switch3_upper.log	263	note tags CROSSING(T11362)
+192	J101	switch3.py hard	f13_final/paths	0	36.1	byte-identical	paths/switch3_hard.log	125704	note tags CROSSING(T11362)
+192	J102	first_menu.py 4	f13_final/forks	0	481.8	byte-identical	forks/first4.log	16	note tags STEM,CROSSING
+192	J103	first_menu.py 5	f13_final/forks	0	313.9	byte-identical	forks/first5.log	123649	note tags STEM,CROSSING
+192	J104	stem_direct.py 1	f13_final/forks	0	403.9	byte-identical	forks/stem1.log	820742	note tags STEM,CROSSING
+192	J105	stem_direct.py 2	f13_final/forks	0	161.2	byte-identical	forks/stem2.log	236066025	note tags STEM,CROSSING
+192	J106	stem_repair.py 2 4	f13_final/forks	0	257.3	byte-identical	forks/checked42.log	16	note tags STEM
+192	J107	stem_repair.py 2 5	f13_final/forks	0	123.2	byte-identical	forks/checked52.log	31223	note tags STEM
+192	J108	stem_one.py 4	f13_final/construct	0	509.4	byte-identical	construct/one4.log	1719	note tags STEM,CROSSING
+192	J109	stem_one.py 5	f13_final/construct	0	483.0	byte-identical	construct/one5.log	5028	note tags STEM,CROSSING
+192	J110	stem.py 1	f13_final/construct	0	217.6	byte-identical	construct/stem1c.log	n/p	note tags STEM,CROSSING
+192	J111	boundaries.py check	f13_final/construct	0	0.3	byte-identical	construct/boundaries.log	n/p	note tags STEM,CROSSING
+192	J112	earlier.py 4	f13_final/construct	0	127.0	byte-identical	construct/earlier4.log	1509	note tags STEM
+192	J113	earlier.py 5	f13_final/construct	0	117.6	exit 0 only (no byte transcript committed)		16066	note tags STEM
+192	J114	shift.py	f13_final/paths	0	20.4	byte-identical	paths/shift.log	n/p	note tags T12485
+192	J115	shift_late.py	f13_final/paths	0	42.0	byte-identical	paths/shift_late.log	311164661	note tags T12485
+192	J116	opposition.py	f13_final/paths	0	59.4	byte-identical	paths/opposition.log	311164661	note tags T12485
+192	J117	bend.py	f13_final/.	0	5.3	exit 0 only (no byte transcript committed)		n/p	note tags T12485
+192	J118	bend_menu.py	f13_final/.	0	0.1	exit 0 only (no byte transcript committed)		n/p	note tags T12485
+192	J119	bend_menu.py 3 -1 0	f13_final/.	0	154.8	exit 0 only (no byte transcript committed)		10259	note tags T12485
+192	J120	bend_menu.py 3 -1 1	f13_final/.	0	183.1	exit 0 only (no byte transcript committed)		12127	note tags T12485
+192	J121	bend_menu.py 4 -1 0	f13_final/.	0	224.2	exit 0 only (no byte transcript committed)		9527	note tags T12485
+192	J122	bend_menu.py 4 -1 1	f13_final/.	0	262.6	exit 0 only (no byte transcript committed)		10567	note tags T12485
+192	J123	bend_menu.py 5 -1 0	f13_final/.	0	335.9	exit 0 only (no byte transcript committed)		2255	note tags T12485
+192	J124	bend_menu.py 5 -1 1	f13_final/.	0	369.1	exit 0 only (no byte transcript committed)		3203	note tags T12485
+192	J125	sixth.py	f13_final/paths	0	116.1	byte-identical	paths/sixth.log	n/p	note tags T12485
+192	J126	shifted.py	f13_final/forks	0	84.3	every line verbatim in committed transcripts		n/p	note tags T12485
+192	J127	shifted_six.py	f13_final/forks	0	106.8	byte-identical	forks/shifted_six.log	n/p	note tags T12485
+192	J128	sixth_check.py	f13_final/.	0	108.0	byte-identical	sixth_check.txt	n/p	note tags T12485
+192	J129	stem_side.py	f13_final/forks	0	33.0	byte-identical	forks/stem_side.log	n/p	note tags PAIR
+192	J130	stem_pair.py 5 10 9 8 7 6	f13_final/forks	0	922.7	byte-identical	forks/pair_late.log	1	note tags PAIR
+192	J131	pair_menu.py 4	f13_final/forks	0	80.5	byte-identical	forks/pair4.log	1043	note tags PAIR
+192	J132	pair_menu.py 5	f13_final/forks	0	188.5	byte-identical	forks/pair5.log	9726	note tags PAIR
+192	J133	side.py	f13_final/construct	0	53.6	byte-identical	construct/side.log	n/p	note tags PAIR
+192	J134	branch_check.py	f13_final/.	0	57.6	byte-identical	branch_finish.log	1375670	note tags PAIR
+192	J135	fork3.py	f13_final/construct	0	66.4	byte-identical	construct/fork3pass.log	53388	note tags PAIR
+192	J136	trunk.py	f13_final/paths	0	115.4	byte-identical	paths/trunk.log	9201	note tags TRUNKS
+192	J137	trunk_early.py	f13_final/paths	0	122.5	byte-identical	paths/trunk_early.log	1891	note tags TRUNKS
+192	J138	common_stem.py 10 9 5 6 7 8	f13_final/paths	0	440.0	byte-identical	paths/common_stem.log	1	note tags TRUNKS
+192	J139	make_lower.py	f13_final/construct	0	1.7	exit 0 only (no byte transcript committed)		n/p	note tags TRUNKS
+192	J140	trunk.py 7	f13_final/construct	0	65.3	byte-identical	construct/trunk7.log	6247	note tags TRUNKS
+192	J141	trunk.py 7 extra	f13_final/construct	0	110.1	byte-identical	construct/trunk4.log	274954	note tags TRUNKS
+192	J142	stages.py 4 4	f13_final/construct	0	33.9	byte-identical	construct/s44.log	63483	note tags TRUNKS
+192	J143	low_trunk.py	f13_final/construct	0	37.5	byte-identical	construct/low_trunk.log	17412	note tags TRUNKS
+192	J144	stages.py 3 4	f13_final/construct	0	26.7	byte-identical	construct/s34.log	23814	note tags TRUNKS
+192	J145	stages.py 3 5	f13_final/construct	0	42.8	byte-identical	construct/s35.log	34281	note tags TRUNKS
+192	J146	stages.py 4 5	f13_final/construct	0	60.0	byte-identical	construct/s45.log	16664	note tags TRUNKS
+192	J147	later34.py 10 9 8	f13_final/construct	0	5.3	every line verbatim in committed transcripts		n/p	note tags TRUNKS
+192	J148	speed.py 5 7	f13_final/construct	0	57.5	every line verbatim in committed transcripts		n/p	note tags TRUNKS
+192	J149	speed.py 6	f13_final/construct	0	89.1	byte-identical	construct/pair6.log	n/p	note tags TRUNKS
+192	J150	replay.py primary	f13_final/PIN	0	593.6	byte-identical	inherit_primary.txt	n/p	note tags FOUR
+192	J151	replay.py audit	f13_final/PIN	0	731.1	byte-identical	inherit_audit.txt	118534423046	note tags FOUR
+192	J152	rounding.py	f13_final/PIN	0	20.3	byte-identical	inherit_rounding.txt	n/p	note tags FOUR
+192	J153	extension.py	f13_final/.	0	0.3	exit 0 only (no byte transcript committed)		n/p	note tags FOUR
+192	J154	axis_walk.py	f13_final/paths	0	13.1	byte-identical	paths/axis_walk.log	n/p	note tags FOUR
+192	J155	transfer.py	f13_final/paths	0	0.5	byte-identical	paths/transfer.log	n/p	note tags FOUR
+192	J156	transfer_inputs.py $P	f13_final/paths	0	0.2	byte-identical	subset0.log,paths/transfer_inputs.log	n/p	note tags FOUR
+192	J157	tilt.py $P	f13_final/construct	0	7.6	byte-identical	subset1.log	n/p	note tags FOUR
+192	J158	tilt.py $P 4	f13_final/construct	0	3.5	byte-identical	subset2.log	n/p	note tags FOUR
+192	J159	pivot.py	f13_final/construct	0	37.3	byte-identical	construct/pivot.log	n/p	note tags FOUR
+192	J160	compensate.py	f13_final/construct	0	0.2	byte-identical	construct/compensate.log	n/p	note tags FOUR

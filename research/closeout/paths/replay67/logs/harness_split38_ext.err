@@ -1,0 +1,4 @@
+MARGIN	programme/split38/verify.py	D2	4407	abs=13503	rel=1.5468625562143772e-08
+MARGIN	twelve-cleanroom/verify_twelve.py	D1	463	abs=37171496	rel=9.755521466108411e-05
+MARGIN	twelve-cleanroom/verify_twelve.py	S1	10641	abs=3255861	rel=6.0801353777455876e-06
+MARGIN	twelve-cleanroom/verify_twelve.py	S2	429408	abs=5642	rel=1.388097626909439e-08

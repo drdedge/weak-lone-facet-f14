@@ -1,0 +1,32 @@
+py early39.py
+py first39.py
+py forks/late_direct.py
+py forks/path_lens.py
+py forks/stem_pair.py
+py forks/two_side.py
+py gain39.py
+py last39.py
+py menu39.py
+py paths/anchor45.py
+py paths/audit39.py
+py paths/chart.py
+py paths/coupled.py
+py paths/cover.py
+py paths/early.py
+py paths/pair39.py
+py paths/pair_anchor.py
+py paths/physical.py
+py paths/price.py
+py paths/short3.py
+py paths/short3b.py
+py paths/wide_angle.py
+py six39.py
+py turns/anchor39.py
+py turns/menu39.py
+py turns/third39.py
+ref first39.py forks
+ref first39.py paths
+ref first39.py tilted
+ref first39.py turns/pen39
+ref turns/anchor39.py obtuse_lens
+ref turns/third39.py obtuse_lens

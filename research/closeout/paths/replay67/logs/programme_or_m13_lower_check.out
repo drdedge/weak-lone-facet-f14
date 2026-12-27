@@ -1,0 +1,4 @@
+cosine checks 721 step upper 4364
+cosine checks 1441 step upper 2182
+depth bounds checked
+depth four UBSan mask 16 grand 4 nodes 50895 moments 23530 products 1918 sums 0

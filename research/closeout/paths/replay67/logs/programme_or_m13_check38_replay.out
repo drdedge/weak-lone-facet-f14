@@ -1,0 +1,71 @@
+audit38 audit.py templates templates.log match 1214499982 ns
+F12 2551 F13 by parent [2551, 6843, 6961, 7077, 6426, 6530, 6569, 6586, 6592, 6595, 6596, 6597]
+F13 main [2551, 6426, 6530, 6569, 6586, 6592, 6843]
+F13 additional [6961, 6595]
+F13 no claim [7077, 6596, 6597]
+split38 verify.py replay.log match 34342486310 ns
+A 929540057115 target 732477565007 short leaves 4605
+crossing 5 leaves 59 algebra, plain, conditioned, legacy [14, 0, 0, 45]
+crossing 4 leaves 190 algebra, plain, conditioned, legacy [54, 0, 0, 136]
+crossing 3 leaves 947 algebra, plain, conditioned, legacy [91, 231, 529, 96]
+crossing 2 leaves 1781 algebra, plain, conditioned, legacy [184, 567, 440, 590]
+Excluded F12 2551
+Excluded F13 [2551, 6426, 6530, 6569, 6586, 6592, 6843]
+Outside this main certificate F13 [6595, 6596, 6597, 6961, 7077]
+split38 verify_extensions.py extension-replay.log match 113578982515 ns
+Attachment 2 short target 729688944836 leaves 3886
+crossing 5 leaves 44 algebra, plain, conditioned, legacy [15, 0, 0, 29]
+crossing 4 leaves 248 algebra, plain, conditioned, legacy [43, 0, 0, 205]
+crossing 3 leaves 2292 algebra, plain, conditioned, legacy [78, 251, 1885, 78]
+crossing 2 leaves 1012 algebra, plain, conditioned, legacy [65, 231, 544, 172]
+Excluded F13 6961
+Attachment 9 short target 732477565007 leaves 4605
+crossing 5 leaves 59 algebra, plain, conditioned, legacy [14, 0, 0, 45]
+crossing 4 leaves 190 algebra, plain, conditioned, legacy [54, 0, 0, 136]
+crossing 3 leaves 1831 algebra, plain, conditioned, legacy [74, 305, 1374, 78]
+crossing 2 leaves 882 algebra, plain, conditioned, legacy [63, 285, 368, 166]
+Excluded F13 6595
+audit38 audit.py main main.log match 69824788726 ns
+allowance 929540057115 short quota 732477565007
+short leaves 4605
+variant 1 crossing 5 tags + conditioned subboxes [14, 0, 0, 45, 0]
+variant 1 crossing 4 tags + conditioned subboxes [54, 0, 0, 136, 0]
+variant 1 crossing 3 tags + conditioned subboxes [91, 231, 529, 96, 3905]
+variant 1 crossing 2 tags + conditioned subboxes [184, 567, 440, 590, 2735]
+audit38 audit.py extensions extensions.log match 293844336371 ns
+short quota 729688944836 without terminal sharing 3886
+variant 2 crossing 5 tags + conditioned subboxes [15, 0, 0, 29, 0]
+variant 2 crossing 4 tags + conditioned subboxes [43, 0, 0, 205, 0]
+variant 2 crossing 3 tags + conditioned subboxes [78, 251, 1885, 78, 19371]
+variant 2 crossing 2 tags + conditioned subboxes [65, 231, 544, 172, 3538]
+variant 9 crossing 3 tags + conditioned subboxes [74, 305, 1374, 78, 11585]
+variant 9 crossing 2 tags + conditioned subboxes [63, 285, 368, 166, 2186]
+split38 test_mutations.py mutations.log match 228146857 ns
+14 malformed streams rejected, unsplittable and angle guards and attachment guard passed
+closed integer split retained
+conditional cap needed at crossing three sample
+impossible short target rejected
+audit38 mutations.py mutations.log match 657764632 ns
+accepted main
+rejected main missing subtree
+rejected main trailing split
+rejected main Boolean
+rejected main float
+rejected main bad code
+rejected main false algebraic root
+rejected main oversize probe
+rejected main missing probe field
+rejected main invalid sharing
+accepted T6596
+rejected T6596 missing subtree
+rejected T6596 trailing split
+rejected T6596 Boolean
+rejected T6596 float
+rejected T6596 bad code
+rejected T6596 false algebraic root
+rejected T6596 oversize probe
+rejected T6596 missing probe field
+rejected T6596 invalid sharing
+rejected invalid multi-angle range
+rejected unsplittable angular bin
+rejected T6596 unproved box

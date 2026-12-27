@@ -1,0 +1,18 @@
+425 440 467 550 385 {'boxes': 1, 'ancestors': 1, 'surplus': 3263146646811}
+425 440 550 700 413 {'boxes': 2, 'ancestors': 2, 'surplus': 445678939412}
+425 440 700 790 442 {'boxes': 2, 'ancestors': 2, 'surplus': 50100857516}
+425 440 790 897 442 {'boxes': 165, 'ancestors': 34643, 'surplus': 17412}
+440 460 463 550 384 {'boxes': 1, 'ancestors': 1, 'surplus': 3147969921813}
+440 460 550 700 413 {'boxes': 2, 'ancestors': 2, 'surplus': 473246445886}
+440 460 700 790 444 {'boxes': 2, 'ancestors': 2, 'surplus': 57151710545}
+440 460 790 891 444 {'boxes': 39, 'ancestors': 5367, 'surplus': 739339}
+460 490 456 550 382 {'boxes': 1, 'ancestors': 1, 'surplus': 2768052511896}
+460 490 550 700 413 {'boxes': 2, 'ancestors': 2, 'surplus': 441581933203}
+460 490 700 790 446 {'boxes': 2, 'ancestors': 2, 'surplus': 25220175301}
+460 490 790 882 446 {'boxes': 24, 'ancestors': 7936, 'surplus': 120573}
+third unresolved []
+4 4 425 490 478 589 389 925 {'boxes': 1, 'ancestors': 1, 'surplus': 1580214714892}
+4 4 425 490 589 700 426 925 {'boxes': 1, 'ancestors': 1, 'surplus': 206987615617}
+4 4 425 490 700 811 442 925 {'boxes': 2, 'ancestors': 2, 'surplus': 218257874724}
+4 4 425 490 811 922 442 925 {'boxes': 6, 'ancestors': 602, 'surplus': 9696743}
+fourth unresolved []

@@ -1,0 +1,8 @@
+shift|programme|other/check_shift.py
+angles|programme|other/check_angles.py
+split38_ext|programme/split38|verify_extensions.py
+twins|programme|twins/verify.py
+other_verify|programme|other/verify.py
+audit47|programme/audit38|audit47.py
+split38_main|programme/split38|verify.py
+proof47|programme/split38|proof47.py

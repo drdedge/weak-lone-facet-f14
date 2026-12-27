@@ -1,0 +1,53 @@
+Python 3.12.3
+c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+halfturn/thirteen/depth_four.py
+1120 (0, 0, 2, 3, 4, 4) depth-four minimizers covered
+1122 (0, 0, 2, 3, 4, 5) depth-four minimizers covered
+7629 (0, 1, 1, 3, 4, 4) depth-four minimizers covered
+7642 (0, 1, 1, 3, 4, 5) depth-four minimizers covered
+7692 (0, 1, 2, 2, 4, 4) depth-four minimizers covered
+7699 (0, 1, 2, 2, 4, 5) depth-four minimizers covered
+7705 (0, 1, 2, 3, 2, 5) depth-four minimizers covered
+7710 (0, 1, 2, 3, 3, 3) depth-four minimizers covered
+7714 (0, 1, 2, 3, 3, 5) depth-four minimizers covered
+7717 (0, 1, 2, 3, 4, 4) depth-four minimizers covered
+7719 (0, 1, 2, 3, 4, 5) depth-four minimizers covered
+child mask 24, grandchild level 0: nodes 98753 moments 45762 products 3615 sums 0
+child mask 0, grandchild level 2: nodes 136401 moments 63786 products 4415 sums 0
+child mask 8, grandchild level 3: nodes 470055 moments 196594 products 38434 sums 0
+child mask 16, grandchild level 4: nodes 50895 moments 23530 products 1918 sums 0
+halfturn/thirteen/six-chain/replay.py
+depth five
+333333..395000 nodes 11149 leaves 5575 unresolved 0 worst 1000006
+395000..421875 nodes 28189 leaves 14095 unresolved 0 worst 1000005
+depth six
+333333..342000 nodes 1465 leaves 733 unresolved 0 worst 1000017
+342000..344000 nodes 2227 leaves 1114 unresolved 0 worst 1000008
+344000..345000 nodes 3499 leaves 1750 unresolved 0 worst 1000008
+345000..345500 nodes 4257 leaves 2129 unresolved 0 worst 1000008
+345500..346000 nodes 8055 leaves 4028 unresolved 0 worst 1000008
+346000..346500 nodes 22493 leaves 11247 unresolved 0 worst 1000008
+depth six, refined slices
+346500..347000 nodes 10895 leaves 5448 unresolved 0 worst 1000008
+depth six, allocated positive moment
+347000..347500 nodes 2523 leaves 1262 unresolved 0 worst 1000008
+347500..347750 nodes 2613 leaves 1307 unresolved 0 worst 1000008
+347750..348000 nodes 3021 leaves 1511 unresolved 0 worst 1000016
+348000..348500 nodes 4981 leaves 2491 unresolved 0 worst 1000008
+348500..349000 nodes 9161 leaves 4581 unresolved 0 worst 1000008
+f11-discovery/paired-volume/family.py
+333333..482000 nodes 5653 leaves 2827 unresolved 0 worst 1000006
+f11-discovery/paired-volume/terminal.py
+275000 300000 333333..390000 nodes 413 leaves 207 unresolved 0 worst 1000022
+300000 315000 333333..390000 nodes 727 leaves 364 unresolved 0 worst 1000088
+315000 325000 333333..390000 nodes 1127 leaves 564 unresolved 0 worst 1000054
+325000 335000 333333..390000 nodes 2039 leaves 1020 unresolved 0 worst 1000006
+335000 345000 333333..390000 nodes 3383 leaves 1692 unresolved 0 worst 1000006
+345000 355000 333333..390000 nodes 3903 leaves 1952 unresolved 0 worst 1000013
+355000 365000 333333..390000 nodes 2905 leaves 1453 unresolved 0 worst 1000006
+365000 375000 333333..390000 nodes 1539 leaves 770 unresolved 0 worst 1000006
+375000 390000 333333..390000 nodes 797 leaves 399 unresolved 0 worst 1000006
+depth cover 8421
+0 0 333333..482000 nodes 15813 leaves 7907 unresolved 0 worst 1000005
+f11-discovery/paired-volume/replay.py
+349000..350500 nodes 25477 leaves 12739 unresolved 0 worst 1000008

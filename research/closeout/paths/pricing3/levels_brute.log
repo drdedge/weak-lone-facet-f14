@@ -1,0 +1,16 @@
+== levels_brute.py pen39 third39 200 1 --mutants
+pen39.rs: 200 instances, 838 positive radius points, DP >= brute everywhere, max brute/DP = 1.000000; levels active (pinned DP < DP with levels [0,0,0]) at 47 points in 19 instances
+third39.rs: 200 instances, 859 positive radius points, DP >= brute everywhere, max brute/DP = 1.000000; levels active (pinned DP < DP with levels [0,0,0]) at 58 points in 29 instances
+rc=0
+== levels_brute.py pen39 third39 300 2 focus --mutants
+pen39.rs (focus): 300 instances, 1064 positive radius points, DP >= brute everywhere, max brute/DP = 1.000000; levels active (pinned DP < DP with levels [0,0,0]) at 103 points in 44 instances
+third39.rs (focus): 300 instances, 1065 positive radius points, DP >= brute everywhere, max brute/DP = 1.000000; levels active (pinned DP < DP with levels [0,0,0]) at 81 points in 38 instances
+rc=0
+== levels_brute.py control
+negative control (pen39 fed gains x3): DP < T*H*brute at trial 0, u 3, as required
+negative control (third39 fed gains x3): DP < T*H*brute at trial 6, u 3, as required
+rc=0
+== levels_brute.py k1
+remark: pen39 with k = 1 is below the brute force (trial 0, u 1); the callers always pass k = 6
+remark: third39 with k = 2 is below the brute force (trial 1, u 1); the callers always pass k = 6
+rc=0

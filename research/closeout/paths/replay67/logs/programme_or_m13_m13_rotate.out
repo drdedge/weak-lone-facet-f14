@@ -1,0 +1,7 @@
+3.12.3
+PASS transfer/rotate/ends 
+PASS transfer/rotate/check 2
+PASS transfer/rotate/one primary 3
+PASS transfer/rotate/one audit 3
+PASS transfer/rotate/mutation 2
+PASS transfer/rotate/mutation 3

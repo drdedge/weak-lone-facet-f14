@@ -1,0 +1,5 @@
+23 630 655 750 806 117 90 560 773 0 {'boxes': 222, 'ancestors': 57658, 'surplus': 129035}
+23 655 680 750 795 117 90 560 773 0 {'boxes': 40, 'ancestors': 5986, 'surplus': 849978}
+23 680 710 750 784 117 90 560 773 0 {'boxes': 17, 'ancestors': 3105, 'surplus': 1177716}
+PASS hard 3 279 66749 129035
+PASS second DP hard 3

@@ -1,0 +1,7 @@
+PartA B=.52784 E=0.075273 4B+18B^3J=2.525337 V=0.043670 dcoef=0.196814  OK
+PartB Bup=0.527833596 dmax=0.235944
+PartB sign -1 nodes 5243 infeasible 900 priced 1722 maxdepth 22 PASS
+PartB sign +1 nodes 206351 infeasible 19625 priced 83551 maxdepth 29 PASS
+PartB time 16 s
+negative control (last coefficient .200) fails as required: ('stuck', -1, 9736811258714894739, 97368
+rc=0

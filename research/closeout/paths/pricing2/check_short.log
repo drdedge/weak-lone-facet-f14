@@ -1,0 +1,10 @@
+S6 algebra (D(A) minimiser) exact True
+stats {'short3': 200, 'short3_phys': 400, 'leaf': 800, 'rough': 200, 'yneg': 10, 'dA': 381, 'tries': 238}
+S6 algebra (D(A) minimiser) exact True
+S6 algebra (D(A) minimiser) exact True
+negative controls (each must be detected): {'D(B) at shifted coordinates': 'detected (seed offset 1)', 'physical fee tripled': 'detected (seed offset 1)'}
+PASS
+
+real	0m50.816s
+user	0m50.554s
+sys	0m0.008s

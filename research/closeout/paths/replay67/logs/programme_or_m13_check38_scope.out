@@ -1,0 +1,23 @@
+T2551 attachment map {0: 2551, 1: 6843, 2: 6961, 3: 7077, 4: 6426, 5: 6530, 6: 6569, 7: 6586, 8: 6592, 9: 6595, 10: 6596, 11: 6597}
+nine checked [2551, 6426, 6530, 6569, 6586, 6592, 6595, 6843, 6961] uncovered here [6596, 6597, 7077]
+T5887 long terminal paths (3, 4, 5, 6, 7, 8, 9, 10, 11) (3, 4, 5, 6, 7, 8, 9, 10, 12) short (1, 2)
+stream-2-1.json 1781 {'0': 184, '1': 567, '2': 440, 'fan0': 147, 'fan2': 443}
+stream-3-1.json 947 {'0': 91, '1': 231, '2': 529, 'fan0': 75, 'fan2': 21}
+stream-4-1.json 190 {'0': 54, 'fan0': 15, 'fan2': 121}
+stream-5-1.json 59 {'0': 14, 'fan0': 38, 'fan2': 7}
+stream-2-2.json 1012 {'0': 65, '1': 231, '2': 544, 'fan0': 14, 'fan1': 158}
+stream-3-2.json 2292 {'0': 78, '1': 251, '2': 1885, 'fan0': 43, 'fan1': 35}
+stream-4-2.json 248 {'0': 43, 'fan0': 95, 'fan1': 110}
+stream-5-2.json 44 {'0': 15, 'fan0': 29}
+stream-2-9.json 882 {'0': 63, '1': 285, '2': 368, 'fan0': 14, 'fan2': 152}
+stream-3-9.json 1831 {'0': 74, '1': 305, '2': 1374, 'fan0': 42, 'fan2': 36}
+both recorded readers agree with raw tag counts on ten streams and two reused rows
+r2.json 204 {'0': 26, 'fan1': 56, 'fan2': 122}
+r3.json 5543 {'0': 64, 'fan0': 6, 'fan1': 91, 'fan2': 5382}
+i4.json 2462 {'0': 142, 'fan0': 2320}
+i5.json 69 {'0': 18, 'fan0': 51}
+i6.json 28 {'0': 10, 'fan0': 18}
+T5887 recorded outer counts match verify.log
+T5887 recorded outer counts match audit.log
+positive successive sines 3500 7
+positive successive sines 3200 8

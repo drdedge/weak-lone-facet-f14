@@ -1,0 +1,13 @@
+L0 guards [(3, 500, 'cos(pi/3)=1/2 exactly; T_3 strictly increasing on (1/2,1]'), (4, 710, 0.7071072502796151), (5, 850, 0.8090173063230398), (6, 867, 0.8660256249168381), (7, 902, 0.900969032380849), (8, 924, 0.9238796594468422), (9, 940, 0.9396927216282188), (10, 952, 0.9510565982955543), (11, 960, 0.9594930415783456)]
+L1 integrals: worst relative excess 1.229793747002225e-10
+L2 saving identity exact on 400 True
+L3 obtuse_lens configs (checked, tail-stops) (400, 0)
+L5 path_lens configs (checked, tail-stops) (400, 0)
+L4 s50 rank 4 (checked, tail-stops, cap witness) (400, 0, 356)
+L4 s50five rank 5 (checked, tail-stops, cap witness) (400, 0, 366)
+negative controls (each must be detected): {'wcap': 'detected', 'witness': 'detected', 'tangent': 'detected', 'lower': 'detected'}
+PASS
+
+real	0m2.660s
+user	0m2.622s
+sys	0m0.012s

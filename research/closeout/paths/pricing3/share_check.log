@@ -1,0 +1,20 @@
+selftest: 300 random cells; T_lo(v) <= P(v) and L_up(v) >= L(v) exactly at every vertex (max relative gaps 5.69e-02, 2.58e-19)
+B=0.527833596 E(B)=0.075256 hmax=0.261048
+multiplier plan: r gamma+ + (1-r) gamma- <= 1 at every interval end (exact)
+  sign +1 r in [0.000,0.500] gamma 1.0200: nodes 1007 budget-cut 131 priced 373 maxdepth 14 PASS
+  sign -1 r in [0.000,0.500] gamma 0.9750: nodes 10501 budget-cut 1803 priced 3448 maxdepth 25 PASS
+  sign +1 r in [0.500,0.800] gamma 1.0150: nodes 9137 budget-cut 1111 priced 3458 maxdepth 21 PASS
+  sign -1 r in [0.500,0.800] gamma 0.9300: nodes 13537 budget-cut 2334 priced 4435 maxdepth 23 PASS
+  sign +1 r in [0.800,0.900] gamma 1.0080: nodes 34583 budget-cut 4465 priced 12827 maxdepth 26 PASS
+  sign -1 r in [0.800,0.900] gamma 0.9250: nodes 3925 budget-cut 764 priced 1199 maxdepth 23 PASS
+  sign +1 r in [0.900,0.950] gamma 1.0035: nodes 127803 budget-cut 16521 priced 47381 maxdepth 31 PASS
+  sign -1 r in [0.900,0.950] gamma 0.9250: nodes 3783 budget-cut 846 priced 1046 maxdepth 23 PASS
+  sign +1 r in [0.950,0.980] gamma 1.0015: nodes 389329 budget-cut 51842 priced 142823 maxdepth 36 PASS
+  sign -1 r in [0.950,0.980] gamma 0.9250: nodes 3783 budget-cut 846 priced 1046 maxdepth 23 PASS
+  sign +1 r in [0.980,1.000] gamma 1.0000: nodes 1677727 budget-cut 207586 priced 631278 maxdepth 46 PASS
+  sign -1 r in [0.980,1.000] gamma 0.9250: nodes 3783 budget-cut 846 priced 1046 maxdepth 23 PASS
+SHARE (.068,.083,.125,.136) at (.04,.07,.15,.40): PASS, 2278898 nodes, 472 s
+witness for the control (lam_4 = .150): b=.52783 h=69/500 mu=('0', '0', '1') r=1: hP<=rS and L/P = 1.041522 > 1 (exact)
+same scan at the SHARE coefficients: best L/P = 0.998380 at h=59/500 mu=('1/5', '4/5', '0') (margin 0.1620%)
+negative control (lam_4 = .150, r in [.9,1], gamma+ = 1) fails as required: stuck: exact simplex resolution exhauste
+rc=0

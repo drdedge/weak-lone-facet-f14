@@ -1,0 +1,8 @@
+identical outputs {'obtuse:pass': 27, 'obtuse:failure': 33, 's50:pass': 49, 's50:failure': 11, 's50five:pass': 43, 's50five:failure': 17, 'short3:open': 25, 'short3:pass': 35, 'short3b:pass': 32, 'short3b:open': 28, 'leaf:pass': 33, 'leaf:open': 26, 'leaf:abort': 1}
+PASS
+
+real	0m16.105s
+user	0m15.622s
+sys	0m0.587s
+control detected: ('obtuse', {'cap': 51604953710, 'tau': 22528000000, 'wmax': 64000000000, 'qmin': 629000, 'qmax': 639000, 'errbase': 640000000000, 'upper': 569000, 'nmin': 52900
+CONTROL PASS

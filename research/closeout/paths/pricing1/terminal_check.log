@@ -1,0 +1,2 @@
+terminal_check: 13 bands, 2016000 exact comparisons, all pay <= K*Phi; least slack where pay>0 = 0.000416
+rc=0

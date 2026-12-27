@@ -1,0 +1,11 @@
+cos 1 ok
+cos 2 ok
+cos 3 ok
+cos 5 ok
+sine ok
+primary fallback passed (3072, 3073, 1471, 1472) (4000, 4003)
+strong passed (3072, 3073, 1471, 1472) (4000, 4003)
+primary tight fallback passed (3072, 3073, 1053, 1054) (4503, 4507)
+strong passed (3072, 3073, 1053, 1054) (4503, 4507)
+primary direct fallback passed (3072, 3073, 849, 850) (4500, 4503)
+strong passed (3072, 3073, 849, 850) (4500, 4503)

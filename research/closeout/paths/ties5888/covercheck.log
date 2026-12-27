@@ -1,0 +1,9 @@
+negative control (one tilted band removed): detected 25 strips
+closed shared-endpoint junctions used by the covers (strip-band pairs): 38237
+PASS T5888 upper Q3 in [.5,2.9] (tilted.txt, 267 bands)
+PASS T6597 upper Q3 in [.5,2.9] (schedule39 + 39b, 236 bands)
+PASS T5888 Q3<=.5, j=4 signed (s50m4, 139 bands)
+PASS T5888 Q3<=.5, j=5 n>=.6 signed (s50m5, 134 bands)
+PASS T6597 Q3<=.5, j=4 early (m4*, 303 bands)
+PASS T6597 Q3<=.5, j=5 early (m5*, 235 bands)
+ALL COVERS CLOSED

@@ -1,0 +1,614 @@
+built rustc --edition 2021 -C overflow-checks=yes -O front5.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O chainpay.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O atwo.rs --out-dir .
+built /usr/bin/python3.12 -IBS bend.py
+built rustc --edition 2021 -C overflow-checks=yes -O ddual.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O midcheck.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O aearly.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O ancestor.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O double.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O leaf.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O signed.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O tilted.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O trip.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O tip_trial.rs --out-dir .
+built rustc --edition 2021 -C overflow-checks=yes -O construct/lincommon.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/endpre.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/tripuniform.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/quadfree.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/roothigh.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/rootfour.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/outer_alt.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/near_alt.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/rootprimal.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/sphere5.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/leaf4c.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/allplanes.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/bill.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/half.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/lower.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O construct/ordered39.rs --out-dir construct
+built rustc --edition 2021 -C overflow-checks=yes -O forks/fork02b.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O forks/root03f.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O forks/root03long.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O forks/root03lowb.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O forks/corner48.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O forks/root02audit60.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O forks/fork8reach.rs --out-dir forks
+warning: variable `V` should have a snake case name
+  --> forks/tip5.rs:79:17
+   |
+79 |         let [(v,V),(d,D),(l,L),(u,U)]=cell;
+   |                 ^ help: convert the identifier to snake case (notice the capitalization): `v`
+   |
+   = note: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+warning: variable `D` should have a snake case name
+  --> forks/tip5.rs:79:23
+   |
+79 |         let [(v,V),(d,D),(l,L),(u,U)]=cell;
+   |                       ^ help: convert the identifier to snake case: `d`
+
+warning: variable `L` should have a snake case name
+  --> forks/tip5.rs:79:29
+   |
+79 |         let [(v,V),(d,D),(l,L),(u,U)]=cell;
+   |                             ^ help: convert the identifier to snake case: `l`
+
+warning: variable `U` should have a snake case name
+  --> forks/tip5.rs:79:35
+   |
+79 |         let [(v,V),(d,D),(l,L),(u,U)]=cell;
+   |                                   ^ help: convert the identifier to snake case (notice the capitalization): `u`
+
+warning: variable `L` should have a snake case name
+  --> forks/tip5.rs:80:13
+   |
+80 |         let L=L.min(up(V.pow(3),S*S));
+   |             ^ help: convert the identifier to snake case: `l`
+
+warning: variable `C` should have a snake case name
+  --> forks/tip5.rs:83:13
+   |
+83 |         let C=up(4*V.pow(3),S*S)-3*V;
+   |             ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `D` should have a snake case name
+  --> forks/tip5.rs:84:13
+   |
+84 |         let D=D.min(h(0i64.clamp(c,C)));
+   |             ^ help: convert the identifier to snake case: `d`
+
+built rustc --edition 2021 -C overflow-checks=yes -O forks/root8.rs --out-dir forks
+warning: 7 warnings emitted
+
+built rustc --edition 2021 -C overflow-checks=yes -O forks/tip5.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O forks/absolute48.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O forks/s50.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O forks/s50five.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O forks/tip_check.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O lifting/fork22.rs --out-dir lifting
+built rustc --edition 2021 -C overflow-checks=yes -O lifting/aone.rs --out-dir lifting
+built rustc --edition 2021 -C overflow-checks=yes -O lifting/lag_audit.rs --out-dir lifting
+built rustc --edition 2021 -C overflow-checks=yes -O lifting/lag3065.rs --out-dir lifting
+built rustc --edition 2021 -C overflow-checks=yes -O lifting/signedrange.rs --out-dir lifting
+built rustc --edition 2021 -C overflow-checks=yes -O lifting/companion335.rs --out-dir lifting
+built rustc --edition 2021 -C overflow-checks=yes -O lifting/secant_check.rs --out-dir lifting
+built rustc --edition 2021 -C overflow-checks=yes -O lifting/sweep_check.rs --out-dir lifting
+built rustc --edition 2021 -C overflow-checks=yes -O paths/fivewidthtriple2.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/fivewidth3.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/fivewidthfinal.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/fivewidthisolated.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/depthtwo.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/depththree.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/rootfive.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/middle.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/chain5end.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/chain5.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/lowcheck.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/fanbound.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/quad_exact.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/localbox.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/transport.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/fancheck.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/solid3.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/audit_fork.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/bilateral.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/double.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/fifth_lens.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/fourth_lens.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/half_walk.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O --crate-type cdylib paths/hull39.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/lens.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/multi39.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/obtuse_lens.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/physical_walk.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/pair39.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/short3.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/short3b.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/walk.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/strip_walk.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O paths/wide.rs --out-dir paths
+built rustc --edition 2021 -C overflow-checks=yes -O sections/look03.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O sections/more03.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O sections/carryfinal.rs --out-dir sections
+warning: unused variable: `b`
+  --> sections/outercell.rs:88:18
+   |
+88 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+   |                  ^ help: if this is intentional, prefix it with an underscore: `_b`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `l`
+  --> sections/outercell.rs:88:30
+   |
+88 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+   |                              ^ help: if this is intentional, prefix it with an underscore: `_l`
+
+warning: variable `C` should have a snake case name
+ --> sections/outercell.rs:6:21
+  |
+6 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+  |                     ^ help: convert the identifier to snake case (notice the capitalization): `c`
+  |
+  = note: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+warning: variable `L` should have a snake case name
+ --> sections/outercell.rs:6:39
+  |
+6 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+  |                                       ^ help: convert the identifier to snake case: `l`
+
+warning: variable `P` should have a snake case name
+ --> sections/outercell.rs:6:45
+  |
+6 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+  |                                             ^ help: convert the identifier to snake case: `p`
+
+warning: variable `P` should have a snake case name
+  --> sections/outercell.rs:88:58
+   |
+88 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+   |                                                          ^ help: convert the identifier to snake case: `p`
+
+warning: variable `C` should have a snake case name
+ --> sections/../forks/s2neg.rs:4:16
+  |
+4 | fn polar_disks(C:i64,l:i64)->Vec<PolarDisk>{
+  |                ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `C` should have a snake case name
+   --> sections/outercell.rs:131:29
+    |
+131 | fn earned(test:&Trial,c:i64,C:i64,d:i64,D:i64,l:i64,L:i64,u:i64,U:i64,clipped:&[PolarDisk],reach:&Reach,deep:bool)->i128{
+    |                             ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `D` should have a snake case name
+   --> sections/outercell.rs:131:41
+    |
+131 | fn earned(test:&Trial,c:i64,C:i64,d:i64,D:i64,l:i64,L:i64,u:i64,U:i64,clipped:&[PolarDisk],reach:&Reach,deep:bool)->i128{
+    |                                         ^ help: convert the identifier to snake case: `d`
+
+warning: variable `L` should have a snake case name
+   --> sections/outercell.rs:131:53
+    |
+131 | fn earned(test:&Trial,c:i64,C:i64,d:i64,D:i64,l:i64,L:i64,u:i64,U:i64,clipped:&[PolarDisk],reach:&Reach,deep:bool)->i128{
+    |                                                     ^ help: convert the identifier to snake case: `l`
+
+warning: variable `U` should have a snake case name
+   --> sections/outercell.rs:131:65
+    |
+131 | fn earned(test:&Trial,c:i64,C:i64,d:i64,D:i64,l:i64,L:i64,u:i64,U:i64,clipped:&[PolarDisk],reach:&Reach,deep:bool)->i128{
+    |                                                                 ^ help: convert the identifier to snake case (notice the capitalization): `u`
+
+warning: variable `V` should have a snake case name
+   --> sections/outercell.rs:234:17
+    |
+234 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                 ^ help: convert the identifier to snake case (notice the capitalization): `v`
+
+warning: variable `D` should have a snake case name
+   --> sections/outercell.rs:234:23
+    |
+234 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                       ^ help: convert the identifier to snake case: `d`
+
+warning: variable `R` should have a snake case name
+   --> sections/outercell.rs:234:29
+    |
+234 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                             ^ help: convert the identifier to snake case: `r`
+
+warning: variable `U` should have a snake case name
+   --> sections/outercell.rs:234:35
+    |
+234 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                                   ^ help: convert the identifier to snake case (notice the capitalization): `u`
+
+warning: variable `L` should have a snake case name
+   --> sections/outercell.rs:238:13
+    |
+238 |         let L=up(R*up(V.pow(3),S*S),S);
+    |             ^ help: convert the identifier to snake case: `l`
+
+warning: variable `L` should have a snake case name
+   --> sections/outercell.rs:240:13
+    |
+240 |         let L=L.min(up(V.pow(3),S*S));
+    |             ^ help: convert the identifier to snake case: `l`
+
+warning: variable `C` should have a snake case name
+   --> sections/outercell.rs:243:13
+    |
+243 |         let C=up(4*V.pow(3),S*S)-3*V;
+    |             ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `D` should have a snake case name
+   --> sections/outercell.rs:245:13
+    |
+245 |         let D=D.min(h(0i64.clamp(c,C)));
+    |             ^ help: convert the identifier to snake case: `d`
+
+built rustc --edition 2021 -C overflow-checks=yes -O sections/firstlow.rs --out-dir sections
+warning: unused variable: `b`
+   --> sections/tangentcell.rs:103:18
+    |
+103 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+    |                  ^ help: if this is intentional, prefix it with an underscore: `_b`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `l`
+   --> sections/tangentcell.rs:103:30
+    |
+103 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+    |                              ^ help: if this is intentional, prefix it with an underscore: `_l`
+
+warning: variable `C` should have a snake case name
+  --> sections/tangentcell.rs:13:37
+   |
+13 |     fn lookup(&mut self,t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,a:&Reach)->i128{
+   |                                     ^ help: convert the identifier to snake case (notice the capitalization): `c`
+   |
+   = note: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+warning: variable `L` should have a snake case name
+  --> sections/tangentcell.rs:13:55
+   |
+13 |     fn lookup(&mut self,t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,a:&Reach)->i128{
+   |                                                       ^ help: convert the identifier to snake case: `l`
+
+warning: variable `C` should have a snake case name
+  --> sections/tangentcell.rs:21:21
+   |
+21 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+   |                     ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `L` should have a snake case name
+  --> sections/tangentcell.rs:21:39
+   |
+21 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+   |                                       ^ help: convert the identifier to snake case: `l`
+
+warning: variable `P` should have a snake case name
+  --> sections/tangentcell.rs:21:45
+   |
+21 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+   |                                             ^ help: convert the identifier to snake case: `p`
+
+warning: variable `P` should have a snake case name
+   --> sections/tangentcell.rs:103:58
+    |
+103 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+    |                                                          ^ help: convert the identifier to snake case: `p`
+
+warning: variable `C` should have a snake case name
+ --> sections/../forks/s2neg.rs:4:16
+  |
+4 | fn polar_disks(C:i64,l:i64)->Vec<PolarDisk>{
+  |                ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `C` should have a snake case name
+   --> sections/tangentcell.rs:146:29
+    |
+146 | fn earned(test:&Trial,c:i64,C:i64,d:i64,D:i64,l:i64,L:i64,u:i64,U:i64,clipped:&[PolarDisk],reach:&Reach,deep:bool,cache:&mut Positi...
+    |                             ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `D` should have a snake case name
+   --> sections/tangentcell.rs:146:41
+    |
+146 | fn earned(test:&Trial,c:i64,C:i64,d:i64,D:i64,l:i64,L:i64,u:i64,U:i64,clipped:&[PolarDisk],reach:&Reach,deep:bool,cache:&mut Positi...
+    |                                         ^ help: convert the identifier to snake case: `d`
+
+warning: variable `L` should have a snake case name
+   --> sections/tangentcell.rs:146:53
+    |
+146 | fn earned(test:&Trial,c:i64,C:i64,d:i64,D:i64,l:i64,L:i64,u:i64,U:i64,clipped:&[PolarDisk],reach:&Reach,deep:bool,cache:&mut Positi...
+    |                                                     ^ help: convert the identifier to snake case: `l`
+
+warning: variable `U` should have a snake case name
+   --> sections/tangentcell.rs:146:65
+    |
+146 | ...,D:i64,l:i64,L:i64,u:i64,U:i64,clipped:&[PolarDisk],reach:&Reach,deep:bool,cache:&mut PositiveCache)->i128{
+    |                             ^ help: convert the identifier to snake case (notice the capitalization): `u`
+
+warning: variable `V` should have a snake case name
+   --> sections/tangentcell.rs:246:17
+    |
+246 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                 ^ help: convert the identifier to snake case (notice the capitalization): `v`
+
+warning: variable `D` should have a snake case name
+   --> sections/tangentcell.rs:246:23
+    |
+246 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                       ^ help: convert the identifier to snake case: `d`
+
+warning: variable `R` should have a snake case name
+   --> sections/tangentcell.rs:246:29
+    |
+246 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                             ^ help: convert the identifier to snake case: `r`
+
+warning: variable `U` should have a snake case name
+   --> sections/tangentcell.rs:246:35
+    |
+246 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                                   ^ help: convert the identifier to snake case (notice the capitalization): `u`
+
+warning: variable `L` should have a snake case name
+   --> sections/tangentcell.rs:250:13
+    |
+250 |         let L=up(R*up(V.pow(3),S*S),S);
+    |             ^ help: convert the identifier to snake case: `l`
+
+warning: variable `L` should have a snake case name
+   --> sections/tangentcell.rs:252:13
+    |
+252 |         let L=L.min(up(V.pow(3),S*S));
+    |             ^ help: convert the identifier to snake case: `l`
+
+warning: variable `C` should have a snake case name
+   --> sections/tangentcell.rs:255:13
+    |
+255 |         let C=up(4*V.pow(3),S*S)-3*V;
+    |             ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `D` should have a snake case name
+   --> sections/tangentcell.rs:257:13
+    |
+257 |         let D=D.min(h(0i64.clamp(c,C)));
+    |             ^ help: convert the identifier to snake case: `d`
+
+warning: 19 warnings emitted
+
+built rustc --edition 2021 -C overflow-checks=yes -O sections/outercell.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O sections/signedplain.rs --out-dir sections
+warning: 21 warnings emitted
+
+built rustc --edition 2021 -C overflow-checks=yes -O sections/tangentcell.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O sections/tripprimal.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O sections/chainaudit.rs --out-dir sections
+warning: unused variable: `b`
+  --> sections/transverse.rs:88:18
+   |
+88 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+   |                  ^ help: if this is intentional, prefix it with an underscore: `_b`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `l`
+  --> sections/transverse.rs:88:30
+   |
+88 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+   |                              ^ help: if this is intentional, prefix it with an underscore: `_l`
+
+warning: unused variable: `b`
+  --> sections/spherepen.rs:88:18
+   |
+88 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+   |                  ^ help: if this is intentional, prefix it with an underscore: `_b`
+   |
+   = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `l`
+  --> sections/spherepen.rs:88:30
+   |
+88 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+   |                              ^ help: if this is intentional, prefix it with an underscore: `_l`
+
+warning: variable `C` should have a snake case name
+ --> sections/spherepen.rs:6:21
+  |
+6 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+  |                     ^ help: convert the identifier to snake case (notice the capitalization): `c`
+  |
+  = note: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+warning: variable `L` should have a snake case name
+ --> sections/spherepen.rs:6:39
+  |
+6 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+  |                                       ^ help: convert the identifier to snake case: `l`
+
+warning: variable `P` should have a snake case name
+ --> sections/spherepen.rs:6:45
+  |
+6 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+  |                                             ^ help: convert the identifier to snake case: `p`
+
+warning: variable `P` should have a snake case name
+  --> sections/spherepen.rs:88:58
+   |
+88 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+   |                                                          ^ help: convert the identifier to snake case: `p`
+
+warning: variable `C` should have a snake case name
+ --> sections/../forks/s2neg.rs:4:16
+  |
+4 | fn polar_disks(C:i64,l:i64)->Vec<PolarDisk>{
+  |                ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `V` should have a snake case name
+   --> sections/spherepen.rs:155:17
+    |
+155 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                 ^ help: convert the identifier to snake case (notice the capitalization): `v`
+
+warning: variable `D` should have a snake case name
+   --> sections/spherepen.rs:155:23
+    |
+155 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                       ^ help: convert the identifier to snake case: `d`
+
+warning: variable `R` should have a snake case name
+   --> sections/spherepen.rs:155:29
+    |
+155 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                             ^ help: convert the identifier to snake case: `r`
+
+warning: variable `U` should have a snake case name
+   --> sections/spherepen.rs:155:35
+    |
+155 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                                   ^ help: convert the identifier to snake case (notice the capitalization): `u`
+
+warning: variable `L` should have a snake case name
+   --> sections/spherepen.rs:159:13
+    |
+159 |         let L=up(R*up(V.pow(3),S*S),S);
+    |             ^ help: convert the identifier to snake case: `l`
+
+warning: variable `L` should have a snake case name
+   --> sections/spherepen.rs:160:13
+    |
+160 |         let L=L.min(up(V.pow(3),S*S));
+    |             ^ help: convert the identifier to snake case: `l`
+
+warning: variable `C` should have a snake case name
+   --> sections/spherepen.rs:163:13
+    |
+163 |         let C=up(4*V.pow(3),S*S)-3*V;
+    |             ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `D` should have a snake case name
+   --> sections/spherepen.rs:165:13
+    |
+165 |         let D=D.min(h(0i64.clamp(c,C)));
+    |             ^ help: convert the identifier to snake case: `d`
+
+warning: variable `C` should have a snake case name
+ --> sections/transverse.rs:6:21
+  |
+6 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+  |                     ^ help: convert the identifier to snake case (notice the capitalization): `c`
+  |
+  = note: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+warning: variable `L` should have a snake case name
+ --> sections/transverse.rs:6:39
+  |
+6 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+  |                                       ^ help: convert the identifier to snake case: `l`
+
+warning: variable `P` should have a snake case name
+ --> sections/transverse.rs:6:45
+  |
+6 | fn s123(t:i64,c:i64,C:i64,d:i64,l:i64,L:i64,P:&Reach)->i128{
+  |                                             ^ help: convert the identifier to snake case: `p`
+
+warning: variable `P` should have a snake case name
+  --> sections/transverse.rs:88:58
+   |
+88 | fn witness(c:i64,b:i64,d:i64,l:i64,t:i64,price:&mut i128,P:&Reach)->i64{
+   |                                                          ^ help: convert the identifier to snake case: `p`
+
+warning: variable `C` should have a snake case name
+ --> sections/../forks/s2neg.rs:4:16
+  |
+4 | fn polar_disks(C:i64,l:i64)->Vec<PolarDisk>{
+  |                ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `V` should have a snake case name
+   --> sections/transverse.rs:155:17
+    |
+155 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                 ^ help: convert the identifier to snake case (notice the capitalization): `v`
+
+warning: variable `D` should have a snake case name
+   --> sections/transverse.rs:155:23
+    |
+155 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                       ^ help: convert the identifier to snake case: `d`
+
+warning: variable `R` should have a snake case name
+   --> sections/transverse.rs:155:29
+    |
+155 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                             ^ help: convert the identifier to snake case: `r`
+
+warning: variable `U` should have a snake case name
+   --> sections/transverse.rs:155:35
+    |
+155 |         let [(v,V),(d,D),(r,R),(u,U)]=cell;
+    |                                   ^ help: convert the identifier to snake case (notice the capitalization): `u`
+
+warning: variable `L` should have a snake case name
+   --> sections/transverse.rs:159:13
+    |
+159 |         let L=up(R*up(V.pow(3),S*S),S);
+    |             ^ help: convert the identifier to snake case: `l`
+
+warning: variable `L` should have a snake case name
+   --> sections/transverse.rs:160:13
+    |
+160 |         let L=L.min(up(V.pow(3),S*S));
+    |             ^ help: convert the identifier to snake case: `l`
+
+warning: variable `C` should have a snake case name
+   --> sections/transverse.rs:163:13
+    |
+163 |         let C=up(4*V.pow(3),S*S)-3*V;
+    |             ^ help: convert the identifier to snake case (notice the capitalization): `c`
+
+warning: variable `D` should have a snake case name
+   --> sections/transverse.rs:165:13
+    |
+165 |         let D=D.min(h(0i64.clamp(c,C)));
+    |             ^ help: convert the identifier to snake case: `d`
+
+warning: 15 warnings emitted
+
+warning: 15 warnings emitted
+
+built rustc --edition 2021 -C overflow-checks=yes -O sections/transverse.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O sections/spherepen.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O sections/axi4.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O sections/meridian.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O sections/pair.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O sections/sweep57.rs --out-dir sections
+built rustc --edition 2021 -C overflow-checks=yes -O turns/normal.rs --out-dir turns
+built rustc --edition 2021 -C overflow-checks=yes -O turns/normalfork.rs --out-dir turns
+built rustc --edition 2021 -C overflow-checks=yes -O turns/fivecheck.rs --out-dir turns
+built rustc --edition 2021 -C overflow-checks=yes -O turns/forkfivecheck.rs --out-dir turns
+built rustc --edition 2021 -C overflow-checks=yes -O turns/apen39.rs --out-dir turns
+built rustc --edition 2021 -C overflow-checks=yes -O turns/quick39.rs --out-dir turns
+built rustc --edition 2021 -C overflow-checks=yes -O turns/caps3.rs --out-dir turns
+built rustc --edition 2021 -C overflow-checks=yes -O turns/pen39.rs --out-dir turns
+built rustc --edition 2021 -C overflow-checks=yes -O turns/third39.rs --out-dir turns
+built rustc --edition 2021 -C overflow-checks=yes -O turns/sweeppen.rs --out-dir turns
+built rustc --edition 2021 -C overflow-checks=yes -O --cfg outer ddual.rs -o douter
+built rustc --edition 2021 -C overflow-checks=yes -O --cfg uniform --cfg triple forks/rank48.rs --out-dir forks
+built rustc --edition 2021 -C overflow-checks=yes -O --cfg pair sections/carryfinal.rs -o sections/carrysecond
+built rustc --edition 2021 -C overflow-checks=yes -O --cfg pair construct/roothigh.rs -o construct/pairskip
+built rustc --edition 2021 -C overflow-checks=yes -O --cfg early paths/mixd.rs -o paths/mixearly
+built rustc --edition 2021 -C overflow-checks=yes -O --cfg early paths/outerd.rs -o paths/outerearly
+built rustc --edition 2021 -C overflow-checks=yes -O --cfg uniform turns/apen39.rs -o turns/upen39
+built rustc --edition 2021 -C overflow-checks=yes -O --cfg uniform turns/quick39.rs -o turns/quniform39
+built rustc --edition 2021 -C overflow-checks=yes -O --cfg uniform --cfg triple turns/quick39.rs -o turns/triple39
+built g++ -std=c++20 -O3 forks/branch.cpp -o forks/branch.exe
+built g++ -std=c++20 -O3 forks/cross.cpp -o forks/cross
+built g++ -std=c++20 -O3 forks/pressure.cpp -o forks/pressure
+built g++ -std=c++20 -O3 forks/envelope.cpp -o forks/envelope
+built g++ -std=c++20 -O3 forks/row.cpp -o forks/row

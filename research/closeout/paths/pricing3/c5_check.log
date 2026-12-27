@@ -1,0 +1,14 @@
+== c5_check.py ARCHIVE 300 1
+F: fans exact for all t = 1..999 (H = -(T-|x|), det = -T^2/N, ends on H = 0)
+N: 300 random sections; every pinned lower bound <= T*4*int_{H<0} H^2 (exact); max ratio: anchor39 0.972787, negative 0.980302, price 0.972602, third39 0.973152
+P: 300 squareprice instances (of 300 drawn) >= T*32*int_quadrant H^2 (exact) and within #pairs units of it (min ratio 1.000000000000); tails 8T^2/(3tau), 8T^3tau^3/(3ax^3 tail) are the exact tail integrals rounded up
+C: negative controls detected (constant 3N/2 instead of 3N; supports scaled by .9)
+C5 check PASS
+rc=0
+== c5_check.py ARCHIVE 300 2
+F: fans exact for all t = 1..999 (H = -(T-|x|), det = -T^2/N, ends on H = 0)
+N: 300 random sections; every pinned lower bound <= T*4*int_{H<0} H^2 (exact); max ratio: anchor39 0.971488, negative 0.975601, price 0.974010, third39 0.973281
+P: 300 squareprice instances (of 300 drawn) >= T*32*int_quadrant H^2 (exact) and within #pairs units of it (min ratio 1.000000000000); tails 8T^2/(3tau), 8T^3tau^3/(3ax^3 tail) are the exact tail integrals rounded up
+C: negative controls detected (constant 3N/2 instead of 3N; supports scaled by .9)
+C5 check PASS
+rc=0

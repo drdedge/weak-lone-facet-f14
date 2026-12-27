@@ -1,0 +1,12 @@
+rust66_s66u_fix (ArmTree pairing) | mode=controls | threads=5 | S=2^40
+ctl_s_050_100 | FAIL | cells 5/8 | nodes 12 | moment 0 | infeas 0 | min_ratio -1 | csum e4bc4fd9252be94f | 179.089s
+  unresolved: s=[0.05000,0.05039] Bp=[1.20000,1.20078] Bm=[1.20000,1.20078] Q=[1.50000,1.95800] R=[1.00000,1.55000]
+ctl_l23split_s100_150 | FAIL | cells 5/8 | nodes 12 | moment 0 | infeas 0 | min_ratio -1 | csum e4bc4fd9252be94f | 4.976s
+  unresolved: s=[0.10000,0.10039] Bp=[0.13477,0.13574] Bm=[0.00000,0.00098] Q=[1.50000,1.78000] R=[1.00000,1.86000]
+ctl_wide_R3_cap3 | FAIL | cells 5/8 | nodes 1000012 | moment 499943 | infeas 2 | min_ratio 1000000020 | csum 92899c84e41480bd | 83.160s
+  unresolved: s=[0.24000,0.26000] Bp=[1.20000,1.30000] Bm=[1.20000,1.30000] Q=[1.76680,1.77875] R=[1.00000,1.00781]
+REJECT inward M: N=79048908506953, mutated M=78542655990866, outward M=79336016152390, nu=747667906887
+ctl_flip_round_l26pivot_33_s240_243 | FAIL | cells 12/12 | nodes 810707 | moment 405320 | infeas 3 | min_ratio 1010101013 | csum 55661614aa700f84 | 38.847s
+  unresolved: s=[0.24000,0.24300] Bp=[-0.02000,0.14500] Bm=[-0.02000,0.31000] Q=[1.62515,1.64014] R=[1.01964,1.02618]
+l26pivot_33 inward rounding mutation caught=true
+OVERALL: PASS

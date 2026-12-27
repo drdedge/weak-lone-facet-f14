@@ -1,0 +1,14 @@
+three_5_0 cap 170 intervals 34 minimum 45970687172 1
+three_5_5 cap 170 intervals 34 minimum 228372262507 1
+three_5_6 cap 170 intervals 30 minimum 315157201969 3
+three_5_7 cap 170 intervals 4 minimum 197752107214 34
+three_5_8 cap 170 intervals 4 minimum 477532647616 34
+outer-0 cap 235 intervals 5 minimum 224296889265 39
+edge20-0 cap 235 intervals 1 minimum 203466531223 40
+outer-5 cap 235 intervals 5 minimum 204754673241 39
+edge20-5 cap 235 intervals 1 minimum 117598670004 40
+outer-7 cap 235 intervals 5 minimum 143065649319 39
+edge20-7 cap 235 intervals 1 minimum 71145356878 40
+outer-8 cap 235 intervals 5 minimum 392447991307 39
+edge20-8 cap 235 intervals 1 minimum 252237635425 40
+complete 5 160 cells minimum 45970687172 1

@@ -1,0 +1,8 @@
+L1 F4(pi)=1/4<1/3, F3(pi)=1/8<1/3: rows of depth <=3 cannot be the contraction witness
+L2 cos(2atan2.9)=-0.787460 < 4/3-3*3^(-1/3)=-0.746750: Q3<2.900 (strict, closed constraints)
+L3 theta0=2atan(1/2): cos(theta(2.55)-theta0)=0.103765 < 1/3
+L3 theta0=2atan(13/20): cos(theta(2.55)-theta0)=0.323483 < 1/3
+L4 Z >= 2r^2-r >= -1/8 (ball-on-diameter twice; closed)
+L5 tan(3atan.72)=-3.2182 > tan(4atan.5)=-3.4286: 3atan(.72)>4atan(.5)
+L5b tan(4atan.9)=-0.2135 > tan(5atan.65)=-0.2657: 4atan(.9)>5atan(.65)
+ALL SCALAR LEMMAS PASS

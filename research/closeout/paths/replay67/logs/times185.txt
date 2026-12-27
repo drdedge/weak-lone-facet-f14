@@ -1,0 +1,5 @@
+tip1 rc=0 t=360s
+tip2 rc=0 t=159s
+pivots rc=0 t=177s
+rotate rc=0 t=123s
+paths rc=0 t=226s

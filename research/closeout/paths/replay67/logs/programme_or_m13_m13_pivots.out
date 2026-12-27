@@ -1,0 +1,17 @@
+3.12.3
+PASS transfer/early_replay 
+PASS transfer/verify 
+PASS transfer/audit 
+PASS transfer/mutations 
+PASS transfer/verify4399 
+PASS transfer/audit4399 
+PASS transfer/mutation4399 
+PASS transfer/three/check 
+PASS transfer/three/check4443 
+PASS transfer/three/tall 
+PASS transfer/three/read_low 
+PASS transfer/three/audit_low 
+PASS transfer/three/test_low 
+PASS transfer/more/check_high 
+PASS transfer/more/check_low 542 32 33
+PASS transfer/more/reuse 

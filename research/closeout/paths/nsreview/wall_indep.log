@@ -1,0 +1,23 @@
+4+8 L8/L2 b[.10,.20]: cutoff 2.25  CERTIFIED wall > cutoff  boxes 5  min box bound 2.26212
+4+8 L8/L2 b[.20,.30]: cutoff 2.20  CERTIFIED wall > cutoff  boxes 40  min box bound 2.20004
+4+8 L8/L2 b[.30,.40]: cutoff 2.145  CERTIFIED wall > cutoff  boxes 262  min box bound 2.14502
+4+8 L8/L2 b[.40,.50]: cutoff 2.095  CERTIFIED wall > cutoff  boxes 247  min box bound 2.09501
+4+8 L8/L2 b[.50,.60]: cutoff 2.06  CERTIFIED wall > cutoff  boxes 261  min box bound 2.06004
+4+8 L8/L2 b[.60,.70]: cutoff 2.04  CERTIFIED wall > cutoff  boxes 423  min box bound 2.04001
+4+8 L8/L2 b[.70,.895]: cutoff 2.03  CERTIFIED wall > cutoff  boxes 5712  min box bound 2.03000
+4+8 L8/L3: cutoff 2.026  CERTIFIED wall > cutoff  boxes 1946  min box bound 2.02600
+4+8 L7/L2: cutoff 2.25  CERTIFIED wall > cutoff  boxes 3359  min box bound 2.25000
+4+8 L7/L3: cutoff 2.25  CERTIFIED wall > cutoff  boxes 856  min box bound 2.25000
+4+8 L6/L2: cutoff 2.32  CERTIFIED wall > cutoff  boxes 31  min box bound 2.35956
+4+8 L6/L3: cutoff 2.32  CERTIFIED wall > cutoff  boxes 46  min box bound 2.49712
+4+8 S4/S2: cutoff 2.32  CERTIFIED wall > cutoff  boxes 53  min box bound 3.21258
+4+8 S4/S3: cutoff 2.32  CERTIFIED wall > cutoff  boxes 56  min box bound 5.02364
+5+7 L7/L2: cutoff 2.14  CERTIFIED wall > cutoff  boxes 2813  min box bound 2.14001
+5+7 L7/L3 b<=.8: cutoff 2.14  CERTIFIED wall > cutoff  boxes 1400  min box bound 2.14001
+5+7 L7/L3 b>=.8: cutoff 2.32  CERTIFIED wall > cutoff  boxes 1246  min box bound 2.32001
+5+7 L6/L2: cutoff 2.32  CERTIFIED wall > cutoff  boxes 38  min box bound 2.32269
+5+7 L6/L3: cutoff 2.32  CERTIFIED wall > cutoff  boxes 73  min box bound 2.36787
+5+7 S5/S2: cutoff 2.32  CERTIFIED wall > cutoff  boxes 50  min box bound 2.57913
+5+7 S5/S3: cutoff 2.32  CERTIFIED wall > cutoff  boxes 68  min box bound 2.66741
+6+6 p6/p2: cutoff 2.32  CERTIFIED wall > cutoff  boxes 409  min box bound 2.32005
+6+6 p6/p3: cutoff 2.32  CERTIFIED wall > cutoff  boxes 62  min box bound 2.32041

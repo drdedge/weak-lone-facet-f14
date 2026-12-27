@@ -1,4 +1,4 @@
-# Claims ledger: 13 ≤ F_min ≤ 14
+# Claims ledger: F_min = 14 (computer-assisted; not a Lean theorem)
 
 Author: David S. Edgeley, Independent Researcher, ORCID 0009-0005-9120-0802.
 
@@ -11,13 +11,13 @@ Conventions (NB denotes historical audit references): boundary contact counts as
 A = taken as stated (text or archive read but not re-derived, not replayed, or a scope assumption).
 A "—" label marks a composite row that only assembles other rows. Counts at the end exclude composites.
 
-**Notation.** `P/` abbreviates `research/closeout/paths/`. NB and RM identifiers record historical checks. Some historical source paths and comparisons are outside this release. The independent RES route remains open and is not used by the preprint.
+**Notation.** `P/` abbreviates `research/closeout/paths/`. NB and RM identifiers record historical checks. Some historical source paths and comparisons are outside this release: section 10 lists them. The independent RES route remains open and is not used by the preprint.
 
 ## 0. Top level
 
 | ID | Claim | Precise statement | Label | Where checked | Replay | Depends on |
 |---|---|---|---|---|---|---|
-| T0 | Accepted range | 13 ≤ F_min ≤ 14 | — | NB header; `P/f14lean`, `P/lean_geom` | RM-20 | LB, UB |
+| T0 | Main result | F_min = 14: LB gives F_min ≥ 14 and UB gives F_min ≤ 14. Computer-assisted, at the labels of the rows it assembles; not a Lean theorem. In Lean only F_min ≤ 14 is unconditional (U3); F_min = 14 is proved there from explicit hypotheses (X1, X2, X5), and F ≠ 13 is not formalised (X4) | — | NB header; preprint Theorem 1.2 (`P/pub_package/build/sections/01-introduction.tex`); `P/lean_geom`, `P/f14lean` | RM-20, RM-21, RM-32 | LB, UB |
 | LB | Lower bound | No homogeneous convex polyhedron with exactly one stable facet has ≤ 13 facets (F_min ≥ 14) | — | NB step 7 (a)–(f) | — | L12, N13 |
 | N13 | No 13-facet body | The 12,486 rooted 13-node trees are all excluded: 12,483 by census + T5888/T6597 (E at replay level), 3 live trees by the preprint route | — | NB 47, 49, 51, 55, 66–68 | — | C-group, T-group, J-group, S66, S57, S48 |
 | UB | Upper bound | A 14-facet homogeneous convex polyhedron with exactly one stable facet exists | — | NB 56 | RM-21 | U-group |
@@ -176,6 +176,33 @@ The clean-room rebuild (`P/lf48`, NB 72) regenerated the first calculation and t
 | X5 | Lean top theorems on concrete polytopes | `fmin_eq_14_of_x13_concrete`, `fmin_eq_14_of_adm13`, `fmin_eq_14_of_tree12_and_x13`, `fmin_eq_14_concrete`, `fmin_eq_14_body_concrete`: `FMin numFacets Mono 14` for concrete 3-D polytopes, with UP, BR, `adm13_isCentredRows`, `L12d` padding, and frame-only closed-limit lemmas formalized. `P/lean_geom`: **14 modules, 138 main theorems** on `{Classical.choice, Quot.sound, propext}`. Remaining hypotheses: finite `F ≤ 12` & `13`-node census exclusions (`X3`), `hNT`/`hBodyNT`, and `hX13`/`hRES` (`X4`) | P (Lean, conditional) | `P/lean_geom`, independent review §3, NB 77, 81, 84 | RM-32, RM-40 | U3, X3, X4 |
 | X4 | **F ≠ 13 is not formalised** | X13 / RES enter Lean as hypotheses (computational `N13` has zero open `A`-rows after NB 83, but Lean formalization of `F ≠ 13` remains open) | A (by construction) | `P/f14lean` | — | N13 |
 | R1 | RES route (alternative, open) | "No centred admissible orbit is WITNESS-kind and none is DEGENERATE with a positive-definite witness". Not used by the preprint route | A (open mathematics) | `P/cpp`, `P/f14lean`, NB 31–33, 41 | — | — |
+
+## 10. Sources not in this release
+
+The rows below cite folders that this release does not contain. They are kept as the record of where each check was
+made. The last column says what this release has instead ("—" = nothing). "Not included" is about distribution only: it does not change a label.
+
+| Folder | Rows that cite it | In this release instead |
+|---|---|---|
+| `P/centring_ineq` | L12c | Full proof: `P/l12_proofs/PROOFS.md`, Lemma 2.4 |
+| `P/consistency` | G3, G4, L12d, X2 | L12d only: `P/l12_proofs/PROOFS.md`, Lemma 1.2, and `P/lean_geom/LeanGeom/LowerBound12.lean` |
+| `P/cpp` | R1 | — (alternative route, not used) |
+| `P/cpp_lean` | X1 | Lemma C″: `P/f14lean/F14/Cone.lean` |
+| `P/lfread` | J11, J16, S57g, S66a | J16 summary: `P/lfcheck/t4_table.md` |
+| `P/lfread2` | J16, S48c, S48e, S48f, S57b, S57g, S57h | Replay logs: `P/lfcheck/logs` (orbits, receipt 147) |
+| `P/lonefacet_audit` | C1, J1, J2, J3, J4, J5, J8 | Tree counts: `P/treeledger` |
+| `P/lonefacet_reproof` | S66w | In part: the library `lflib.py` with its check, which the record scripts in `P/lf48`, `P/lf48b`, `P/lf57`, `P/lf66`, `P/lf66b`, `P/lfcheck` and `P/nonstrict13_audit` import. The S66w record is not included |
+| `P/nsreview` | J9, J10, J12, J13, J14, J15 | In part: `wall_indep.py` and its log, for J9 and J10 |
+| `P/optimise` | G3 | — |
+| `P/optimise2` | G3 | — |
+| `P/replaymore` | C3, C6, T7 | — |
+| `P/twosided` | J12 | Statement and proof steps: `P/thm61/PROOF.md`, Theorem 9.1 |
+| `P/zcrit` | G2, L12e | The 16 controls: `export/papers/thirteen-faces` (`run.py`) |
+
+Included in part: `P/uplean` (README only; the certificate is in `P/f14lean`), `P/nonstrict13` (the STRICT tables and
+wall-time scripts; for Lemma Z see `P/thm61/PROOF.md`, Theorem 9.1), `P/lfcheck` (without `kit`) and `closeout/census` (`f13_unreproduced.tsv` only, so not
+`lemmas_facet.py`, C2). Also not included: the noticeboard (NB), REPLAY_MANIFEST.md (RM) and the readers in
+`research/f13_final` that C6, T3 and T7 replay. So the arguments and logs for the T5888 and T6597 closures are here (`P/ties5888`, `P/pricing1`, `P/pricing2`, `P/pricing3`), but their readers cannot be rerun from this release.
 
 ## Counts
 

@@ -1,5 +1,9 @@
 # `rust66_s66u` — Exact `i128`/`U256` Rust Covers for `S66u` (6+6, `sqrt(z) >= 0.24`)
 
+> **Superseded by [rust66_s66u_fix](../rust66_s66u_fix/README.md).** `src/main.rs` here is the version before a rounding fix: in
+> `check_feasible` (lines 195-196) two upper bounds are rounded down. Ledger row S66u rests on the corrected source and the logs in
+> `rust66_s66u_fix`. This folder is kept as the source to which the audit in `../rust66_audit` refers.
+
 Clean-room multi-threaded exact fixed-point Rust verifier covering all Step-1 and Step-3 large-alignment bands of `S66u` matching `research/closeout/paths/lf66b/domain.py` and `lf66b/logcover.py`.
 
 No third-party source code from the Zenodo archive (`10.5281/zenodo.25196536`) was extracted, compiled, or executed; mathematical specifications were checked read-only in memory (`the archive policy`).

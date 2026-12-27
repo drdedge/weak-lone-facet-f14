@@ -1,0 +1,3 @@
+upper, full, shallow: match, unresolved 0
+thirteen/unequal-fork leaves 3371 continuous cover [333333,421875] in millionths
+thirteen/fork-five leaves 75148 continuous cover [333333,421875] in millionths

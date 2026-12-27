@@ -1,0 +1,16 @@
+Python 3.12.3
+c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+upper-band
+upper nodes 3110 certified 1498 unresolved 0 worst 1000023
+full nodes 3061 certified 1489 unresolved 0 worst 1000035
+shallow nodes 3229 certified 1550 unresolved 0 worst 1000035
+thirteen/unequal-fork
+333333..421875 nodes 6741 leaves 3371 unresolved 0 worst 1000006
+thirteen/fork-five
+333333..350000 nodes 81 leaves 41 unresolved 0 worst 1000017
+350000..390000 nodes 11543 leaves 5772 unresolved 0 worst 1000006
+390000..405000 nodes 42123 leaves 21062 unresolved 0 worst 1000006
+405000..410000 nodes 40223 leaves 20112 unresolved 0 worst 1000005
+410000..415000 nodes 40555 leaves 20278 unresolved 0 worst 1000005
+415000..420000 nodes 14849 leaves 7425 unresolved 0 worst 1000005
+420000..421875 nodes 915 leaves 458 unresolved 0 worst 1000045

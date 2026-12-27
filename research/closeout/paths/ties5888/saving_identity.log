@@ -1,0 +1,2 @@
+max relative difference over 3000 random cases: 3.8265e-13
+IDENTITY HOLDS (numerically, mpmath 40 digits)

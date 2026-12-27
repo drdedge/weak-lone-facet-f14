@@ -2,8 +2,8 @@
 
 **Author:** David S. Edgeley, Independent Researcher<br>
 [ORCID](https://orcid.org/0009-0005-9120-0802) · [Google Scholar](https://scholar.google.com/citations?user=j99-vIsAAAAJ&hl=en) · [GitHub](https://github.com/drdedge)<br>
-**Version:** `1.0.0` (2026-12-20)  
-**Zenodo DOI:** [10.5281/zenodo.25462626](https://doi.org/10.5281/zenodo.25462626)<br>
+**Version:** 2 (draft, not released); see [`CHANGELOG.md`](CHANGELOG.md)<br>
+**Version 1.0.0 (2026-12-20):** [10.5281/zenodo.25462626](https://doi.org/10.5281/zenodo.25462626)<br>
 **License:** Dual license — MIT License for original source code; CC-BY-4.0 for manuscript text, documentation, and verification logs (see [`LICENSE`](LICENSE)).
 
 ---
@@ -71,7 +71,9 @@ The manuscript builds deterministically (`\pdftrailerid{}`, `\pdfsuppressptexinf
 - `research/closeout/paths/f14lean/` — Pure-Lean 4 `UP.Cert` kernel certificate and abstract reduction (`110 Std + 5 R`).
 - `research/closeout/paths/lean_geom/` — Concrete 3-polytopes, Bochner-integral centroids, `Spec`/`SpecBridge`, `IntervalCert`, `WeakCenterpiece`, `LowerBound12` (`14` modules, `138` main theorems).
 - `research/closeout/paths/{l12_proofs,census_audit,treeledger,tiemerge}/` — Exact analytic and census verifiers for $F \le 12$ and the 13-node tree partition.
-- `research/closeout/paths/{rust48_s48k_linux,rust57_s57k_linux,rust66_s66u,rust66_r10deps_fix,rust66_s66p_tail,rust66_mixed_audit,rust66_tail_audit,rust66_audit,shared_terminal_axial}/` — Audited exact `i128`/`U256` Rust verifiers, cross-OS replay logs, and independent audit scripts.
+- `research/closeout/paths/{rust48_s48k_linux,rust57_s57k_linux,rust66_s66u_fix,rust66_r10deps_fix,rust66_s66p_tail,rust66_mixed_audit,rust66_tail_audit,rust66_audit,shared_terminal_axial}/` — Audited exact `i128`/`U256` Rust verifiers, cross-OS replay logs, and independent audit scripts. `rust66_s66u/` is the superseded first source of `S66u`.
+- `research/closeout/paths/{ties5888,pricing1,pricing2,pricing3,censusties,replay67}/` — Arguments, checks and logs for `T5888`, `T6597` and the tie audit of the census. The census programs themselves are not included.
+- `research/closeout/paths/{nonstrict13_audit,nsreview,lonefacet_reproof}/` — Checks of the wall times, and the library `lflib.py` that the record scripts import.
 - `research/closeout/paths/{lf48*,lf57*,lf66*,lfcheck,nonstrict13,thm61*,cov4b_review,spec48,spec57,spec66,spec_reconcile,analytic_proofs}/` — Supporting exact proofs, specifications, and audits referenced by the claims ledger and checkers.
 - `export/papers/thirteen-faces/` — Companion verification guide for Paper A ($13 \le F_{\min} \le 14$) exact verifier and source.
 
