@@ -1,6 +1,6 @@
 # Changelog
 
-## Version 2 (draft, not released)
+## Version 2.0.0 (2026-12-28)
 
 **The result is unchanged.** F_min = 14 under the convention that boundary contact counts as unstable. The proof is
 computer-assisted. In Lean, F_min <= 14 is unconditional. F_min = 14 is proved there only from explicit hypotheses, and the
@@ -29,3 +29,13 @@ exclusion of 13 facets is not formalised.
 
 - Third-party archives, code, data tables and coordinates, as in version 1. The folders `lfread` and `lfread2` and most of
   `nsreview` are left out because they reproduce parts of a third-party archive.
+
+**Manuscript**
+
+- The manuscript is unchanged, and the PDF is the file released with version 1. Section 5 refers to a packaging script,
+  `zenodo_release/build_zenodo.sh`, and Table 5 lists a Windows build of `rust66_s66u` (`d0ba7db8f2172dff`). Neither is in this package. The
+  row to compare with the source here is the one for `rust66_s66u_fix`.
+
+## Version 1.0.0 (2026-12-20)
+
+First release, [10.5281/zenodo.25462626](https://doi.org/10.5281/zenodo.25462626).

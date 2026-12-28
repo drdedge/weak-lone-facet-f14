@@ -2,7 +2,8 @@
 
 **Author:** David S. Edgeley, Independent Researcher<br>
 [ORCID](https://orcid.org/0009-0005-9120-0802) · [Google Scholar](https://scholar.google.com/citations?user=j99-vIsAAAAJ&hl=en) · [GitHub](https://github.com/drdedge)<br>
-**Version:** 2 (draft, not released); see [`CHANGELOG.md`](CHANGELOG.md)<br>
+**Version:** 2.0.0 (2026-12-28); see [`CHANGELOG.md`](CHANGELOG.md)<br>
+**Zenodo DOI (all versions):** [10.5281/zenodo.25462625](https://doi.org/10.5281/zenodo.25462625)<br>
 **Version 1.0.0 (2026-12-20):** [10.5281/zenodo.25462626](https://doi.org/10.5281/zenodo.25462626)<br>
 **License:** Dual license — MIT License for original source code; CC-BY-4.0 for manuscript text, documentation, and verification logs (see [`LICENSE`](LICENSE)).
 
@@ -42,6 +43,14 @@ python3 -IBS research/closeout/paths/pub_package/verify_pub.py --negative-contro
 ```
 
 Expected output: `21/21` `SHA256SUMS` `OK`, `verify_pub.py` `PASS` (`10/10` negative controls caught), `8/8` fast exact-rational checkers `PASS`, and Paper A checksum/sanity `PASS`.
+
+To check every checksum manifest under `research/closeout/paths`, including the folders added in version 2:
+
+```bash
+find research/closeout/paths -name SHA256SUMS -print0 | while IFS= read -r -d '' f; do
+  (cd "$(dirname "$f")" && sha256sum -c --quiet SHA256SUMS) || exit 1
+done
+```
 
 ### 2. Full Clean-Room Replay Tier
 
