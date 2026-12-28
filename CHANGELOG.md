@@ -2,6 +2,8 @@
 
 ## Version 2.1.0 (2026-12-28)
 
+Zenodo DOI: [10.5281/zenodo.25731246](https://doi.org/10.5281/zenodo.25731246).
+
 **The result, the proofs and the programs are unchanged.** This version corrects how the paper describes earlier work.
 
 - Section 2.2, Table 1 and the abstract now say that Lemma Z and Theorem 6.1' follow Section 6.6 of Jiang's preprint, which
