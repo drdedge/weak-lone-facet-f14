@@ -2,6 +2,8 @@
 
 ## Version 2.0.0 (2026-12-28)
 
+Zenodo DOI: [10.5281/zenodo.25728519](https://doi.org/10.5281/zenodo.25728519).
+
 **The result is unchanged.** F_min = 14 under the convention that boundary contact counts as unstable. The proof is
 computer-assisted. In Lean, F_min <= 14 is unconditional. F_min = 14 is proved there only from explicit hypotheses, and the
 exclusion of 13 facets is not formalised.

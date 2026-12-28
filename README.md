@@ -4,6 +4,7 @@
 [ORCID](https://orcid.org/0009-0005-9120-0802) · [Google Scholar](https://scholar.google.com/citations?user=j99-vIsAAAAJ&hl=en) · [GitHub](https://github.com/drdedge)<br>
 **Version:** 2.0.0 (2026-12-28); see [`CHANGELOG.md`](CHANGELOG.md)<br>
 **Zenodo DOI (all versions):** [10.5281/zenodo.25462625](https://doi.org/10.5281/zenodo.25462625)<br>
+**Version 2.0.0 (2026-12-28):** [10.5281/zenodo.25728519](https://doi.org/10.5281/zenodo.25728519)<br>
 **Version 1.0.0 (2026-12-20):** [10.5281/zenodo.25462626](https://doi.org/10.5281/zenodo.25462626)<br>
 **License:** Dual license — MIT License for original source code; CC-BY-4.0 for manuscript text, documentation, and verification logs (see [`LICENSE`](LICENSE)).
 
