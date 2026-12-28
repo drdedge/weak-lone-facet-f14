@@ -1,6 +1,6 @@
 # Changelog
 
-## Version 2.1.0 (draft, not released)
+## Version 2.1.0 (2026-12-28)
 
 **The result, the proofs and the programs are unchanged.** This version corrects how the paper describes earlier work.
 
