@@ -4,9 +4,12 @@
 
 \subsection{Statement and normalization}\label{subsec:statement}
 
-In 1966 Conway and Guy asked for the minimum number of facets $\Fmin$ of a
-homogeneous convex polyhedron $K \subset \R^3$ with a unique stable facet
-\cite{conwayguy1966}. Throughout this manuscript, $K \subset \R^3$ denotes a
+In 1966 Conway and Guy conjectured that some homogeneous convex polyhedron
+rests stably on only one of its facets, but that no homogeneous tetrahedron
+does \cite{conwayguy1966}. Both statements were confirmed in 1969
+\cite{goldbergguy1969}. Shephard asked in 1968 for the minimum number of
+facets \cite{shephard1968}, which we denote by $\Fmin$. We follow the account of
+this history by L\'angi \cite{langi2022}. Throughout this manuscript, $K \subset \R^3$ denotes a
 compact convex polytope with nonempty interior and uniform mass density, and
 each maximal $2$-dimensional face is counted once. Let $g \in \R^3$ denote the
 volume centroid of $K$; translating $K \mapsto K - g$ places the centroid at
@@ -85,16 +88,23 @@ scope.
 
 \subsection{Previous work and exact scope}\label{subsec:previous-work}
 
-Early work established $d$-dimensional monostatic simplices
-\cite{dawson1985monostatic,dawson1998monostatic2,dawson2001monostatic3} and
-monostable constructions with $14$ faces by Reshetov \cite{reshetov2014}.
+The construction published in 1969 has $19$ facets \cite{goldbergguy1969}.
+Bezdek obtained $18$ \cite{bezdek2011} and Reshetov $14$ \cite{reshetov2014}.
+Dawson and coauthors studied the dimensions in which a simplex can be monostatic
+\cite{dawson1985monostatic,dawson1998monostatic2,dawson2001monostatic3}.
 Throughout this package, Reshetov's $2014$ construction is cited solely as
 prior literature \claimref{U4}; none of its coordinate data is bundled here,
 and our upper bound rests exclusively on the independent $14$-facet rational
 witness of Paper~A \cite{paperA2026}. On the geometric-inequality side, the
 central-section factor-$8$ comparison relies on log-concave section theory
-\cite{ball1988,borell1975,brascamplieb1976,schneider}, and general equilibrium
+\cite{ball1988,borell1975,brascamplieb1976,schneider}. The same comparison is
+\locator{lf}{lem52} of Jiang \cite{jiang2026lonefacet}, and Paper~A credits an
+earlier public submission which applied it to this problem. General equilibrium
 taxonomy for polyhedra is treated in \cite{domokos2020}.
+
+Jiang also uses a rooted tree of comparisons between the poles, in strict form,
+and credits the comparison idea to Boz\'oki, Domokos, Papp and
+Reg\H{o}s \cite{bozoki2024}. Our trees use weak comparisons.
 
 Two prior artifacts must be separated sharply by convention and scope:
 \begin{itemize}
@@ -108,14 +118,17 @@ Two prior artifacts must be separated sharply by convention and scope:
   proves \claimref{J1} that no \emph{strictly} monostable $13$-facet convex
   polyhedron exists (counting boundary contact as stable). In our
   weak-contact convention, strict stability gives only $\Fmin \le 14$
-  \claimref{G4}. Moreover, Jiang's \locator{lf}{lem21} (general-position
-  perturbation for marginal feet) and \locator{lf}{lem102} (truncation of
-  $F < 12$) fail or are strict-only at ties \claimref{J8}, \claimref{L12d}; an
+  \claimref{G4}. Jiang's \locator{lf}{lem21} (general-position
+  perturbation) and \locator{lf}{lem102} (adding one facet by truncation, which
+  settles $F \le 12$) are stated for strict examples and do not extend to marginal
+  feet \claimref{J8}, \claimref{L12d}; an
   external Reshetov-derived control (not distributed) with $m_7 = 0$ exhibits $103$ bistable
   perturbations out of $200$ \claimref{J8}. We therefore never run Jiang's
   executable code \claimref{J17} and never bundle archive files; instead, we
   re-prove the valid core analytically, read archive tables strictly as data,
-  and re-verify or rebuild the arm covers in audited exact arithmetic.
+  and re-verify or rebuild the arm covers in audited exact arithmetic. Our treatment of
+  facets parallel to the section direction follows Jiang's \locator{lf}{sec66}
+  (Section~\ref{subsec:lemma-z}).
 \end{itemize}
 
 Table~\ref{tab:jiang-comparison} summarizes the precise relationship between
@@ -140,11 +153,13 @@ Stability convention &
   and $35$ exact bodies \claimref{G1}--\claimref{G3}. \\
 \midrule
 Zero rows \& ties &
-  General-position perturbation (\locator{lf}{lem21}) and $F < 12$ truncation
-  (\locator{lf}{lem102}); $103/200$ bistable perturbations at $m_7 = 0$
-  \claimref{J8}. &
-  No body perturbation: frame-only closed limit \locator{wt}{lemZ} and
-  \locator{wt}{thm61p}, exact \locator{wt}{lemW} wall times, read-only
+  General-position perturbation (\locator{lf}{lem21}) and truncation for $F \le 12$
+  (\locator{lf}{lem102}), both for strict examples; $103/200$ bistable perturbations at $m_7 = 0$
+  \claimref{J8}. Parallel facets by perturbing the section direction only
+  (\locator{lf}{sec66}). &
+  No body perturbation: the frame limit of Jiang's \locator{lf}{sec66} written out with
+  separate cutoffs on the two sides (\locator{wt}{lemZ} and
+  \locator{wt}{thm61p}), exact \locator{wt}{lemW} wall times, read-only
   \locator{wt}{lemA} check; padding avoids \locator{lf}{lem102}
   \claimref{J9}--\claimref{J12}, \claimref{L12d}. \\
 \midrule
@@ -187,7 +202,8 @@ Beyond the $13$-facet problem, four components of this verification architecture
 are designed for reuse across polyhedral equilibrium problems:
 \begin{enumerate}[label=(\arabic*)]
   \item \emph{Frame-only closed-limit handling of parallel facets
-  (\locator{wt}{lemZ}, \locator{wt}{thm61p}):} eliminates generic body
+  (\locator{wt}{lemZ}, \locator{wt}{thm61p}):} adapts Jiang's \locator{lf}{sec66} and
+  eliminates generic body
   perturbation whenever trial domains satisfy finite wall-time cone guards
   (\locator{wt}{lemW}) and the unused activity bonus is dropped
   (\locator{wt}{lemA}).

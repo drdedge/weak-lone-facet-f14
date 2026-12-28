@@ -32,7 +32,15 @@ the root facet $\tau = 0$ in the $6+6$ arm) cut the $(x,z)$-plane along
 $u_j x + c_j z \le 1$, where the chord need not vanish. Perturbing the polytope
 $P$ to remove zero rows is unsound at boundary ties.
 
-Instead, we hold $P$ fixed and perturb only the frame direction
+Jiang's \locator{lf}{sec66} already treats every zero row without moving $P$. It
+perturbs only the chord direction, imposes cutoffs on the zero rows, which may
+differ between estimates, and contracts the trials when the margin is weak. \locator{wt}{lemZ} and \locator{wt}{thm61p} follow that
+method. We write out the limit in full, state the cutoffs separately for the two
+sides, and add both a condition for a zero row on the side to which it is not assigned and a
+reflected form for mirrored records. We use the method at boundary ties, with no
+prior general-position perturbation of $P$.
+
+In detail, we hold $P$ fixed and perturb only the frame direction
 $K_\varepsilon = K + \varepsilon E$ ($\varepsilon \to 0^+$) with $q_j \cdot E \ne 0$
 for all $j \in Z_0 = \{j : b_j = 0\}$ \claimref{J9}, \claimref{J12}. Each zero
 row acquires effective height $H_j^\varepsilon = (\varepsilon |q_j \cdot E|)^{-1} \to \infty$
@@ -48,11 +56,13 @@ three closed-limit conditions:
 \end{enumerate}
 contracting trials $(t,\ell) \mapsto (\rho t, \ell)$ ($\rho \uparrow 1$) keeps
 every zero row strictly inactive in the limit without perturbing $P$.
-The wall-time condition \locator{wt}{lemW} is certified across all $25$
+The wall-time condition \locator{wt}{lemW}, an application of Jiang's
+\locator{lf}{lem23}, is certified across all $25$
 intervals ($23$ classes) by three independent exact verifiers, with thinnest
 positive margin $+0.00122$ on $4+8$ $L_8$, $b \in [0.30, 0.40]$ ($6+6$:
-$2.35741 > 2.32$; $5+7$: $2.14729 > 2.14\lambda$) \claimref{J10}. Because the
-activity bonus of \locator{lf}{lem62} does not pass to the frame limit, we
+$2.35741 > 2.32$; $5+7$: $2.14729 > 2.14\lambda$) \claimref{J10}. The activity
+bonus of Jiang's \locator{lf}{sec63} would need a separate justification in the frame
+limit, as Jiang's \locator{lf}{sec66} notes. We therefore
 verified by read-only kernel audit (\locator{wt}{lemA}) that every live kernel
 evaluates $h w_0 + d w_1 / 2 - c w_3$ with constant $c$ per row and never
 invokes the activity bonus \claimref{J11}. Both \locator{wt}{lemZ} and the

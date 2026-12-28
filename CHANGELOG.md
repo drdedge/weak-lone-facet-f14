@@ -1,5 +1,20 @@
 # Changelog
 
+## Version 2.1.0 (draft, not released)
+
+**The result, the proofs and the programs are unchanged.** This version corrects how the paper describes earlier work.
+
+- Section 2.2, Table 1 and the abstract now say that Lemma Z and Theorem 6.1' follow Section 6.6 of Jiang's preprint, which
+  already treats parallel facets by perturbing the section direction only. Earlier versions presented this as our alternative
+  to Jiang's method. Rows J9 and J12 of the claims ledger say the same.
+- Section 1.1 now says what Conway and Guy conjectured in 1966. The question of the minimum number of facets is credited to
+  Shephard (1968), following Langi (2022).
+- Section 1.2 now cites the examples with 19 facets (Goldberg and Guy, 1969) and 18 facets (Bezdek, 2011). It also says that
+  Jiang uses a tree of strict comparisons and credits the idea to Bozoki, Domokos, Papp and Regos (2024), and that the
+  factor-eight inequality is also Jiang's Lemma 5.2.
+- Lemma W is described as an application of Jiang's Lemma 2.3. The activity bonus is now located in Jiang's Section 6.3, not
+  Lemma 6.2. Jiang's Lemma 10.2 is described as settling F <= 12, not F < 12.
+
 ## Version 2.0.0 (2026-12-28)
 
 Zenodo DOI: [10.5281/zenodo.25728519](https://doi.org/10.5281/zenodo.25728519).
