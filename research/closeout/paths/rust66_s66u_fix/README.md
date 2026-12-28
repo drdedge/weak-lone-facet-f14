@@ -20,7 +20,7 @@ The source started from the crate in `../rust66_s66u`. The feasibility test now 
 
 ## Checks and replay
 
-[Tiling](logs/tiling-gcp.log) covered nine grid cells. The [controls](logs/controls-gcp.log) rejected all four mutations. The inward rounding control uses the valid l26pivot_33 interval [0.240, 0.243]. It caught N = 1922837, with the reduced M = 78542655990866 below N and the outward M = 79336016152390 above it. A node limit alone cannot pass that control. The [intentional failure](logs/ctl-fail-exit-gcp.log) exited 1. See [worker A](logs/status-u-gcp.log) and [worker B](logs/status-par5-gcp.log) for exit codes. Worker A ran [l26mixed_a1](logs/status-par3-gcp.log) with three threads. Worker B ran [l26mixed_a2](logs/status-b-gcp.log) with three threads and the final two modes with five threads.
+[Tiling](logs/tiling-gcp.log) covered nine grid cells. The [controls](logs/controls-gcp.log) rejected all four mutations. The inward rounding control uses the valid l26pivot_33 interval [0.240, 0.243]. In the log it caught N = 79048908506953, with the reduced M = 78542655990866 below N and the outward M = 79336016152390 above it. Which box is caught first depends on the thread schedule. A node limit alone cannot pass that control. The [intentional failure](logs/ctl-fail-exit-gcp.log) exited 1. See [worker A](logs/status-u-gcp.log) and [worker B](logs/status-par5-gcp.log) for exit codes. Worker A ran [l26mixed_a1](logs/status-par3-gcp.log) with three threads. Worker B ran [l26mixed_a2](logs/status-b-gcp.log) with three threads and the final two modes with five threads.
 
 ```sh
 bin=$(mktemp -d)/s66u
